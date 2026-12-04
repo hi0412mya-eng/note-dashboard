@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:05:13.120003+00:00",
+  "updatedAt": "2026-12-04T16:41:55.441539+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n1c926bef7fdf",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【問題です】1件4万円の仕事を月5件。修正時間まで入れると、いくら残る？",
+      "link": "https://note.com/kawaidesign/n/n1c926bef7fdf",
+      "pubDate": "2026-12-04T22:26:56+09:00",
+      "timestamp": 1796390816000,
+      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 資料制作を1件4万円で、月に5件引き受けたとします。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344694934/rectangle_large_type_2_709fc9d9374f6ffaf0d554d0c5284fed.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n78d7f43a4794",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AIで作った表紙、最後にどこを直す？私が出した3つの修正指示",
+      "link": "https://note.com/kawaidesign/n/n78d7f43a4794",
+      "pubDate": "2026-12-04T19:39:52+09:00",
+      "timestamp": 1796380792000,
+      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「ガイド」の3文字を見てください。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344685091/rectangle_large_type_2_dcf0a31c02ad86b583871c19ebafc7c1.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n748e53b3c370",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】LPに動きをつけるなら、どこ？ 2つのアニメーション辞典で見比べてみた",
+      "link": "https://note.com/kawaidesign/n/n748e53b3c370",
+      "pubDate": "2026-12-04T18:56:49+09:00",
+      "timestamp": 1796378209000,
+      "excerpt": "「深煎り」を押した瞬間、どちらの画面が選べたと分かりやすいでしょうか。 架空のコーヒー定期便「朝の豆便」で、見出しが動くA案と、選んだボタンが動くB案を並べました。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344594000/rectangle_large_type_2_0e8f41a690a6bc1c92ee48265834f8b0.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n53b0412b2419",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【メンバーシップ限定】AIスライド実践編 〜自分専用オリジナルデザイン生成術〜",
+      "link": "https://note.com/kawaidesign/n/n53b0412b2419",
+      "pubDate": "2026-12-04T16:11:53+09:00",
+      "timestamp": 1796368313000,
+      "excerpt": "前回のKAWAI LABでは、台本と見本を選んで、Claude Codeでスライドをまとめて作りました。 アーカイブはこちら 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344598571/rectangle_large_type_2_caa4b2f24d455dedf3f4ea117cfe0d10.png?width=800"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n6d2ffe8c241a",
       "creatorId": "kawaidesign",
@@ -256,28 +300,6 @@
       "thumbnail": "https://assets.st-note.com/production/uploads/images/342647173/rectangle_large_type_2_193f33f7ae9fff8c591883394d4e5bee.png?width=800"
     },
     {
-      "id": "https://note.com/kawaidesign/n/nddb089302b08",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AI時代のインハウスデザイナー生存戦略〜世界と日本の調査から見えた、4つの役割〜",
-      "link": "https://note.com/kawaidesign/n/nddb089302b08",
-      "pubDate": "2026-11-30T09:06:19+09:00",
-      "timestamp": 1795997179000,
-      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「このバナー、明日までにお願いします」 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342603564/rectangle_large_type_2_ace47742e6b0b1ce251f7dc65275c090.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n4ae1c40ccb43",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "配色で迷わない！3色の役割でデザインを整える〜自作アプリColor Makerの使い方〜",
-      "link": "https://note.com/kawaidesign/n/n4ae1c40ccb43",
-      "pubDate": "2026-11-29T22:22:40+09:00",
-      "timestamp": 1795958560000,
-      "excerpt": "好きな色を選んだのに、なぜか読みにくい。 「もっと目立たせよう」と色を足すほど、どこを見てほしいのか分からなくなることがあります。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342408240/rectangle_large_type_2_7d2dbc1c6dedc79938780e81f80e2ca1.png?width=800"
-    },
-    {
       "id": "https://note.com/hituji1234/n/nd496cc926b69",
       "creatorId": "hituji1234",
       "creatorName": "ひつじ@書籍『ClaudeCode徹底活用術』",
@@ -287,28 +309,6 @@
       "timestamp": 1795950834000,
       "excerpt": "こんにちは！ひつじです。 最近Googleの『Gemini 4』がリリースされて、 息を吹き返したように大幅アップデートされていますね 笑 続きをみる",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/342401575/rectangle_large_type_2_7d4627122ce8d05a9f00c643b9047082.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nd8d7c862b233",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【見逃しチェック】今週の人気投稿ベスト10〜AI×デザインのヒントをまとめ読み〜",
-      "link": "https://note.com/kawaidesign/n/nd8d7c862b233",
-      "pubDate": "2026-11-29T17:48:49+09:00",
-      "timestamp": 1795942129000,
-      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「あの図解、あとで見ようと思っていたのに、どこへ行ったんだろう？」 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342298303/rectangle_large_type_2_aa61f9284b297ee5607a18ad957c28f3.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n41fb35da9a0b",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "自社のデザインを任せられる「AI社員」の作り方",
-      "link": "https://note.com/kawaidesign/n/n41fb35da9a0b",
-      "pubDate": "2026-11-29T15:46:13+09:00",
-      "timestamp": 1795934773000,
-      "excerpt": "「これ、誰に来てほしい説明会だっけ？」 AIが作ったチラシを見て、そう聞きたくなったとします。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342219887/rectangle_large_type_2_1fc16496df6462d86788a58cb7a7ccce.png?width=800"
     },
     {
       "id": "https://note.com/hituji1234/n/n75551218c55c",
