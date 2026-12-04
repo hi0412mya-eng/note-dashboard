@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T09:51:38.068890+00:00",
+  "updatedAt": "2026-12-04T07:05:13.120003+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,61 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n6d2ffe8c241a",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】AIで作ったLP、見出しだけ直したいときは？ コーヒー定期便で試すHTML編集",
+      "link": "https://note.com/kawaidesign/n/n6d2ffe8c241a",
+      "pubDate": "2026-12-04T14:55:57+09:00",
+      "timestamp": 1796363757000,
+      "excerpt": "「豆の種類を見る」を押したら、次の見出しは「商品紹介」。 間違いではないけれど、「好きな味から、豆を選ぶ。」のほうが、その下に並ぶ浅煎りと深煎りを見比べたくなります。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344502408/rectangle_large_type_2_70a05c1ba7e5490e01046eef0d73ec48.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n063523ac4578",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】LPの最初の画面、その下に何を置く？ コーヒー定期便で考えるページの作り方",
+      "link": "https://note.com/kawaidesign/n/n063523ac4578",
+      "pubDate": "2026-12-04T09:53:35+09:00",
+      "timestamp": 1796345615000,
+      "excerpt": "「豆の種類を見る」を押したあと、何が書いてあれば申し込めますか？ 前回、架空のコーヒー定期便「朝の豆便」のLPを2案作りました。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344451464/rectangle_large_type_2_f705135bf6340d98f8d94166c2035c0d.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/ne11231239ad4",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】広告の次は何を見せる？コーヒー定期便のLPを2案で比較",
+      "link": "https://note.com/kawaidesign/n/ne11231239ad4",
+      "pubDate": "2026-12-04T08:22:20+09:00",
+      "timestamp": 1796340140000,
+      "excerpt": "「朝の一杯を、好みで選ぶ」。この広告をクリックした先に、豆の袋が大きく写っていたらどうでしょう。 朝の光のなかでコーヒーを淹れる手元なら、何が違って見えるでしょうか。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344432992/rectangle_large_type_2_444d91a1919f8a7eef6dba5c3688a0ab.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n3f0141b48a18",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】AIで広告画像を作るとき、何を指示する？ コーヒー定期便の広告で解説",
+      "link": "https://note.com/kawaidesign/n/n3f0141b48a18",
+      "pubDate": "2026-12-03T22:26:58+09:00",
+      "timestamp": 1796304418000,
+      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「コーヒー豆の定期便の広告を、目立つ感じで」。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344315684/rectangle_large_type_2_3a0c16cf189ec8488a473cce5ca422bc.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n1b4dc206e7b9",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】動くWebデザインの見本帳をつくりました〜触って試せる10作と、仕事での使い方〜",
+      "link": "https://note.com/kawaidesign/n/n1b4dc206e7b9",
+      "pubDate": "2026-12-03T18:52:55+09:00",
+      "timestamp": 1796291575000,
+      "excerpt": "「このサイトみたいに、写真を動かしてください」 そう頼んで、欲しかったのとは違う動きが返ってきたことはありませんか。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344219962/rectangle_large_type_2_c0c48883ff3e67ae3bfd61db7fd0d926.png?width=800"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n568101dd6596",
       "creatorId": "kawaidesign",
@@ -254,61 +309,6 @@
       "timestamp": 1795934773000,
       "excerpt": "「これ、誰に来てほしい説明会だっけ？」 AIが作ったチラシを見て、そう聞きたくなったとします。 続きをみる",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/342219887/rectangle_large_type_2_1fc16496df6462d86788a58cb7a7ccce.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n9699e6ee4005",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】AI画像の「なんか惜しい」を直す〜明るさ・色・文字の見やすさを整える〜",
-      "link": "https://note.com/kawaidesign/n/n9699e6ee4005",
-      "pubDate": "2026-11-29T12:08:23+09:00",
-      "timestamp": 1795921703000,
-      "excerpt": "「もう少し明るく」「もっと鮮やかに」。 AIで作った画像に、ついこう頼みたくなります。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342179991/rectangle_large_type_2_b526f1611f833db5c264cef9c22bfd51.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nce89af0febba",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【比較指示つき】AIで広告バナーをつくる手順〜変える条件を1つに絞る〜",
-      "link": "https://note.com/kawaidesign/n/nce89af0febba",
-      "pubDate": "2026-11-29T09:53:30+09:00",
-      "timestamp": 1795913610000,
-      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「Aはコピーが好き。でもBは写真がいい。Cは色が目立つ」 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342152414/rectangle_large_type_2_1aebc3f7fa58613ab59dd0e2754fa1c0.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n6766bbc85b20",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【初心者向け】Orcaとは何か〜AIエージェントを3人同時に動かす「作業場」の始め方〜",
-      "link": "https://note.com/kawaidesign/n/n6766bbc85b20",
-      "pubDate": "2026-11-28T20:46:07+09:00",
-      "timestamp": 1795866367000,
-      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「Orca」という名前を、最近よく見かけるようになりました。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341908367/rectangle_large_type_2_a50a7815744ac10a3f5cc8e17f420272.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/ne6f3d454db99",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【注意】AIの調査結果、そのまま使って大丈夫？〜出典・事実・解釈・反映を分ける4欄メモ〜",
-      "link": "https://note.com/kawaidesign/n/ne6f3d454db99",
-      "pubDate": "2026-11-28T18:40:45+09:00",
-      "timestamp": 1795858845000,
-      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「この見出しがよい根拠は？」と聞かれて、AIが作った調査メモを開く。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341899573/rectangle_large_type_2_824b210152bdc85354a450a0973cfde0.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n143cc6bb5207",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIでLPをつくる前に、読者の疑問を並べる〜情報の順番が決まる構成メモ〜",
-      "link": "https://note.com/kawaidesign/n/n143cc6bb5207",
-      "pubDate": "2026-11-28T15:49:49+09:00",
-      "timestamp": 1795848589000,
-      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「おしゃれなLPを作って」とAIに頼んだら、立派なページが出てきた。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341824361/rectangle_large_type_2_1637957e7457ea6142837193fbcb09af.png?width=800"
     },
     {
       "id": "https://note.com/hituji1234/n/n75551218c55c",
