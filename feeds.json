@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:38:58.606079+00:00",
+  "updatedAt": "2026-12-05T16:10:03.011312+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nb9ffdb3cbfd2",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】CodexでウェビナーLPを作る方法 徹底解説（添付画像92点）",
+      "link": "https://note.com/kawaidesign/n/nb9ffdb3cbfd2",
+      "pubDate": "2026-12-05T20:47:34+09:00",
+      "timestamp": 1796471254000,
+      "excerpt": "ウェビナーの告知に、当日使うスライドを載せたい。 参加特典の本も見せたい。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345184945/rectangle_large_type_2_e3a4797ba27dc80720b1f64ec1f43fa0.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n3fac18a62614",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【手描きのラフから本の表紙へ】Codexと字間を詰め、背表紙まで作った記録",
+      "link": "https://note.com/kawaidesign/n/n3fac18a62614",
+      "pubDate": "2026-12-05T19:17:26+09:00",
+      "timestamp": 1796465846000,
+      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「スライドを作る」の「イ」と「ド」の間を、もう少し詰めたい。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345079233/rectangle_large_type_2_f75cce181e8b5bc13dd9299bef96c0f6.png?width=800"
+    },
     {
       "id": "https://note.com/kawaidesign/n/naad4f2c428c8",
       "creatorId": "kawaidesign",
@@ -276,28 +298,6 @@
       "timestamp": 1796126855000,
       "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 会議が終わったあと、いちばん困るのは、議事録が長いことよりも「金曜までに、誰が何をするんだっけ？」という一言かもしれません。 続きをみる",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343340665/rectangle_large_type_2_bb8746c3d9ab7df38b49a5781dd14533.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n538f908c8e89",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】セミナー広告がつくれるプロンプト36選〜個人・法人・経営者・複数登壇者のMeta広告実例集〜",
-      "link": "https://note.com/kawaidesign/n/n538f908c8e89",
-      "pubDate": "2026-12-01T16:49:34+09:00",
-      "timestamp": 1796111374000,
-      "excerpt": "「日時と登壇者を変えたのに、また同じ広告に見える。」 セミナーの告知を続けていると、そんな壁にぶつかります。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343170428/rectangle_large_type_2_e95b5ad32f4595d468b927888b6bfe37.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/ne0c35408e66d",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【完全版】超AI社会にどう備える？『AI 2027』からカーツワイル、マスクまで〜未来予測を読み比べる〜",
-      "link": "https://note.com/kawaidesign/n/ne0c35408e66d",
-      "pubDate": "2026-12-01T12:25:40+09:00",
-      "timestamp": 1796095540000,
-      "excerpt": "『AI 2027』を書いたチームが、翌年には『AI 2040』を発表しました。 この13年の差を見て、「超AIの予測が後ろにずれた」と読んでいいのでしょうか。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343148157/rectangle_large_type_2_3b07169637990d91beef70c11fefa92f.png?width=800"
     },
     {
       "id": "https://note.com/hituji1234/n/nd496cc926b69",
