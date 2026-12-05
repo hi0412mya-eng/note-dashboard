@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:40:35.281919+00:00",
+  "updatedAt": "2026-12-05T06:38:58.606079+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/naad4f2c428c8",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "「外注 約56万円」VS「Codex 月3万円」〜8種類のデザイン制作費を比べてみた〜",
+      "link": "https://note.com/kawaidesign/n/naad4f2c428c8",
+      "pubDate": "2026-12-05T15:06:39+09:00",
+      "timestamp": 1796450799000,
+      "excerpt": "コーヒー講座を一つ開くとして、募集サイトから当日使うスライドまで、8種類のデザインを全部発注したらいくらかかるでしょう。 国内の公開料金を組み合わせると、この条件での外注額は55万8,400円です。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345033479/rectangle_large_type_2_0992d7b0045e679fa2d369305a602e2e.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n3d01b1577f65",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AI時代はルールが9割〜ミッフィーの「ブルーナカラー」に学ぶ、自分のスタイルの育て方〜",
+      "link": "https://note.com/kawaidesign/n/n3d01b1577f65",
+      "pubDate": "2026-12-05T13:37:26+09:00",
+      "timestamp": 1796445446000,
+      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「先週もこの青を使ったし、今週はピンクにしようかな」 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344995035/rectangle_large_type_2_548390dcc01a9425cfaf6e6cde175e06.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nef7cbec85d7f",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "イベント名のA/Bテスト〜募集前に確かめたい二つのこと〜",
+      "link": "https://note.com/kawaidesign/n/nef7cbec85d7f",
+      "pubDate": "2026-12-05T12:20:21+09:00",
+      "timestamp": 1796440821000,
+      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「スマホ写真の整理会」と「スマホ写真を整理する会」。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344981587/rectangle_large_type_2_b011a6fa92c86111374a831ce3cbdec5.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nd370da5d90d9",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "Google Cloudのガイド監修者が教える、狙った絵をつくる画像生成術",
+      "link": "https://note.com/kawaidesign/n/nd370da5d90d9",
+      "pubDate": "2026-12-05T09:13:34+09:00",
+      "timestamp": 1796429614000,
+      "excerpt": "「おいしそうなカレーの写真を作ってください」 この一文でカレーの画像は作れます。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/344906430/rectangle_large_type_2_009f0ffaebe82389ca3fc2090c343747.png?width=800"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n1c926bef7fdf",
       "creatorId": "kawaidesign",
@@ -254,50 +298,6 @@
       "timestamp": 1796095540000,
       "excerpt": "『AI 2027』を書いたチームが、翌年には『AI 2040』を発表しました。 この13年の差を見て、「超AIの予測が後ろにずれた」と読んでいいのでしょうか。 続きをみる",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343148157/rectangle_large_type_2_3b07169637990d91beef70c11fefa92f.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n5acc1fd23960",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "今からでもまだ間に合う〜AI時代を楽しむための超基礎知識〜",
-      "link": "https://note.com/kawaidesign/n/n5acc1fd23960",
-      "pubDate": "2026-11-30T21:56:33+09:00",
-      "timestamp": 1796043393000,
-      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 AIを初めて使ったのは、いつでしょうか。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342905863/rectangle_large_type_2_ce5ff235b25c9002dca2878726be38be.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n4e7f6e31f4e9",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIが画面を作る時代、デザイナーは何を学ぶ？〜今から鍛えたい5つの力〜",
-      "link": "https://note.com/kawaidesign/n/n4e7f6e31f4e9",
-      "pubDate": "2026-11-30T18:23:46+09:00",
-      "timestamp": 1796030626000,
-      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「AIで画面が作れるなら、デザイナーは次に何を勉強すればいいんだろう？」 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342788488/rectangle_large_type_2_663fe32f1a07cc79dfa6df29cb7953fb.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n0ba896e08e2d",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【メタ認知が9割】自分を一歩引いて見る思考の技術",
-      "link": "https://note.com/kawaidesign/n/n0ba896e08e2d",
-      "pubDate": "2026-11-30T14:08:43+09:00",
-      "timestamp": 1796015323000,
-      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 会議で提案をひと通り説明して、「どうでしょう？」と聞いたら、誰も口を開かない。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342695158/rectangle_large_type_2_10bf3c1b9f10d4e0b1ba4d251cbe52e9.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n730b6af94810",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】セミナー台本を貼って、伝わるスライドを作る〜9スタイル×17レイアウトの画像生成プロンプト集〜",
-      "link": "https://note.com/kawaidesign/n/n730b6af94810",
-      "pubDate": "2026-11-30T11:52:36+09:00",
-      "timestamp": 1796007156000,
-      "excerpt": "「商談の当日中にお礼を送り、3営業日以内に提案書を共有します」。この一節をスライドにするとき、どんな画面が浮かびますか？ 新人研修の途中なら、行動を順に追える手順図が便利です。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342647173/rectangle_large_type_2_193f33f7ae9fff8c591883394d4e5bee.png?width=800"
     },
     {
       "id": "https://note.com/hituji1234/n/nd496cc926b69",
