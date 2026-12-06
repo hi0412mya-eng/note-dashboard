@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:46:30.757202+00:00",
+  "updatedAt": "2026-12-06T12:58:20.035199+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n88cc29cf8992",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【プロから学ぶ】AIにデザインを頼む前に決める5つのこと",
+      "link": "https://note.com/kawaidesign/n/n88cc29cf8992",
+      "pubDate": "2026-12-06T19:26:48+09:00",
+      "timestamp": 1796552808000,
+      "excerpt": "この記事は 全文無料 でお読みいただけます。 「初心者向けのセミナーなので、明るく、わかりやすい告知画像にしてください」 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345057433/rectangle_large_type_2_402f38bc947c427a4f29b6f0797dd70b.png?width=800"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nd6b271e2f6f8",
       "creatorId": "kawaidesign",
@@ -287,17 +298,6 @@
       "timestamp": 1796171536000,
       "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「来週の研修、会場が変わりました」 続きをみる",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343575334/rectangle_large_type_2_894f5845e7b84c9c0966cf934e83e63a.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n5322e37a190c",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "Microsoft Copilotの「Autopilot」とは？ 会議の準備から案件の進捗確認まで、5つの仕事で解説",
-      "link": "https://note.com/kawaidesign/n/n5322e37a190c",
-      "pubDate": "2026-12-01T21:13:55+09:00",
-      "timestamp": 1796127235000,
-      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 金曜の朝、定例会議まであと10分。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343361903/rectangle_large_type_2_f85befb4d53bb4c40402a348a4f77645.png?width=800"
     },
     {
       "id": "https://note.com/hituji1234/n/nd496cc926b69",
