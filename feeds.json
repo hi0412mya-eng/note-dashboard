@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:58:20.035199+00:00",
+  "updatedAt": "2026-12-06T21:12:44.502591+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n64d2f6264160",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "dotsとCodexがある生活〜私のAI駆動な1日を紹介します〜",
+      "link": "https://note.com/kawaidesign/n/n64d2f6264160",
+      "pubDate": "2026-12-06T22:19:22+09:00",
+      "timestamp": 1796563162000,
+      "excerpt": "「左は私の写真じゃなくて、私のアイコンにしよう。」 このnoteのサムネイルを作っている途中、私がCodexに送ったひと言です。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345716959/rectangle_large_type_2_7ae36a25c4a7715629f2718350863a5b.png?width=800"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n88cc29cf8992",
       "creatorId": "kawaidesign",
@@ -287,17 +298,6 @@
       "timestamp": 1796181919000,
       "excerpt": "11月28日、私はClaude Codeに、これまでAIに伝えてきたスライドの修正指示を集めてもらいました。 出来上がったのは、93項目をまとめた4枚の画像です。 続きをみる",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343622850/rectangle_large_type_2_6ed7114a4e8601d5b3a41888f6f4f644.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n79109f3ac938",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【完全解説・全文無料】Grokを仕事で使いこなす教科書〜Grok 4.7・X検索・ImagineからGrok Bot・Grok Build・APIまで〜（79,000文字超）",
-      "link": "https://note.com/kawaidesign/n/n79109f3ac938",
-      "pubDate": "2026-12-02T09:32:16+09:00",
-      "timestamp": 1796171536000,
-      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「来週の研修、会場が変わりました」 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343575334/rectangle_large_type_2_894f5845e7b84c9c0966cf934e83e63a.png?width=800"
     },
     {
       "id": "https://note.com/hituji1234/n/nd496cc926b69",
