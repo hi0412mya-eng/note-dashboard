@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:12:44.502591+00:00",
+  "updatedAt": "2026-12-07T03:05:07.203644+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n45638e320794",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【未来予測】「AI 2027の内容」と「2027年の備え方」〜大AI時代、どう生きるか〜",
+      "link": "https://note.com/kawaidesign/n/n45638e320794",
+      "pubDate": "2026-12-07T10:14:10+09:00",
+      "timestamp": 1796606050000,
+      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 来年の今ごろ、あなたはどんな仕事をAIに任せていると思いますか？ 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/345929936/rectangle_large_type_2_d8cfecb67dd31e4bff0c88a0c103c527.png?width=800"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n64d2f6264160",
       "creatorId": "kawaidesign",
@@ -287,17 +298,6 @@
       "timestamp": 1796204699000,
       "excerpt": "こんにちは！ひつじです。 みなさん、音声入力っていつもどうしていますか？ 僕は 『たまに音声入力欲しいけど、海外アプリは月10ドルくらいして高いから課金を渋っている』 というタイプでした🤔 続きをみる",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343112391/rectangle_large_type_2_4acd4cf792ad2b554a53eb0b1dc087fe.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n0cb7bffef3c1",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIに何度も伝えた「ここを直して」を、93項目の指示集にした〜川合のCodex・Claude Code活用記録【2026年11月】〜",
-      "link": "https://note.com/kawaidesign/n/n0cb7bffef3c1",
-      "pubDate": "2026-12-02T12:25:19+09:00",
-      "timestamp": 1796181919000,
-      "excerpt": "11月28日、私はClaude Codeに、これまでAIに伝えてきたスライドの修正指示を集めてもらいました。 出来上がったのは、93項目をまとめた4枚の画像です。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343622850/rectangle_large_type_2_6ed7114a4e8601d5b3a41888f6f4f644.png?width=800"
     },
     {
       "id": "https://note.com/hituji1234/n/nd496cc926b69",
