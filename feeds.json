@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T04:03:37.926578+00:00",
+  "updatedAt": "2026-12-08T16:20:24.596727+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n2ee2fd80a8ff",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【完全解説・全文無料】画像生成AIを仕事で使いこなす教科書〜仕組み・ツール選び・プロンプトから、画像編集・商用利用・自動化まで〜",
+      "link": "https://note.com/kawaidesign/n/n2ee2fd80a8ff",
+      "pubDate": "2026-12-08T21:09:39+09:00",
+      "timestamp": 1796731779000,
+      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 AIで作った画像を、仕事でそのまま使っていいのはどんなときでしょう？ 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346579542/rectangle_large_type_2_56b62c474f8ccdaf5300ba094d063952.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n03f44426e83b",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【AI導入】中小企業の生成AI研修、何から始める？〜最初に試す仕事を選ぶ3つの質問〜",
+      "link": "https://note.com/kawaidesign/n/n03f44426e83b",
+      "pubDate": "2026-12-08T19:05:50+09:00",
+      "timestamp": 1796724350000,
+      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「金曜までにお願いします」。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346615523/rectangle_large_type_2_6ca2f2fde4d7d31acb365af764ece437.png?width=800"
+    },
+    {
+      "id": "https://note.com/hituji1234/n/nad799cc8f829",
+      "creatorId": "hituji1234",
+      "creatorName": "ひつじ@書籍『ClaudeCode徹底活用術』",
+      "title": "AIの作り直しが減る頼み方！ トークン節約& 工数削減で仕事をこなす【プロンプト付】",
+      "link": "https://note.com/hituji1234/n/nad799cc8f829",
+      "pubDate": "2026-12-08T15:12:29+09:00",
+      "timestamp": 1796710349000,
+      "excerpt": "こんにちは！ひつじです。 今日は『AIへの頼み方次第で、トークン消費量も工数も減らす』というテーマでnoteを書いてみたいなと思いまして筆をとりました。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346475307/rectangle_large_type_2_c43ff99a8a453ae39c96f5d9c86f5fb0.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n63ec318c6f1c",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】ゼロから始めるChatGPT入門〜Codexとdotsまでやさしく完全解説〜",
+      "link": "https://note.com/kawaidesign/n/n63ec318c6f1c",
+      "pubDate": "2026-12-08T13:20:38+09:00",
+      "timestamp": 1796703638000,
+      "excerpt": "ChatGPTを開いたら、最初に何を入力すればいい？ たとえば「このメモを、参加者に送る案内文にして」で十分です。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346439295/rectangle_large_type_2_827cc84cb17f7680f05483f6a1b34c46.png?width=800"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n0825b1fa85ba",
       "creatorId": "kawaidesign",
@@ -254,39 +298,6 @@
       "timestamp": 1796345615000,
       "excerpt": "「豆の種類を見る」を押したあと、何が書いてあれば申し込めますか？ 前回、架空のコーヒー定期便「朝の豆便」のLPを2案作りました。 続きをみる",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/344451464/rectangle_large_type_2_f705135bf6340d98f8d94166c2035c0d.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/ne11231239ad4",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】広告の次は何を見せる？コーヒー定期便のLPを2案で比較",
-      "link": "https://note.com/kawaidesign/n/ne11231239ad4",
-      "pubDate": "2026-12-04T08:22:20+09:00",
-      "timestamp": 1796340140000,
-      "excerpt": "「朝の一杯を、好みで選ぶ」。この広告をクリックした先に、豆の袋が大きく写っていたらどうでしょう。 朝の光のなかでコーヒーを淹れる手元なら、何が違って見えるでしょうか。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/344432992/rectangle_large_type_2_444d91a1919f8a7eef6dba5c3688a0ab.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n3f0141b48a18",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】AIで広告画像を作るとき、何を指示する？ コーヒー定期便の広告で解説",
-      "link": "https://note.com/kawaidesign/n/n3f0141b48a18",
-      "pubDate": "2026-12-03T22:26:58+09:00",
-      "timestamp": 1796304418000,
-      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「コーヒー豆の定期便の広告を、目立つ感じで」。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/344315684/rectangle_large_type_2_3a0c16cf189ec8488a473cce5ca422bc.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n1b4dc206e7b9",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】動くWebデザインの見本帳をつくりました〜触って試せる10作と、仕事での使い方〜",
-      "link": "https://note.com/kawaidesign/n/n1b4dc206e7b9",
-      "pubDate": "2026-12-03T18:52:55+09:00",
-      "timestamp": 1796291575000,
-      "excerpt": "「このサイトみたいに、写真を動かしてください」 そう頼んで、欲しかったのとは違う動きが返ってきたことはありませんか。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/344219962/rectangle_large_type_2_c0c48883ff3e67ae3bfd61db7fd0d926.png?width=800"
     },
     {
       "id": "https://note.com/hituji1234/n/nadc8f5b96cbf",
@@ -551,17 +562,6 @@
       "timestamp": 1786508979000,
       "excerpt": "こんにちは！ひつじです。 続きをみる",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/302597294/rectangle_large_type_2_9297ea97a79dc25a0af56d9d921b20f3.png?width=800"
-    },
-    {
-      "id": "https://note.com/hituji1234/n/ndfaaa22a556a",
-      "creatorId": "hituji1234",
-      "creatorName": "ひつじ@書籍『ClaudeCode徹底活用術』",
-      "title": "書籍『Claude Code徹底活用術』発売を記念して、サイン本をお配りします！",
-      "link": "https://note.com/hituji1234/n/ndfaaa22a556a",
-      "pubDate": "2026-08-09T13:38:50+09:00",
-      "timestamp": 1786250330000,
-      "excerpt": "こんにちは！ひつじです。 初めての書籍『Claude Code徹底活用術』（日本実業出版社）が、 8月7日に発売されました🙌 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/301806984/rectangle_large_type_2_311ab88ca4b747715b6ffec497c8f1ff.png?width=800"
     }
   ],
   "errors": []
