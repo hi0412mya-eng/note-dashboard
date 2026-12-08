@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:50:29.097635+00:00",
+  "updatedAt": "2026-12-08T04:03:37.926578+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n0825b1fa85ba",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【読者は川合のnoteをどう使っている？】サムネ制作からAIへの指示まで、5人の実例をご紹介！",
+      "link": "https://note.com/kawaidesign/n/n0825b1fa85ba",
+      "pubDate": "2026-12-08T09:12:50+09:00",
+      "timestamp": 1796688770000,
+      "excerpt": "この記事は 全文無料 でお読みいただけます。 記事を書いたあと、私には見えにくいことがあります。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346391097/rectangle_large_type_2_f9f63563c4230759b56bdebc9f5dc518.png?width=800"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n61b6504746a2",
       "creatorId": "kawaidesign",
@@ -276,17 +287,6 @@
       "timestamp": 1796291575000,
       "excerpt": "「このサイトみたいに、写真を動かしてください」 そう頼んで、欲しかったのとは違う動きが返ってきたことはありませんか。 続きをみる",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/344219962/rectangle_large_type_2_c0c48883ff3e67ae3bfd61db7fd0d926.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n568101dd6596",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】表紙はできたのに、2枚目が決まらない〜比較と手順で変えるスライドの選び方〜",
-      "link": "https://note.com/kawaidesign/n/n568101dd6596",
-      "pubDate": "2026-12-03T15:09:44+09:00",
-      "timestamp": 1796278184000,
-      "excerpt": "表紙は格好よくできたのに、二枚目から何を置くか決まらない。 「これまでと何が変わるか」を伝えるなら、変更前と変更後を左右に並べます。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/344099119/rectangle_large_type_2_6e44725d743495aa310272da7b15f193.png?width=800"
     },
     {
       "id": "https://note.com/hituji1234/n/nadc8f5b96cbf",
