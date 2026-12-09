@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:20:24.596727+00:00",
+  "updatedAt": "2026-12-09T02:20:03.121739+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n67109dd2e6a1",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【最新】OpenAIの「dots」がメールアドレスを持てるようになったので試してみた。",
+      "link": "https://note.com/kawaidesign/n/n67109dd2e6a1",
+      "pubDate": "2026-12-09T11:14:13+09:00",
+      "timestamp": 1796782453000,
+      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「このメール、どう返そう？」と手が止まったとき、皆さんはどうしていますか？ 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346873540/rectangle_large_type_2_dc6a1ccc159aa6f543d2b0d1f923d30a.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nebffb1837126",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【最新】Nano Banana 3で何が変わった？ 無料のGeminiで「ここだけ直して」を試す方法",
+      "link": "https://note.com/kawaidesign/n/nebffb1837126",
+      "pubDate": "2026-12-09T09:10:27+09:00",
+      "timestamp": 1796775027000,
+      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 「このポスター、写真も余白もいい。見出しだけ『冬の珈琲』に変えてほしい」。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346865714/rectangle_large_type_2_372aaab42fef61f6135319a04aa7a2a3.png?width=800"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n2ee2fd80a8ff",
       "creatorId": "kawaidesign",
@@ -276,28 +298,6 @@
       "timestamp": 1796368313000,
       "excerpt": "前回のKAWAI LABでは、台本と見本を選んで、Claude Codeでスライドをまとめて作りました。 アーカイブはこちら 続きをみる",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/344598571/rectangle_large_type_2_caa4b2f24d455dedf3f4ea117cfe0d10.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n6d2ffe8c241a",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】AIで作ったLP、見出しだけ直したいときは？ コーヒー定期便で試すHTML編集",
-      "link": "https://note.com/kawaidesign/n/n6d2ffe8c241a",
-      "pubDate": "2026-12-04T14:55:57+09:00",
-      "timestamp": 1796363757000,
-      "excerpt": "「豆の種類を見る」を押したら、次の見出しは「商品紹介」。 間違いではないけれど、「好きな味から、豆を選ぶ。」のほうが、その下に並ぶ浅煎りと深煎りを見比べたくなります。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/344502408/rectangle_large_type_2_70a05c1ba7e5490e01046eef0d73ec48.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n063523ac4578",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】LPの最初の画面、その下に何を置く？ コーヒー定期便で考えるページの作り方",
-      "link": "https://note.com/kawaidesign/n/n063523ac4578",
-      "pubDate": "2026-12-04T09:53:35+09:00",
-      "timestamp": 1796345615000,
-      "excerpt": "「豆の種類を見る」を押したあと、何が書いてあれば申し込めますか？ 前回、架空のコーヒー定期便「朝の豆便」のLPを2案作りました。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/344451464/rectangle_large_type_2_f705135bf6340d98f8d94166c2035c0d.png?width=800"
     },
     {
       "id": "https://note.com/hituji1234/n/nadc8f5b96cbf",
