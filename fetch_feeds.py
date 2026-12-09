@@ -116,13 +116,13 @@ def fetch_api_history(creator: dict, creator_name: str, cutoff_ms: int):
         if not contents:
             break
 
-        reached_cutoff = False
+        has_recent = False
         for c in contents:
             publish_at = c.get("publishAt") or ""
             iso_date, ts = to_iso_and_ts(publish_at)
             if ts and ts < cutoff_ms:
-                reached_cutoff = True
                 continue
+            has_recent = True
 
             key = c.get("key") or ""
             link = c.get("noteUrl") or (f"https://note.com/{creator_id}/n/{key}" if key else "#")
@@ -143,7 +143,7 @@ def fetch_api_history(creator: dict, creator_name: str, cutoff_ms: int):
                 }
             )
 
-        if reached_cutoff or data.get("isLastPage"):
+        if (not has_recent and page > 1) or data.get("isLastPage"):
             break
         time.sleep(0.3)
 
