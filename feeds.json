@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T02:20:03.121739+00:00",
+  "updatedAt": "2026-12-09T16:04:48.019715+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n9d51a91a35c3",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【大公開】私のAI活用、全部見せます〜指示・Skills/フォルダ設計・51業務を3枚の図解で解説〜",
+      "link": "https://note.com/kawaidesign/n/n9d51a91a35c3",
+      "pubDate": "2026-12-09T21:46:46+09:00",
+      "timestamp": 1796820406000,
+      "excerpt": "私のnoteやXを読んで、「川合は、普段どんなふうにAIを使っているんだろう？」と思った方へ。 今回は、私が普段使っている指示や仕事フォルダの中身を、 メンバーシップの方に特別にお見せします。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347173990/rectangle_large_type_2_c85c361f9bb7c4058887669036912cfc.png?width=800"
+    },
+    {
+      "id": "https://note.com/hituji1234/n/n3eb4fd3b87ca",
+      "creatorId": "hituji1234",
+      "creatorName": "ひつじ@書籍『ClaudeCode徹底活用術』",
+      "title": "「Nano Banana 3」はここがすごい！Gemini新機能の紹介&ChatGPTと比べてわかった使い分け",
+      "link": "https://note.com/hituji1234/n/n3eb4fd3b87ca",
+      "pubDate": "2026-12-09T20:55:54+09:00",
+      "timestamp": 1796817354000,
+      "excerpt": "こんにちは！ひつじです。 Googleの画像AI 『Nano Banana 3』 が出ましたね。 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347067464/rectangle_large_type_2_aee743ae9874585aea97bbec72fb5567.png?width=800"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n4542ba933bad",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【最新】Canvaの新AI「Cora（コーラ）」登場 〜PCを閉じても制作を続けるデザインアシスタント〜",
+      "link": "https://note.com/kawaidesign/n/n4542ba933bad",
+      "pubDate": "2026-12-09T18:13:18+09:00",
+      "timestamp": 1796807598000,
+      "excerpt": "この記事は期間限定で 全文無料 でお読みいただけます。 Canvaに新しいAIが登場しました！ 続きをみる",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/346986003/rectangle_large_type_2_fcbd451786bb63cd89b0c3540e3501d5.png?width=800"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n67109dd2e6a1",
       "creatorId": "kawaidesign",
@@ -278,28 +311,6 @@
       "thumbnail": "https://assets.st-note.com/production/uploads/images/344685091/rectangle_large_type_2_dcf0a31c02ad86b583871c19ebafc7c1.png?width=800"
     },
     {
-      "id": "https://note.com/kawaidesign/n/n748e53b3c370",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】LPに動きをつけるなら、どこ？ 2つのアニメーション辞典で見比べてみた",
-      "link": "https://note.com/kawaidesign/n/n748e53b3c370",
-      "pubDate": "2026-12-04T18:56:49+09:00",
-      "timestamp": 1796378209000,
-      "excerpt": "「深煎り」を押した瞬間、どちらの画面が選べたと分かりやすいでしょうか。 架空のコーヒー定期便「朝の豆便」で、見出しが動くA案と、選んだボタンが動くB案を並べました。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/344594000/rectangle_large_type_2_0e8f41a690a6bc1c92ee48265834f8b0.png?width=800"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n53b0412b2419",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【メンバーシップ限定】AIスライド実践編 〜自分専用オリジナルデザイン生成術〜",
-      "link": "https://note.com/kawaidesign/n/n53b0412b2419",
-      "pubDate": "2026-12-04T16:11:53+09:00",
-      "timestamp": 1796368313000,
-      "excerpt": "前回のKAWAI LABでは、台本と見本を選んで、Claude Codeでスライドをまとめて作りました。 アーカイブはこちら 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/344598571/rectangle_large_type_2_caa4b2f24d455dedf3f4ea117cfe0d10.png?width=800"
-    },
-    {
       "id": "https://note.com/hituji1234/n/nadc8f5b96cbf",
       "creatorId": "hituji1234",
       "creatorName": "ひつじ@書籍『ClaudeCode徹底活用術』",
@@ -551,17 +562,6 @@
       "timestamp": 1786876278000,
       "excerpt": "こんにちは！ひつじです。 2026年8月14日、 Xが「おすすめ」欄の裏側（アルゴリズム）を丸ごと公開しましたね。 続きをみる",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/304096942/rectangle_large_type_2_a6ac5082e57beaa599c8617d541c0006.png?width=800"
-    },
-    {
-      "id": "https://note.com/hituji1234/n/n5d93edf6060d",
-      "creatorId": "hituji1234",
-      "creatorName": "ひつじ@書籍『ClaudeCode徹底活用術』",
-      "title": "ClaudeCoworkの始め方！あなたの仕事を教えて全部任せよう 【解説動画あり】",
-      "link": "https://note.com/hituji1234/n/n5d93edf6060d",
-      "pubDate": "2026-08-12T13:29:39+09:00",
-      "timestamp": 1786508979000,
-      "excerpt": "こんにちは！ひつじです。 続きをみる",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/302597294/rectangle_large_type_2_9297ea97a79dc25a0af56d9d921b20f3.png?width=800"
     }
   ],
   "errors": []
