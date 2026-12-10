@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:12:37.679399+00:00",
+  "updatedAt": "2026-12-10T06:36:22.077327+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nc3d19ccb680a",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【最新】Google WorkspaceのエージェントとMinis 〜メール整理から資料作成まで、何ができる？〜",
+      "link": "https://note.com/kawaidesign/n/nc3d19ccb680a",
+      "pubDate": "2026-12-10T10:09:16+09:00",
+      "timestamp": 1796864956000,
+      "excerpt": "「Geminiに、メールの返信だけでなく、日程調整まで丸ごと頼めるようになる？」 発表を読む限り、答えは「その方向です」。 Googleは2026年12月9日、Google Workspaceに「Gemini agent」と「minis」を加えると発表しました。 ひと言でいえば、",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347363627/rectangle_large_type_2_9985d94ebc25052945a91b61b3aeef74.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n9d51a91a35c3",
       "creatorId": "kawaidesign",
@@ -1761,17 +1772,6 @@
       "timestamp": 1794208833000,
       "excerpt": "AIが設計案を書き、テスト項目を並べ、変更の影響まで説明する。その出力を確認して仕事を進められるなら、工程は短くできます。 では、次に条件が変わったとき、担当者はどこから考え直せるでしょうか。 完成した設計を読めることと、その設計が成り立つ条件を変えられることには、距離があります",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/334030213/rectangle_large_type_2_6e32e6315f2e6f1a8364942be07b2033.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nd6a7c79a695e",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【⚠️閲覧注意】AIの「キモ飯」をおいしそうな料理写真に〜3つの比較例と修正プロンプト〜",
-      "link": "https://note.com/kawaidesign/n/nd6a7c79a695e",
-      "pubDate": "2026-11-09T12:37:28+09:00",
-      "timestamp": 1794195448000,
-      "excerpt": "AIで料理画像を作ったら、なんだか気持ち悪い。 テカテカの衣、ビーズのような米粒、網目状に広がるチーズ。 気になるのは、どの部分でしょうか。 「もっとリアルに」と何度頼んでも変わらないときは、食材ごとの質感まで具体的に伝えてみましょう。 直したい部分を絞れれば、良かった盛り付けま",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/333985521/rectangle_large_type_2_ae76c4a8427e8515f139969effe25de7.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
