@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:36:22.077327+00:00",
+  "updatedAt": "2026-12-10T23:48:49.533207+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n2bc94d7b3471",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【楽チン】寝てる間もAIに働いてもらう方法〜朝8時に提案を1件受け取る〜",
+      "link": "https://note.com/kawaidesign/n/n2bc94d7b3471",
+      "pubDate": "2026-12-10T18:50:19+09:00",
+      "timestamp": 1796896219000,
+      "excerpt": "「明日の朝までに調べて」と頼むなら、何を一緒に渡せばいい？ 私は、先延ばしにしていることをどこから探すかと、起きるまでにどこまで進めていいかを、dotsとのチャットに書きました。 最初は下書きや試作品の制作まで頼みましたが、最後にもう1通送り、情報収集と提案に絞りました。 こんな",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347566640/rectangle_large_type_2_1f291375e6d0f5821698312eae726b47.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n86c1bf03e0bf",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "PCがソフトウェア工場になるとき、品質と寿命を誰が管理するのか",
+      "link": "https://note.com/tasty_dunlin998/n/n86c1bf03e0bf",
+      "pubDate": "2026-12-10T18:24:16+09:00",
+      "timestamp": 1796894656000,
+      "excerpt": "月末に使う備品の照合ツールを、AIと一緒に45分で作れたとします。翌月から、18分かかっていた作業は7分。これなら作ってよかったと思います。 ところが、数か月後に入力ファイルの列が変わる。昨日まで結果を返していたツールが止まり、同僚から「来月もこれで回せますか」と聞かれる。そこで",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347565600/rectangle_large_type_2_36eaf9998a7fde6f40990d433e0f7017.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n7c3b6982512f",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【衝撃】Metaが脳の基盤AIを公開〜脳波もfMRIも、1つのモデルで読み解く〜",
+      "link": "https://note.com/kawaidesign/n/n7c3b6982512f",
+      "pubDate": "2026-12-10T18:00:13+09:00",
+      "timestamp": 1796893213000,
+      "excerpt": "脳波、MRI、頭に貼るセンサー。 脳を測る機械はたくさんあるのに、AIはこれまで機械ごとに別々に作られてきました。 その垣根を越える研究を、Metaの基礎研究チーム（FAIR）が公開しました。 名前は「Universal Brain Model（ユニバーサル・ブレイン・モデル）」",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347541300/rectangle_large_type_2_65f010ff21020abcd934f5bb8123be4b.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nc3d19ccb680a",
       "creatorId": "kawaidesign",
@@ -1750,28 +1783,6 @@
       "timestamp": 1794278468000,
       "excerpt": "AIで表紙を作ってもらったけれど、どこか整っていない。 文字は読めるし、色もイラストも悪くないのに、そのまま完成にするには引っかかる。 そんなとき、どこをどう直せばいいか、言葉にできますか。 今回、noteウェビナーの特典表紙を作りながら、私は「トの左が空いて見える」「右側の余白",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/334380305/rectangle_large_type_2_347018ad37209feefa590d1a8f20ea68.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n851b80f98583",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【AI時代の職業図鑑】あなたの経験は、どの仕事に進化する？",
-      "link": "https://note.com/kawaidesign/n/n851b80f98583",
-      "pubDate": "2026-11-09T22:27:50+09:00",
-      "timestamp": 1794230870000,
-      "excerpt": "「AIコンサルタント」「AIエージェント開発者」「FDE」。 新しい肩書きを見かけるたびに、職業の図鑑に知らないページが増えていくようです。 名前は強そう。 でも、何ができる人なのかは、いまひとつわからない。 そこで今回は、AI時代の仕事を12枚の「職業カード」にして整理します。",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/334215762/rectangle_large_type_2_a7059287d74033663bed13f96cc61e73.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n74fe80b24268",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIに任せたあと、判断できる人は育つか",
-      "link": "https://note.com/tasty_dunlin998/n/n74fe80b24268",
-      "pubDate": "2026-11-09T16:20:33+09:00",
-      "timestamp": 1794208833000,
-      "excerpt": "AIが設計案を書き、テスト項目を並べ、変更の影響まで説明する。その出力を確認して仕事を進められるなら、工程は短くできます。 では、次に条件が変わったとき、担当者はどこから考え直せるでしょうか。 完成した設計を読めることと、その設計が成り立つ条件を変えられることには、距離があります",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/334030213/rectangle_large_type_2_6e32e6315f2e6f1a8364942be07b2033.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
