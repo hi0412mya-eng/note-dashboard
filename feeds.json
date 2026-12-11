@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T23:48:49.533207+00:00",
+  "updatedAt": "2026-12-11T14:07:19.586636+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nd4da37fed248",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【ネタばらし】セミナーのタイムテーブル完全攻略〜本編から商品紹介につなぐ60分〜（すぐに使えるプロンプト付き）",
+      "link": "https://note.com/kawaidesign/n/nd4da37fed248",
+      "pubDate": "2026-12-11T18:19:18+09:00",
+      "timestamp": 1796980758000,
+      "excerpt": "「では最後に、弊社のサービスをご紹介します」。 このひと言で、それまで聞いてくれていた人が時計を見る。 もしそんな進行になっていたら、私なら商品説明の一枚前を見直します。 参加者の頭に、その商品が答えになる問いは浮かんでいたでしょうか。 冒頭にも同じことが言えます。 講師が経歴を",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348050259/rectangle_large_type_2_0244194c9d05db23e660d66fa98223a8.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nefdfd4eead70",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【今からでも間に合う！】OpenAIのAIエージェント「Codex」を図で学ぶ1時間",
+      "link": "https://note.com/kawaidesign/n/nefdfd4eead70",
+      "pubDate": "2026-12-11T13:44:07+09:00",
+      "timestamp": 1796964247000,
+      "excerpt": "12月18日（金）のお昼に、OpenAIのAIエージェント「Codex」を1時間で学ぶウェビナーを開催します！ 「Codexって、どんな仕事を頼めるの？」というところから、デザイナー歴14年の私が\"わかりやすい図\"を使って解説します。仕事を頼んでから結果を受け取るまでの流れをたど",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347944355/rectangle_large_type_2_22bbec769952b7a557a13e3beb5e094c.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/na52d8891dc7f",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【解禁】Claude Duetは何をしてくれる？〜頼む前に動くAIの機能と始め方〜",
+      "link": "https://note.com/kawaidesign/n/na52d8891dc7f",
+      "pubDate": "2026-12-11T10:04:36+09:00",
+      "timestamp": 1796951076000,
+      "excerpt": "Claude Duetは、もう使えるの？ はい、使えます。 2026年12月10日、AnthropicはClaude Duetのウェイトリストを外しました。 日本を含む150以上の国・地域で、Pro・Max・Ultra・Teamプランなら追加料金なしで使い始められます。 Clau",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/347860322/rectangle_large_type_2_61e4221e4db94fdb7de3fcf181577cc1.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n2bc94d7b3471",
       "creatorId": "kawaidesign",
@@ -1557,7 +1590,7 @@
       "id": "https://note.com/kawaidesign/n/n900fb5f1cef1",
       "creatorId": "kawaidesign",
       "creatorName": "KAWAI",
-      "title": "【第4弾】 noteサムネイルプロンプト事例集（174,000文字超）",
+      "title": "【第4弾】 noteサムネイルプロンプト事例集（185,000文字超）",
       "link": "https://note.com/kawaidesign/n/n900fb5f1cef1",
       "pubDate": "2026-11-14T10:45:23+09:00",
       "timestamp": 1794620723000,
@@ -1739,50 +1772,6 @@
       "timestamp": 1794363687000,
       "excerpt": "Photoshopを開いたら、知らない機能が増えている。 発表を読んでみても、Firefly、AI Assistant、Graph、Builderと名前が続いて、「自分の作業に関係するのはどれ？」となることがあります。 新機能を試すにも、正式提供なのか、ベータなのか、来年の予定な",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/334761687/rectangle_large_type_2_9188567d5b51bd5abcd818ea10f7fda8.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/neb2b27460535",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】PDFの表紙を、音付き広告に育てる〜AIと作ったモック・サムネイル・12秒動画の制作フロー〜",
-      "link": "https://note.com/kawaidesign/n/neb2b27460535",
-      "pubDate": "2026-11-10T22:36:54+09:00",
-      "timestamp": 1794317814000,
-      "excerpt": "教材の中身はできた。 でも、告知にPDFの表紙をそのまま貼ると、少し物足りない。 本のように立体的に見せたいし、SNSでは動きも付けたい。 そんなとき、画像も文字も動画も、一度にAIへ任せようとしていませんか。 今回、私はウェビナーの応援チケット特典を紹介するために、1冊のPDF",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/334616488/rectangle_large_type_2_ba34fb60acae8aba0cae6622b484f04e.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/na10ff8d08123",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】伝え方の型24選〜PREP・PASONA・DESCを、目的で選ぶ実践ガイド〜",
-      "link": "https://note.com/kawaidesign/n/na10ff8d08123",
-      "pubDate": "2026-11-10T18:41:06+09:00",
-      "timestamp": 1794303666000,
-      "excerpt": "「結局、何をしてほしいの？」 丁寧に説明したつもりなのに、こう聞き返されると、もう一度最初から話したくなります。 でも、足りないのは説明の量ではなく、相手が判断するための順番かもしれません。 相談したいのに経緯ばかり話す。 商品の特徴は並べたのに、誰の何に役立つかが伝わらない。 ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/334509482/rectangle_large_type_2_3baf98f4fa4cbed2e01c48467e550f42.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n6c53b2401833",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIは経験を使って改善したのか",
-      "link": "https://note.com/tasty_dunlin998/n/n6c53b2401833",
-      "pubDate": "2026-11-10T15:35:59+09:00",
-      "timestamp": 1794292559000,
-      "excerpt": "Evolverで見る学習の証拠前に失敗した手順をAIに残しておけば、次は同じ失敗を避けられるかもしれません。うまくいった進め方を渡せば、試行錯誤も減らせそうです。 ただ、経験を渡したあとに結果がよくなっても、その経験が役立ったとは、まだ言い切れません。もともと解ける課題だったのか",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/334460270/rectangle_large_type_2_db2eb66dd4c25a57fc2046a644dc44a7.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nb0811a6c02ae",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIデザインの「なんか微妙」を直す方法｜表紙のBefore／Afterと、私が出した修正指示",
-      "link": "https://note.com/kawaidesign/n/nb0811a6c02ae",
-      "pubDate": "2026-11-10T11:41:08+09:00",
-      "timestamp": 1794278468000,
-      "excerpt": "AIで表紙を作ってもらったけれど、どこか整っていない。 文字は読めるし、色もイラストも悪くないのに、そのまま完成にするには引っかかる。 そんなとき、どこをどう直せばいいか、言葉にできますか。 今回、noteウェビナーの特典表紙を作りながら、私は「トの左が空いて見える」「右側の余白",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/334380305/rectangle_large_type_2_347018ad37209feefa590d1a8f20ea68.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
