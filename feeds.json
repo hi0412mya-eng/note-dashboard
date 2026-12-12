@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:07:19.586636+00:00",
+  "updatedAt": "2026-12-12T07:27:26.138841+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nffb48842154d",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "なぜ、1つの講座に複数の広告が必要なのか？〜3人に届ける広告作例と生成プロンプト〜",
+      "link": "https://note.com/kawaidesign/n/nffb48842154d",
+      "pubDate": "2026-12-12T15:51:46+09:00",
+      "timestamp": 1797058306000,
+      "excerpt": "「店じまいのあとに、もうひと仕事。」 「急かさずに、納期を聞きたい。」 「丁寧すぎて、自分の言葉じゃない。」 この3本、どれも同じセミナーの広告です。 架空の「ChatGPT初心者向けセミナー」で、箇条書きから仕事のメールを1通作り、送る相手に合わせて仕上げます。 3人とも初心者",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348430387/rectangle_large_type_2_6e8ad5fff94203786cad893f2f0ba972.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/na4728c20b4b7",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【新職種】FDMとは何か〜米国求人で見る仕事・年収・なり方〜",
+      "link": "https://note.com/kawaidesign/n/na4728c20b4b7",
+      "pubDate": "2026-12-12T11:26:40+09:00",
+      "timestamp": 1797042400000,
+      "excerpt": "「AIを使えるマーケター」と「AIで仕組みをつくれるマーケター」。 この2人の評価は、どこまで開くのでしょうか？ 米国では、その答えが求人票に表れ始めています。 データ・AIマーケティングのHightouchは、「Founding Forward Deployed Markete",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348309049/rectangle_large_type_2_cb3e06fa94da378f232d36d0530cb6b9.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n1ebd8877f5ef",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【最新】GPT-6.3 Astraで何が変わった？「テニスの打球音」から「商品動画」まで、公式デモで見るAIの使い道",
+      "link": "https://note.com/kawaidesign/n/n1ebd8877f5ef",
+      "pubDate": "2026-12-12T09:00:36+09:00",
+      "timestamp": 1797033636000,
+      "excerpt": "12月11日、OpenAIがGPT-6.3 Astraを発表しました。OpenAIの日本語発表 新しいモデルが出るたびに、「前と何が変わったの？」「いつもの仕事なら、何を頼めるようになったの？」と迷うこと、ありますよね。 今回は、動画の音と動きを一緒に読み取る力、Webサイトのデ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348309556/rectangle_large_type_2_59c65356497cf648b30228039cd325db.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n0a9286a9f557",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "顧客の「困った」は、いつ「解約の主因」になったのか",
+      "link": "https://note.com/tasty_dunlin998/n/n0a9286a9f557",
+      "pubDate": "2026-12-11T23:48:32+09:00",
+      "timestamp": 1797000512000,
+      "excerpt": "「CSVの出力に不満がある会社が、12社ありました」 顧客の聞き取りをまとめた資料には、そう書かれていました。翌週、開発チームの依頼文には「解約の主因であるCSV出力を改善する」とあります。 12社という数字は、引き継ぎで変わっていません。それでも二つの文のあいだで、仕事の向きが",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348039713/rectangle_large_type_2_619fa86f9a15c701c7995b4f3ef0fbb1.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nd4da37fed248",
       "creatorId": "kawaidesign",
@@ -1750,28 +1794,6 @@
       "timestamp": 1794394155000,
       "excerpt": "私のnoteは、本文も画像もAIで作ります。 では、私は何をしているのか？ 誰に何を伝えるかを決め、自分の材料を渡し、出てきたものを見て、直す場所を伝えています。 最後に、自分の名前で公開してよいかを判断します。 AIが文章や画像を作る工程にも、私が判断する場面は何度もあります。",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/334923594/rectangle_large_type_2_76317773412841e31f8f7e245c1a6069.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n2787ab43cfd6",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "専門家のデザイン判断を、検証できるUIスキルへ",
-      "link": "https://note.com/tasty_dunlin998/n/n2787ab43cfd6",
-      "pubDate": "2026-11-11T13:17:06+09:00",
-      "timestamp": 1794370626000,
-      "excerpt": "AIに画面を整えてもらうと、余白が揃い、動きも滑らかになる。その一方で、長い部署名が途中で切れ、金額の単位が見えなくなる。見た目はよくなったはずなのに、承認する人の判断は難しくなる。 これは、業務の承認一覧を想定した仮の場面です。ただ、デザインの助言をAIへ渡すときに、何を守るべ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/334802846/rectangle_large_type_2_a2b16b2e9fe0e97d0104766afe10b86e.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n39c74ad24b0c",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【速報】Adobe MAX 2026で何が変わる？写真・動画・デザインの更新と使いどころ",
-      "link": "https://note.com/kawaidesign/n/n39c74ad24b0c",
-      "pubDate": "2026-11-11T11:21:27+09:00",
-      "timestamp": 1794363687000,
-      "excerpt": "Photoshopを開いたら、知らない機能が増えている。 発表を読んでみても、Firefly、AI Assistant、Graph、Builderと名前が続いて、「自分の作業に関係するのはどれ？」となることがあります。 新機能を試すにも、正式提供なのか、ベータなのか、来年の予定な",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/334761687/rectangle_large_type_2_9188567d5b51bd5abcd818ea10f7fda8.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
