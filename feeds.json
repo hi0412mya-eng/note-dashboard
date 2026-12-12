@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:27:26.138841+00:00",
+  "updatedAt": "2026-12-12T23:47:45.352292+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n819a832f99e1",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "GPT-6.3 Astraが見つけた25件の不一致は、なぜ「全件合格」と両立するのか",
+      "link": "https://note.com/tasty_dunlin998/n/n819a832f99e1",
+      "pubDate": "2026-12-12T18:52:16+09:00",
+      "timestamp": 1797069136000,
+      "excerpt": "「非公開テストは1,992件、すべて合格しました」 この報告を受けて、元のソフトを新しいものに置き換えてよいかと聞かれたら、どうでしょうか。 もう一行、報告があったとします。 「元のソフトと違う結果になるケースを、25件見つけました」 私がGPT-6.3 Astraの評価でいちば",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348565072/rectangle_large_type_2_560f97c59cb833f6136e59ca917fd3d9.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nffb48842154d",
       "creatorId": "kawaidesign",
@@ -1761,39 +1772,6 @@
       "timestamp": 1794447889000,
       "excerpt": "雨ににじんだ青灰色の景色の奥に、小さな琥珀色の灯りがあります。この色の組み合わせを、今度は晴れた海辺へ持っていけないでしょうか。 雨の絵を晴れに直すのではなく、別の一枚を始める。けれど、前の絵で目に留まったところを、少しだけ残しておく。AIで画像を作ると、そんな続け方もできます。",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/335120286/rectangle_large_type_2_d276ed59a31870f1232fe101ee476273.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n6f040ff9a006",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【つい見たくなる】ドパデザ入門〜「気になる→わかる→うれしい」をつくる6つの方法〜",
-      "link": "https://note.com/kawaidesign/n/n6f040ff9a006",
-      "pubDate": "2026-11-12T08:32:13+09:00",
-      "timestamp": 1794439933000,
-      "excerpt": "同じ内容なのに、思わず見比べたくなる画像と、そのまま通り過ぎてしまう画像があります。 説明を読んで「なるほど」で終わる記事もあれば、手元の資料を開いて試したくなる記事もあります。 この違いを、自分でもつくれるようになったらどうでしょう。 「もっと目立たせてください」という曖昧な修",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335074749/rectangle_large_type_2_72c9c4ee123958ace44233065bcd3d5d.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/na5fc7b74a56a",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】AIっぽさをなくす100のプロンプト〜文章・デザイン・写真・UI・動画の直し方〜",
-      "link": "https://note.com/kawaidesign/n/na5fc7b74a56a",
-      "pubDate": "2026-11-11T22:01:30+09:00",
-      "timestamp": 1794402090000,
-      "excerpt": "「もっと自然にしてください」 AIにそう頼んだのに、文章は長くなり、写真はつるつるになり、デザインには飾りが増える。 直したい場所はそこではないのに、という場面があります。 たとえば写真の黄ばみが気になるなら、「自然に」より「白やグレーの不要な黄ばみ・青みを抑えてください」と伝え",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/334979133/rectangle_large_type_2_3b509a9a4624376613a55d3dcfd44fe2.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n3edba8279dfe",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "KAWAI流 AIでnoteを書く方法〜AIに任せること、自分で決めることを8STEPで解説〜",
-      "link": "https://note.com/kawaidesign/n/n3edba8279dfe",
-      "pubDate": "2026-11-11T19:49:15+09:00",
-      "timestamp": 1794394155000,
-      "excerpt": "私のnoteは、本文も画像もAIで作ります。 では、私は何をしているのか？ 誰に何を伝えるかを決め、自分の材料を渡し、出てきたものを見て、直す場所を伝えています。 最後に、自分の名前で公開してよいかを判断します。 AIが文章や画像を作る工程にも、私が判断する場面は何度もあります。",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/334923594/rectangle_large_type_2_76317773412841e31f8f7e245c1a6069.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
