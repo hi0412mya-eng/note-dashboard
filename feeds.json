@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:47:45.352292+00:00",
+  "updatedAt": "2026-12-13T12:15:31.736737+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/ne285c78532d7",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【実例71枚公開】1枚作るのがやっとだった私が、Geminiで71案から選べるようになった話",
+      "link": "https://note.com/kawaidesign/n/ne285c78532d7",
+      "pubDate": "2026-12-13T20:07:31+09:00",
+      "timestamp": 1797160051000,
+      "excerpt": "セミナーの告知画像を作っていて、「もう1案、違う見せ方も試したかった」と思ったことはありませんか？ 以前の私は、急ぎの依頼なら1枚を仕上げるのがやっとでした。 時間があっても3案、多くて5案です。 今年は、法人向けセミナー「AI×デザインで新事業を創出」の告知用に、同じタイトルで",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349054771/rectangle_large_type_2_e1613fc5905e8a2ebe7f85ba5d82e413.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n65b9f1561b2c",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "申込フォームの余白を14px変えたら、何が変わる？",
+      "link": "https://note.com/kawaidesign/n/n65b9f1561b2c",
+      "pubDate": "2026-12-13T17:03:01+09:00",
+      "timestamp": 1797148981000,
+      "excerpt": "AIで作った申込フォームを、もっと入力しやすくしたい方へ。 どこに何を入力するかがひと目で分かるように、余白を調整する方法を紹介します。 動画の左右のフォームで、メールアドレスを入力する欄を探してみてください。 右のフォームでは、「メールアドレス」の文字を下の入力欄に14px近づ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349026374/rectangle_large_type_2_f5d6f228bc937d13fd1f071d91f63d1a.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n6c425457efac",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】AIで作ったデザイン、どこを直す？〜私の修正指示520件からまとめた96例〜",
+      "link": "https://note.com/kawaidesign/n/n6c425457efac",
+      "pubDate": "2026-12-13T15:55:23+09:00",
+      "timestamp": 1797144923000,
+      "excerpt": "このセミナーの告知に、一か所だけ赤を入れるとしたら、どこを直しますか？ タイトルを大きくする。周りの飾りを減らす。いろいろ考えられますよね。 私がCodexに返したのは、この一言でした。 「2枚目」は、左にタイトル、右に講師がいる参考画像です。 楽しそうな雰囲気は、最初の案から伝",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349002707/rectangle_large_type_2_116b770612107312f9ddba3b2c75635c.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nec9014973d59",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【解説】AIに選ばれるブランドのつくり方〜クリック偏重の広告が見直される4つの変化〜",
+      "link": "https://note.com/kawaidesign/n/nec9014973d59",
+      "pubDate": "2026-12-13T11:09:04+09:00",
+      "timestamp": 1797127744000,
+      "excerpt": "「急かさずに、納期を聞きたい。」 前回のnoteで、架空のChatGPT初心者向けセミナーに、こんな広告を作りました。 この広告を見た人が、翌週、AIにこう相談したとします。 「取引先に失礼のない催促メールを書きたい。実際に練習できる講座を教えて」 ところが、講座の案内には「初心",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/348880858/rectangle_large_type_2_5996ced65a9d43646ff1f2eed8339113.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/tasty_dunlin998/n/n819a832f99e1",
       "creatorId": "tasty_dunlin998",
@@ -1645,7 +1689,7 @@
       "id": "https://note.com/kawaidesign/n/n900fb5f1cef1",
       "creatorId": "kawaidesign",
       "creatorName": "KAWAI",
-      "title": "【第4弾】 noteサムネイルプロンプト事例集（185,000文字超）",
+      "title": "【第4弾】 noteサムネイルプロンプト事例集（194,000文字超）",
       "link": "https://note.com/kawaidesign/n/n900fb5f1cef1",
       "pubDate": "2026-11-14T10:45:23+09:00",
       "timestamp": 1794620723000,
@@ -1728,50 +1772,6 @@
       "timestamp": 1794490716000,
       "excerpt": "見慣れた企業のロゴが変わると、「前のほうが好きだった」「新しいほうが今っぽい」と、つい見比べたくなります。 タカラトミーが2026年11月10日に発表したロゴ刷新も、そんなふうに眺めている方がいるかもしれません。 でも、ロゴを仕事で作ったり選んだりするなら、もう一つ見ておきたいこ",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/335284367/rectangle_large_type_2_b83fcadf2709d87933668b50a43e39de.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n822271f54d9f",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【新展開】ChatGPTに自社の情報を届ける〜Business Hubと日本の事業者が準備できること〜",
-      "link": "https://note.com/kawaidesign/n/n822271f54d9f",
-      "pubDate": "2026-11-12T18:45:11+09:00",
-      "timestamp": 1794476711000,
-      "excerpt": "「このサービス、自分の仕事にも使えますか？」 お客さんが購入前に聞きたいのは、案外こんな素朴なことです。 その質問を、会社の問い合わせ窓口へ送る前に、ChatGPTへ投げかける場面を想像してみてください。 そこで商品の説明が古かったり、対応できる範囲が曖昧だったりすると、検討に必",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335267751/rectangle_large_type_2_7dd5398c4c303d45b46a262b1c0650d2.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n6c3f303ad9e5",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【仕事の任せ方が変わる】Grok Bot 1.0の注目点〜チームで使うAIに、最初に渡したい仕事〜",
-      "link": "https://note.com/kawaidesign/n/n6c3f303ad9e5",
-      "pubDate": "2026-11-12T13:50:36+09:00",
-      "timestamp": 1794459036000,
-      "excerpt": "会議が終わって、議事録もできました。 でも、「誰が資料を直すのか」「何を確認したら次へ進めるのか」は、まだ決まっていません。 AIで文章を作る時間が短くなっても、その先の段取りが自分に残ると、忙しさはなかなか減らないものです。 日本時間の2026年11月12日に発表されたGrok",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335176428/rectangle_large_type_2_3a346f8d6ce055cb05b10899b668ebb8.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n3f3872a8a201",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【売りたい人必見】田中角栄に学ぶ交渉術〜相手が決められる条件をつくる〜",
-      "link": "https://note.com/kawaidesign/n/n3f3872a8a201",
-      "pubDate": "2026-11-12T12:34:43+09:00",
-      "timestamp": 1794454483000,
-      "excerpt": "「いいですね。社内で検討します」 その言葉を信じて待ち、資料を送り直し、気づけば次の月になっている。 この記事は、商品やサービスを提案しているのに、商談が進まない営業担当者・個人事業主・デザイナーに向けて書いています。 解決したいのは、「説明はしたのに、相手が決めない」という行き",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335148714/rectangle_large_type_2_4e22934635ee0c71d843bfe0f601979d.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/nfbdec002adff",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "気に入った色を、次の一枚へ持ち越す",
-      "link": "https://note.com/tasty_dunlin998/n/nfbdec002adff",
-      "pubDate": "2026-11-12T10:44:49+09:00",
-      "timestamp": 1794447889000,
-      "excerpt": "雨ににじんだ青灰色の景色の奥に、小さな琥珀色の灯りがあります。この色の組み合わせを、今度は晴れた海辺へ持っていけないでしょうか。 雨の絵を晴れに直すのではなく、別の一枚を始める。けれど、前の絵で目に留まったところを、少しだけ残しておく。AIで画像を作ると、そんな続け方もできます。",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335120286/rectangle_large_type_2_d276ed59a31870f1232fe101ee476273.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
