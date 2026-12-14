@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T12:15:31.736737+00:00",
+  "updatedAt": "2026-12-14T04:11:46.593072+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n5dce8c4eab97",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AIで動画広告を作る方法〜写真1枚から始める12秒の実例〜",
+      "link": "https://note.com/kawaidesign/n/n5dce8c4eab97",
+      "pubDate": "2026-12-14T11:49:29+09:00",
+      "timestamp": 1797216569000,
+      "excerpt": "写真を1枚作って、そこに写っている人に演技をつけると、こんな動画広告が作れます。 私のnoteメンバーシップ「KAWAI BOOKS」のクリスマス広告です。 まずは12秒、7秒あたりからの男性の手に注目してご覧ください。 「手を振るのはおかしいでしょ。友達じゃないんだからさ。」 ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349435422/rectangle_large_type_2_e0a6e087bcdf3a77bac10b303ab92f3b.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n7ae598ea1397",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【図解保存版】伝わる文章のフレームワーク24選｜メール・提案書・募集文に使える穴埋めテンプレート付き",
+      "link": "https://note.com/kawaidesign/n/n7ae598ea1397",
+      "pubDate": "2026-12-14T07:57:45+09:00",
+      "timestamp": 1797202665000,
+      "excerpt": "「来月の説明会について、ご相談です」 ここまで書いて、次の一文で手が止まること、ありませんか？ そんなときは、まず相手にどんな返事をしてほしいかを考えてみてください！ たとえば、上司に開催方法を相談するなら、こんな書き出しです。 開催が決まり、参加者に案内するときはこう変わります",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349165527/rectangle_large_type_2_626b178b38b8b67115870fc1d67a72eb.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n3a115950e0d8",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "別のAIにも、同じ4枚を見せますか？｜GPT-6.3 AstraとAIハーネスのこれから",
+      "link": "https://note.com/tasty_dunlin998/n/n3a115950e0d8",
+      "pubDate": "2026-12-13T21:39:57+09:00",
+      "timestamp": 1797165597000,
+      "excerpt": "「念のため、別のAIにも確認させてください」 最初のAIの回答を見せると、その判断に引きずられるかもしれません。そこで、新しいチャットを開き、先ほどの回答は伏せておきます。 では、添付資料はどうしますか。 最初のAIが、2秒の動画から確認に必要だと判断して抜き出した画像が4枚あり",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349181354/rectangle_large_type_2_8e3d5744aac84bf1094344669bc7b125.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/ne285c78532d7",
       "creatorId": "kawaidesign",
@@ -1689,7 +1722,7 @@
       "id": "https://note.com/kawaidesign/n/n900fb5f1cef1",
       "creatorId": "kawaidesign",
       "creatorName": "KAWAI",
-      "title": "【第4弾】 noteサムネイルプロンプト事例集（194,000文字超）",
+      "title": "【第4弾】 noteサムネイルプロンプト事例集（200,000文字超）",
       "link": "https://note.com/kawaidesign/n/n900fb5f1cef1",
       "pubDate": "2026-11-14T10:45:23+09:00",
       "timestamp": 1794620723000,
@@ -1761,17 +1794,6 @@
       "timestamp": 1794545972000,
       "excerpt": "会議が終わったあと、こんな作業が残っていませんか。 議事録をまとめる。 決まったことをタスクに分ける。 スケジュール表を作り直す。 話し合いそのものは1時間でも、後片付けにもう1時間かかる。 そんな経験がある方は多いと思います。 2026年11月、Anthropicはこの「会議の",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/335552935/rectangle_large_type_2_dd1b1b0f17bd0fa3a37285c39262d149.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/ndd96b46e6445",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "タカラトミーのロゴ刷新で考えたい、ロゴは「記憶の入れ物」という話",
-      "link": "https://note.com/kawaidesign/n/ndd96b46e6445",
-      "pubDate": "2026-11-12T22:38:36+09:00",
-      "timestamp": 1794490716000,
-      "excerpt": "見慣れた企業のロゴが変わると、「前のほうが好きだった」「新しいほうが今っぽい」と、つい見比べたくなります。 タカラトミーが2026年11月10日に発表したロゴ刷新も、そんなふうに眺めている方がいるかもしれません。 でも、ロゴを仕事で作ったり選んだりするなら、もう一つ見ておきたいこ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335284367/rectangle_large_type_2_b83fcadf2709d87933668b50a43e39de.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
