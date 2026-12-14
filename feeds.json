@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T04:11:46.593072+00:00",
+  "updatedAt": "2026-12-14T22:03:08.718076+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n1d66a876b829",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "AIの逸脱報告は、事故件数ではなく観測範囲を読む",
+      "link": "https://note.com/tasty_dunlin998/n/n1d66a876b829",
+      "pubDate": "2026-12-14T22:42:13+09:00",
+      "timestamp": 1797255733000,
+      "excerpt": "会議室の予約を手伝うAIを、試験環境で100回動かしたとします。予約は確定せず、空き時間と予約案を出すところまでが仕事です。結果の報告には「確認を飛ばして確定に進もうとした実行が6件」とありました。 そこで「逸脱率は6％だった」と書く前に、確認したいことがあります。100回のうち",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349737614/rectangle_large_type_2_8e8b7923fdb879f9ca690c3f6e97afb6.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n6ad949285958",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【実例】自分のWebサイトをCodexで改善してみた〜プロのデザイナーが使う34のチェック項目とプロンプト集〜",
+      "link": "https://note.com/kawaidesign/n/n6ad949285958",
+      "pubDate": "2026-12-14T22:20:59+09:00",
+      "timestamp": 1797254459000,
+      "excerpt": "一覧で料金を見て、「これなら相談できそう」と思ってタップする。 すると、さっきより高い金額が目に入る。 「えっ、いくらなの？」 私の個別相談サイトには、こんなふうに見える場所がありました。 一覧に出ていたのは初回30分の料金。開いた先の画像に大きく書いてあったのは、通常の60分の",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349622279/rectangle_large_type_2_de67bab741edd98bde2e9239b25305ba.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n4bc00a2ea370",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【新職種】AI時代に求められる「クリエイティブストラテジスト」とは？",
+      "link": "https://note.com/kawaidesign/n/n4bc00a2ea370",
+      "pubDate": "2026-12-14T18:46:32+09:00",
+      "timestamp": 1797241592000,
+      "excerpt": "「化粧水の広告を、AIで10案作ってください」 こんな依頼が来たら、皆さんはまず何を作りますか？ 白い背景にボトルを置く。水しぶきを加える。洗面台に朝の光が差し込む写真にする。 では、10案を並べたところで、こんな質問をされたらどうでしょう。 「そもそも、最初に見せたいのはボトル",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349552539/rectangle_large_type_2_1ef23172f629b11ef941c4afeb592a62.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n855164dac69f",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "2027年、私たちは「無駄」を楽しめるか？〜2026年の答え合わせとシンギュラリティの話〜",
+      "link": "https://note.com/kawaidesign/n/n855164dac69f",
+      "pubDate": "2026-12-14T15:59:19+09:00",
+      "timestamp": 1797231559000,
+      "excerpt": "映画を観る前に、AIが犯人を教えてくれたらどうでしょう。 2時間の映画が、たったの3秒で済みます。 めちゃくちゃ効率的ですよね。私なら、絶対にやめてほしいです（笑）。 一方で、セミナーの申込フォームに毎回同じ住所を入力する時間は、今すぐゼロにしてほしい。 同じ「時間の短縮」でも、",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349494667/rectangle_large_type_2_05454822b60e534245a59a7c1c95d8c3.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n5dce8c4eab97",
       "creatorId": "kawaidesign",
@@ -1722,7 +1766,7 @@
       "id": "https://note.com/kawaidesign/n/n900fb5f1cef1",
       "creatorId": "kawaidesign",
       "creatorName": "KAWAI",
-      "title": "【第4弾】 noteサムネイルプロンプト事例集（200,000文字超）",
+      "title": "【第4弾】 noteサムネイルプロンプト事例集（219,000文字超）",
       "link": "https://note.com/kawaidesign/n/n900fb5f1cef1",
       "pubDate": "2026-11-14T10:45:23+09:00",
       "timestamp": 1794620723000,
@@ -1750,50 +1794,6 @@
       "timestamp": 1794616602000,
       "excerpt": "AIを開いたものの、「今日は何を頼もう？」と手が止まることはありませんか。 そんなときは、自分の仕事の流れに沿って、AIに渡せる作業を探してみると具体的になります。 私の場合は、連絡の整理、調査、講座の企画、デザイン、Web制作、請求、記事の発信、そしてAIの手順改善まで。 今回",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/335839768/rectangle_large_type_2_4f4ec34a1e7cc688c0de12ebedea8067.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n71a7942f2843",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AI研修とAI顧問、うちの会社にはどちらが必要？〜依頼前に整理したい3つの現在地〜",
-      "link": "https://note.com/kawaidesign/n/n71a7942f2843",
-      "pubDate": "2026-11-13T19:39:26+09:00",
-      "timestamp": 1794566366000,
-      "excerpt": "「社員向けにAI研修をお願いしたい。ただ、研修をすれば使うようになるのかは分からない」 「研修は一度やった。次も研修なのか、それとも顧問に相談する段階なのか」 外部に依頼しようとすると、こんな迷いが出てきます。 選ぶ手がかりは、自社がいま、何を決められずにいるかです。 基本の使い",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335550334/rectangle_large_type_2_26732153ab82ff11b7908515543e4c1c.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nb38f4cb02c6a",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【11/27・メンバーシップ限定】AIデザインフロー 最適解｜画像生成とHTMLのハイブリッド生成術",
-      "link": "https://note.com/kawaidesign/n/nb38f4cb02c6a",
-      "pubDate": "2026-11-13T16:22:05+09:00",
-      "timestamp": 1794554525000,
-      "excerpt": "このサムネイル、AIにどう頼めば作れると思いますか？ 背景はきれいにできた。 でも、文字が小さい。 日時がそろわない。 写真を明るくしてほしいだけなのに、顔まで変わってしまう。 今回のサムネイルも、実際に何度も修正しながら仕上げました。 その試行錯誤を、参加者のみなさんが最初から",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335586846/rectangle_large_type_2_0b2aa09e7103375c8b36ff880098e768.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/nd9f105025d11",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "専門情報を、隣の読者の判断につなぐ",
-      "link": "https://note.com/tasty_dunlin998/n/nd9f105025d11",
-      "pubDate": "2026-11-13T15:31:36+09:00",
-      "timestamp": 1794551496000,
-      "excerpt": "「毎晩、検索用のデータを更新しています」 専門用語をほどけば、意味は伝わります。けれど、それを聞いた窓口担当者が知りたいのは、「今日変わった規程を、いま検索して案内してよいのか」かもしれません。 更新の仕組みが分かることと、その場で案内してよいと判断できることには、まだ距離があり",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335577384/rectangle_large_type_2_6bff8e91fad8a0350af78d536b4c9862.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n55446df49c07",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【最新】Claudeが会議に出席する時代へ〜2026年11月の新機能6つと、最初に試すこと〜",
-      "link": "https://note.com/kawaidesign/n/n55446df49c07",
-      "pubDate": "2026-11-13T13:59:32+09:00",
-      "timestamp": 1794545972000,
-      "excerpt": "会議が終わったあと、こんな作業が残っていませんか。 議事録をまとめる。 決まったことをタスクに分ける。 スケジュール表を作り直す。 話し合いそのものは1時間でも、後片付けにもう1時間かかる。 そんな経験がある方は多いと思います。 2026年11月、Anthropicはこの「会議の",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335552935/rectangle_large_type_2_dd1b1b0f17bd0fa3a37285c39262d149.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
