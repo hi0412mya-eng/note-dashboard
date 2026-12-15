@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T22:03:08.718076+00:00",
+  "updatedAt": "2026-12-15T16:29:05.466930+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,61 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n9cd7e697d660",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "禁止には、逃げ道を付ける",
+      "link": "https://note.com/tasty_dunlin998/n/n9cd7e697d660",
+      "pubDate": "2026-12-16T00:11:31+09:00",
+      "timestamp": 1797347491000,
+      "excerpt": "「原文どおり」と書かれた指示文の画像を見ました。AIのチーム編成を組むためのプロンプト集で、Parts 1から5までは一字一句そのまま写したと名乗っています。 原典を確かめると、文章は確かに実在しました。ところが、前提が落ちていました。 元の指示文は、Claudeが仕様と判断と検",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/350278112/rectangle_large_type_2_9f5fa1759a0304e9f15e9f7775e7a115.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/ndfad6b28b210",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "Codexで予告動画を作る〜縦のショートを横長の22秒に〜",
+      "link": "https://note.com/kawaidesign/n/ndfad6b28b210",
+      "pubDate": "2026-12-15T17:21:57+09:00",
+      "timestamp": 1797322917000,
+      "excerpt": "「0:14の『：』と『1』の間を詰めて。逆に『0』とは離して」 これ、私が動画の仕上げでCodexに出した指示です。 まずは、こちらの動画をご覧ください。 14秒で、画面に大きく「21:00」と出ます。 数字がこれだけ大きいと、時刻の真ん中にある小さな点が、妙に気になるんですよね",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/350068472/rectangle_large_type_2_74f1d2c4f3ae1782fda8ac212bcd6d55.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n08820540c6e0",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【最新】ChatGPTのSkydiveとは？〜話しかけてMacを操作する方法〜",
+      "link": "https://note.com/kawaidesign/n/n08820540c6e0",
+      "pubDate": "2026-12-15T10:02:54+09:00",
+      "timestamp": 1797296574000,
+      "excerpt": "「このグラフ、棒グラフに変えて。凡例は下に置いて」 画面を見ると、下に置いたせいでグラフが少し窮屈に見える。 「やっぱり右に。棒グラフはそのままで」 こんなふうに、Macの画面を見ながら、ChatGPTにその場で修正を頼めるようになりました。 日本時間の2026年12月15日、O",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349907494/rectangle_large_type_2_6d4544cb8f1eb56646f7c1014ecf5379.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n7b60fa111740",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【実例】Codexで60枚のスライドを45秒の予告動画にする方法〜そのまま使える依頼文と進行表付き〜",
+      "link": "https://note.com/kawaidesign/n/n7b60fa111740",
+      "pubDate": "2026-12-15T08:55:55+09:00",
+      "timestamp": 1797292555000,
+      "excerpt": "60枚のスライドを45秒で紹介するなら、皆さんはどの1枚を選びますか？ 私が見せ場に選んだのは、本番では使わないボツ案です。 まずは、この動画の28秒から34秒までをご覧ください。 28秒で登場するのは、ウェビナーで参加者に答えてもらう予定だった質問です。 自分で読んでみても、あ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349880715/rectangle_large_type_2_42c9126bc2ef3223315472fd073f574f.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/na4c4dab6e846",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【実測】私のクローンボイスの作り方〜Qwen3-TTSで1分の音声を作る時間と料金〜",
+      "link": "https://note.com/kawaidesign/n/na4c4dab6e846",
+      "pubDate": "2026-12-15T08:03:09+09:00",
+      "timestamp": 1797289389000,
+      "excerpt": "「この3枚の広告、何が同じだと思いますか？」 YouTubeの解説動画の冒頭で、私のクローンボイスが話す、最初の一言です。 この問いを、私の声で2回続けて聞いてみてください。 どちらも、過去の私の録音をもとにAIが読み上げています。 前半を聞いて、私がもう少し欲しいと思ったのは、",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/349862460/rectangle_large_type_2_4808b962dffc77139d7f14335a0c634a.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/tasty_dunlin998/n/n1d66a876b829",
       "creatorId": "tasty_dunlin998",
@@ -1739,61 +1794,6 @@
       "timestamp": 1794715434000,
       "excerpt": "",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/333654128/rectangle_large_type_2_572cc0382cb8f1ef02605f70d3101bef.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n404e1e0bdd5e",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "直接は作れない価値を、どう育てるか",
-      "link": "https://note.com/tasty_dunlin998/n/n404e1e0bdd5e",
-      "pubDate": "2026-11-14T19:17:10+09:00",
-      "timestamp": 1794651430000,
-      "excerpt": "「もっと幸せに暮らしたい」「信頼し合える関係をつくりたい」。どちらも、願うこと自体は自然です。 ところが、その願いをそのまま誰かへの指示にすると、少し困ります。「今日の活動で、もっと成長してください」と言われても、何をすればよいのかは分かりません。楽しい時間だったかを繰り返し尋ね",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/336002203/rectangle_large_type_2_7a0e1fe187191980386051dce6d8837c.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n586137ba364d",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIっぽいデザイン、どこから直す？ パフェの広告、本の表紙、バッグの商品画像で見比べました",
-      "link": "https://note.com/kawaidesign/n/n586137ba364d",
-      "pubDate": "2026-11-14T14:50:43+09:00",
-      "timestamp": 1794635443000,
-      "excerpt": "いちごパフェの広告をスマホで見たとき、金の飾りは目に入ったのに、いくらで食べられるのかは覚えていない。 お店が伝えたかったのは、たぶん「このパフェが980円で食べられる」ということです。 こんなとき、私はAIに「もっとおしゃれに」と頼む前に、見る人がこの一枚で知りたいことは何かを",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335942145/rectangle_large_type_2_95240ca2db12bf80b252e0caed83eb27.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n900fb5f1cef1",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【第4弾】 noteサムネイルプロンプト事例集（219,000文字超）",
-      "link": "https://note.com/kawaidesign/n/n900fb5f1cef1",
-      "pubDate": "2026-11-14T10:45:23+09:00",
-      "timestamp": 1794620723000,
-      "excerpt": "この記事のサムネイル生成プロンプトはこちら 1280×670px、比率128:67の横長noteサムネイルを、文字入りの完成画像として新規生成してください。## 背景夜の近未来クリエイティブ街区。建物のファサードが多数の横長サムネイル作品を展示する巨大なデジタルギャラリー。手前か",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335880411/rectangle_large_type_2_5f491bacf001c8e6bff803c74aa5ebe0.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n2ed0de391e60",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【📣本日限定のお知らせ】noteを書く前に、この一行を言えますか？〜次のテーマを決める4つの問い〜",
-      "link": "https://note.com/kawaidesign/n/n2ed0de391e60",
-      "pubDate": "2026-11-14T10:33:22+09:00",
-      "timestamp": 1794620002000,
-      "excerpt": "「ChatGPTの使い方について書こう」 テーマは決まったはずなのに、見出しを並べようとすると手が止まる。 あれも必要、これも説明したいと足していくうちに、誰に読んでほしかったのか分からなくなる。 そんなときは、本文を書く前にこの一行を埋めてみてください。 「［誰］の［仕事］を、",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335870747/rectangle_large_type_2_c1429d1919c5a0c77d0a8571597d12eb.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n10ac4fb7718f",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIと過ごす私の1日｜朝から夜まで、仕事で使う8つの場面と頼み方",
-      "link": "https://note.com/kawaidesign/n/n10ac4fb7718f",
-      "pubDate": "2026-11-14T09:36:42+09:00",
-      "timestamp": 1794616602000,
-      "excerpt": "AIを開いたものの、「今日は何を頼もう？」と手が止まることはありませんか。 そんなときは、自分の仕事の流れに沿って、AIに渡せる作業を探してみると具体的になります。 私の場合は、連絡の整理、調査、講座の企画、デザイン、Web制作、請求、記事の発信、そしてAIの手順改善まで。 今回",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/335839768/rectangle_large_type_2_4f4ec34a1e7cc688c0de12ebedea8067.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
