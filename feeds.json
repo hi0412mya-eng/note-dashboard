@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:53:53.398743+00:00",
+  "updatedAt": "2026-12-16T18:43:32.514388+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/tasty_dunlin998/n/na712abc762c0",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "「逸脱はゼロでした」を、どう確かめるか",
+      "link": "https://note.com/tasty_dunlin998/n/na712abc762c0",
+      "pubDate": "2026-12-16T23:48:28+09:00",
+      "timestamp": 1797432508000,
+      "excerpt": "前回の記事「AIの逸脱報告は、事故件数ではなく観測範囲を読む」の最後に、こう書きました。そのゼロを、あとからどの記録で確かめられますか。 今回は、その問いを実際に投げたあと、何を聞けば判断できるかを手順にします。報告を書く側の話ではなく、受け取って判断する側の話です。件数を見る前",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/350683991/rectangle_large_type_2_4979c93cb8b7f42739403eac6b6e79a1.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n2ee143b1e29a",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【最新】Google「Lyria 4」の始め方〜使える場所・料金・商用利用まで〜",
+      "link": "https://note.com/kawaidesign/n/n2ee143b1e29a",
+      "pubDate": "2026-12-16T18:48:08+09:00",
+      "timestamp": 1797414488000,
+      "excerpt": "動画に付けるBGM、どうやって用意していますか？ 素材サイトで何十曲も聴いて、「惜しい、ドラムだけ消せたらいいのに」と思ったことがある方は多いはずです。 2026年12月15日（米国時間）、Googleが音楽生成AI「Lyria 4（リリア 4）」を発表しました。 言葉で頼むと曲",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/350650915/rectangle_large_type_2_fbb463a50a1f43b629a177d65ecfd14b.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n9af5fbffbf35",
       "creatorId": "kawaidesign",
@@ -98,7 +120,7 @@
       "link": "https://note.com/kawaidesign/n/na4c4dab6e846",
       "pubDate": "2026-12-15T08:03:09+09:00",
       "timestamp": 1797289389000,
-      "excerpt": "「この3枚の広告、何が同じだと思いますか？」 YouTubeの解説動画の冒頭で、私のクローンボイスが話す、最初の一言です。 この問いを、私の声で2回続けて聞いてみてください。 どちらも、過去の私の録音をもとにAIが読み上げています。 前半を聞いて、私がもう少し欲しいと思ったのは、",
+      "excerpt": "「この3枚の広告、何が同じだと思いますか？」 YouTubeの解説動画の冒頭で、私のクローンボイスが話す、最初の一言です。 この問いを、私の声で2回続けて聞いてみてください。 アバターの作り方はこちら どちらも、過去の私の録音をもとにAIが読み上げています。 前半を聞いて、私がも",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/349862460/rectangle_large_type_2_4808b962dffc77139d7f14335a0c634a.png?fit=bounds&quality=85&width=1280"
     },
     {
@@ -1783,28 +1805,6 @@
       "timestamp": 1794790360000,
       "excerpt": "AIにお願いするたびに、自分が待って、確認して、次の指示を出す。 便利になったはずなのに、ずっとAIの前に座っている。 ここから一歩進めるには、何を変えればよいのでしょうか。 今回、Andrej Karpathyの公開コード、Claude Codeチームの運用、Sam Altma",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/336697839/rectangle_large_type_2_78feaabe8716f5a55280511fbd488194.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n26cae5355754",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "サム・アルトマンは、寝ている間にAIに何を任せたのか？ OpenAI dotsの使い方",
-      "link": "https://note.com/kawaidesign/n/n26cae5355754",
-      "pubDate": "2026-11-15T20:50:43+09:00",
-      "timestamp": 1794743443000,
-      "excerpt": "「前にSlackで見た、あの資料をもう一度読みたい」。サム・アルトマン氏はAIを使って10〜20分ほど探し、結局あきらめたそうです。 ところが翌日、彼のAIが見つけてきました。本人が文章だと思い込んでいたものは、実はスクリーンショットでした。本人が語った経緯はこちらです。 この続",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/336492273/rectangle_large_type_2_0f2f7bfc22c660c5bae7e5e6909f6152.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n86fff8870fb1",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "MetaのAIエージェント「Muse」の使い方",
-      "link": "https://note.com/kawaidesign/n/n86fff8870fb1",
-      "pubDate": "2026-11-15T19:14:35+09:00",
-      "timestamp": 1794737675000,
-      "excerpt": "MetaのAIエージェント「Muse（ミューズ）」には、URLを渡して、複数のページを読み比べてもらえます。 たとえば勉強会の告知には「参加者には録画をお送りします」、申込ページには「録画付きチケットは1,500円」と書いてあるとします。 これを読んだ人は、「通常チケットでも録画",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/336471622/rectangle_large_type_2_55abe07a20a76cd02ecdafdf5e8b7b6e.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
