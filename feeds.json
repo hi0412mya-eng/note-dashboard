@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:29:05.466930+00:00",
+  "updatedAt": "2026-12-16T07:53:53.398743+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n9af5fbffbf35",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "なぜAmazonのメニューは使いやすいのか？〜AIに教えたいUIデザインの工夫〜",
+      "link": "https://note.com/kawaidesign/n/n9af5fbffbf35",
+      "pubDate": "2026-12-16T16:32:43+09:00",
+      "timestamp": 1797406363000,
+      "excerpt": "万年筆を買おうとしたら、クッションになった。 何の話かというと、Webサイトのメニューの話です。 「文房具」にマウスを合わせると、右側に商品がずらっと並ぶ。 一番下にある「万年筆」をクリックしようとした瞬間、一覧が切り替わってしまう。 そんなとき、いったん「文房具」に戻って、今度",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/350479952/rectangle_large_type_2_a43b77fd7d110295dd482424f0b9caf7.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/ncdfe85085116",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【未来予測】無駄こそ最大の価値〜AIとデザイン、2027年の予想〜",
+      "link": "https://note.com/kawaidesign/n/ncdfe85085116",
+      "pubDate": "2026-12-16T12:31:39+09:00",
+      "timestamp": 1797391899000,
+      "excerpt": "住所を入力する時間は、今すぐ省きたい。 でも、映画の結末までの時間は残したい。 AIで仕事を速く進められるようになるほど、この違いが大切になると感じています。短くなるとうれしい時間もあれば、そこにいること自体を楽しみたい時間もあるからです。 私は、デザインをつくることと、AIの可",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/350472591/rectangle_large_type_2_29207c83d59b1f62f719fbc9a605e745.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n344dec14cbb0",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】Claude Code・Codexの機能逆引き辞典〜「昨日の続きをやりたい」から探す方法〜",
+      "link": "https://note.com/kawaidesign/n/n344dec14cbb0",
+      "pubDate": "2026-12-16T11:28:17+09:00",
+      "timestamp": 1797388097000,
+      "excerpt": "突然ですが、クイズです！ 昨日、Claude CodeかCodexを使って、ウェビナーの告知文を作りました。 今朝は同じフォルダで新しい会話を始め、参加者へのお礼メールを書きました。 さて、ここで昨日の告知文に修正が入ります。 昨日の会話を一覧から選んで、続きを書きたい。皆さんな",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/350463273/rectangle_large_type_2_f7862fa6a5211e66992d46ca9a0bd414.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/tasty_dunlin998/n/n9cd7e697d660",
       "creatorId": "tasty_dunlin998",
@@ -1772,28 +1805,6 @@
       "timestamp": 1794737675000,
       "excerpt": "MetaのAIエージェント「Muse（ミューズ）」には、URLを渡して、複数のページを読み比べてもらえます。 たとえば勉強会の告知には「参加者には録画をお送りします」、申込ページには「録画付きチケットは1,500円」と書いてあるとします。 これを読んだ人は、「通常チケットでも録画",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/336471622/rectangle_large_type_2_55abe07a20a76cd02ecdafdf5e8b7b6e.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nea7738450cb3",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIに同じミスをさせない設計｜月1.1万件の変更を届けたGrok Botチームの開発術",
-      "link": "https://note.com/kawaidesign/n/nea7738450cb3",
-      "pubDate": "2026-11-15T16:53:33+09:00",
-      "timestamp": 1794729213000,
-      "excerpt": "AIにコードを直してもらったのに、次の変更でまた同じミスが出る。 そんなとき、レビューで一度伝えた指摘を「次に間違えたとき、AI自身が気づける仕組み」に変える方法があります。 たとえば、画面を表示するコードに重い処理が入り、クリックしても反応が遅くなったとします。 重い処理を専用",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/336411464/rectangle_large_type_2_38185c62f3013f64467e4f9682353711.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n98620080fcea",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIは書き直せない",
-      "link": "https://note.com/tasty_dunlin998/n/n98620080fcea",
-      "pubDate": "2026-11-15T13:03:54+09:00",
-      "timestamp": 1794715434000,
-      "excerpt": "",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/333654128/rectangle_large_type_2_572cc0382cb8f1ef02605f70d3101bef.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
