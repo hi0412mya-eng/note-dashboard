@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:46:43.546694+00:00",
+  "updatedAt": "2026-12-17T06:56:41.934789+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n55d3ac635e7c",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【実例公開】AI画像を修正するたびに劣化する？プロのデザイナーが実践する「分けて作る」画像生成術",
+      "link": "https://note.com/kawaidesign/n/n55d3ac635e7c",
+      "pubDate": "2026-12-17T13:32:19+09:00",
+      "timestamp": 1797481939000,
+      "excerpt": "「人物だけ、もう少し明るく」 たったこれだけの修正で、気に入っていた笑顔まで変わったら、困りますよね。 先日公開したnoteのサムネイルで、私が最後にお願いしたのも、人物をもう少し明るく、大きくすることでした。 そのとき、二人の顔は描き直していません。 実は、その少し前には「人物",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351015712/rectangle_large_type_2_f5f25d8d72e9983d715682a2c251e563.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n8c10df8b2a37",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【最新】Meta「Muse Video 2」で何が変わった？〜30秒の音つき動画とImage 2を解説〜",
+      "link": "https://note.com/kawaidesign/n/n8c10df8b2a37",
+      "pubDate": "2026-12-17T12:19:47+09:00",
+      "timestamp": 1797477587000,
+      "excerpt": "AIで動画を作ってみたら、数秒で終わってしまった。 つなげてみたら、次の場面で主人公の顔が変わっていた。 そんな経験はありませんか？ 2026年12月16日（米国時間）、Metaが動画生成AI「Muse Video 2（ミューズ ビデオ 2）」と、画像生成AI「Muse Imag",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/350990427/rectangle_large_type_2_015e607d473f529032b57fcb14c73705.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nf38155f8adbd",
       "creatorId": "kawaidesign",
@@ -329,7 +351,7 @@
       "link": "https://note.com/kawaidesign/n/nefdfd4eead70",
       "pubDate": "2026-12-11T13:44:07+09:00",
       "timestamp": 1796964247000,
-      "excerpt": "12月18日（金）のお昼に、OpenAIのAIエージェント「Codex」を1時間で学ぶウェビナーを開催します！ 「Codexって、どんな仕事を頼めるの？」というところから、デザイナー歴14年の私が\"わかりやすい図\"を使って解説します。仕事を頼んでから結果を受け取るまでの流れをたど",
+      "excerpt": "12月18日（金）のお昼に、OpenAIのAIエージェント「Codex」を1時間で学ぶウェビナーを開催します！ 「Codexって、どんな仕事を頼めるの？」 というところから、デザイナー歴14年の私が\"わかりやすい図\"を使って解説します。仕事を頼んでから結果を受け取るまでの流れをた",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/347944355/rectangle_large_type_2_22bbec769952b7a557a13e3beb5e094c.jpeg?fit=bounds&quality=85&width=1280"
     },
     {
@@ -1783,39 +1805,6 @@
       "timestamp": 1794812402000,
       "excerpt": "買った本は家の机にあるのに、今日、本を読めそうな時間ができたのは電車の中でした。 そんなとき、私ならつり革を握ったまま、空いたほうの手でnoteを開きます。 仕事の合間にひとつ学んで、その日のうちに使うなら、私にとって最適な教材はnoteです。 理由は、読む時間の短さ以上に、読み",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/336804780/rectangle_large_type_2_d53aefac4078b3b4d59b7f6ce6343b36.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n55ad1429793c",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIと決めた。その判断基準は誰のものか",
-      "link": "https://note.com/tasty_dunlin998/n/n55ad1429793c",
-      "pubDate": "2026-11-16T13:56:44+09:00",
-      "timestamp": 1794805004000,
-      "excerpt": "AIに相談して、理由を読み、納得して決める。 最後に決めたのは自分なのだから、自分の判断だ。そう考えるのは自然です。 ただ、結論へたどり着く前に、すでに選ばれているものがあります。何を改善と呼ぶか。どの数字を比べるか。誰にとっての負担を重く見るか。AIの説明が正確でも、その選び方",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/336778883/rectangle_large_type_2_051ee72947013924c11362d44cb09412.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n373db3a55f7a",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "自由研究の枚数が足りない。そんなとき、私ならAIに何を聞くか",
-      "link": "https://note.com/kawaidesign/n/n373db3a55f7a",
-      "pubDate": "2026-11-16T13:02:53+09:00",
-      "timestamp": 1794801773000,
-      "excerpt": "夏休みの自由研究。実験は終わった。 結果も書いた。 なのに、提出するにはまだ何枚か足りない。 ここで子どもに「ChatGPTに聞いてもいい？」と言われたら、どう答えますか。 私なら、まずここまで書いたものを見せて、と言います。そのうえで、AIにこんな頼み方をしてみたいです。 私が",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/336760633/rectangle_large_type_2_d1119794611695742f0c09cc68848869.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nb25bcd2a30fa",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIを24時間働かせる方法〜世界の実践者に学ぶ「任せ方」と、川合の制作フロー〜",
-      "link": "https://note.com/kawaidesign/n/nb25bcd2a30fa",
-      "pubDate": "2026-11-16T09:52:40+09:00",
-      "timestamp": 1794790360000,
-      "excerpt": "AIにお願いするたびに、自分が待って、確認して、次の指示を出す。 便利になったはずなのに、ずっとAIの前に座っている。 ここから一歩進めるには、何を変えればよいのでしょうか。 今回、Andrej Karpathyの公開コード、Claude Codeチームの運用、Sam Altma",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/336697839/rectangle_large_type_2_78feaabe8716f5a55280511fbd488194.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
