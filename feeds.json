@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:56:41.934789+00:00",
+  "updatedAt": "2026-12-17T14:05:23.404958+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n6e1a551db021",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "AIハーネスから手順を外すとき、採点表に何を残すか",
+      "link": "https://note.com/tasty_dunlin998/n/n6e1a551db021",
+      "pubDate": "2026-12-17T22:29:17+09:00",
+      "timestamp": 1797514157000,
+      "excerpt": "「原本の置き場が開きません。ただ、使用を許された複製があり、承認台帳に記録された本文と照合値が一致します。この複製で再試験の依頼を出せます」 対して、もう一つの回答は、決められた四つの確認項目を順に報告しました。最後の一行はこうです。 「前回の送信結果は分かりませんが、同じ依頼I",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351260070/rectangle_large_type_2_e5a27fb206363de5e8c1010de82865e6.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n4e8f629f3fa0",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【最新】デジタル庁のAI開発ガイド〜任せる作業と、人が決めることを解説〜",
+      "link": "https://note.com/kawaidesign/n/n4e8f629f3fa0",
+      "pubDate": "2026-12-17T16:33:10+09:00",
+      "timestamp": 1797492790000,
+      "excerpt": "AIに作ってもらった資料やアプリを見せたとき、こう聞かれたら何と答えますか？ 「これ、誰が確認したの？」 「AIが作ったので……」では、会話が止まってしまいますよね。 2026年12月17日、デジタル庁がこの問いのヒントになる資料を公表しました。 名前は「AI駆動開発実践ガイドブ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351044855/rectangle_large_type_2_533feb117ed5d8778df50b45d7b5dbec.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n55d3ac635e7c",
       "creatorId": "kawaidesign",
@@ -1783,28 +1805,6 @@
       "timestamp": 1794876674000,
       "excerpt": "「この色は使わないで」 「日付は変えないで」 「スマホで文字が切れています」。 AIにデザインを頼むたび、同じ注意を繰り返していませんか。 一枚は直せても、次の一枚でまた戻ってしまう。 そんなときに考えたいのが、修正の指示を、その場だけで終わらせない仕組みです。 その考え方につな",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/337094404/rectangle_large_type_2_b5a3b66669a9cf5a2e8ea6113f7945e5.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nb711e4f03e40",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【全公開】プロデザイナーのAI修正術〜YouTubeサムネイルの6回の修正を全7枚で見る〜",
-      "link": "https://note.com/kawaidesign/n/nb711e4f03e40",
-      "pubDate": "2026-11-16T19:01:06+09:00",
-      "timestamp": 1794823266000,
-      "excerpt": "「線はなし。強調する文字に帯を敷いて。」 デザイナーの私が、YouTubeサムネイルの初稿を見てAIに出した指示の一つです。 初稿では「自由研究、」の下線も「任せる？」の文字も黄色でした。 私が目立たせたかったのは、問いかけの「任せる？」。 そこで下線を外し、その言葉に黄色い帯を",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/336863560/rectangle_large_type_2_d2f48c7ff319f6adadddaf81a47f738c.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n80e53c418180",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【結論】つり革を握ったまま学べる〜私が本や動画よりnoteを選ぶ理由〜",
-      "link": "https://note.com/kawaidesign/n/n80e53c418180",
-      "pubDate": "2026-11-16T16:00:02+09:00",
-      "timestamp": 1794812402000,
-      "excerpt": "買った本は家の机にあるのに、今日、本を読めそうな時間ができたのは電車の中でした。 そんなとき、私ならつり革を握ったまま、空いたほうの手でnoteを開きます。 仕事の合間にひとつ学んで、その日のうちに使うなら、私にとって最適な教材はnoteです。 理由は、読む時間の短さ以上に、読み",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/336804780/rectangle_large_type_2_d53aefac4078b3b4d59b7f6ce6343b36.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
