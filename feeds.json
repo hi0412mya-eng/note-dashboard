@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:43:32.514388+00:00",
+  "updatedAt": "2026-12-17T00:46:43.546694+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nf38155f8adbd",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【コピペで使える】dotsで「自分待ち」の仕事だけを毎朝受け取る方法〜3つの案件で試す〜",
+      "link": "https://note.com/kawaidesign/n/nf38155f8adbd",
+      "pubDate": "2026-12-17T08:20:13+09:00",
+      "timestamp": 1797463213000,
+      "excerpt": "朝、パソコンを開いたら、チャットもメールも通知でいっぱい。 皆さんは、どれから開きますか？ いちばん新しい通知から順に見ていくと、こんなことが起きます。 昨日の夕方に届いた「確認お願いします」が、下に埋もれる。 その間、相手は私の返事を待ったまま、次の作業に進めません。 私が朝い",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/350893808/rectangle_large_type_2_d1b359bb51b1a77526008401850addc0.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/tasty_dunlin998/n/na712abc762c0",
       "creatorId": "tasty_dunlin998",
