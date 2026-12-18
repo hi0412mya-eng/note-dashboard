@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:25:39.170215+00:00",
+  "updatedAt": "2026-12-18T04:29:01.146263+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nead87a56240d",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【初級編】はじめてのAIアプリ〜Claudeでメールの下書きを作ろう〜",
+      "link": "https://note.com/kawaidesign/n/nead87a56240d",
+      "pubDate": "2026-12-18T11:49:44+09:00",
+      "timestamp": 1797562184000,
+      "excerpt": "「取引先に打ち合わせの日時を変更できるか聞きたいです。失礼のないように、短めに。件名も付けてください」 Claudeにメールを頼むたびに、最後の「短めに」「件名も付けて」を何度も書いていませんか？ 毎回同じお願いをしているなら、その部分をボタンにしてしまいましょう。 今回作るのは",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351451562/rectangle_large_type_2_4ee670c54bad2eab5dcf90bfb2bb79ec.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/naa5a754f0bff",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【🔰初心者向け】AIの正しい使い方〜ChatGPT・Claudeの公式ガイドと、私の実例で考える3つの確認〜",
+      "link": "https://note.com/kawaidesign/n/naa5a754f0bff",
+      "pubDate": "2026-12-18T09:16:28+09:00",
+      "timestamp": 1797552988000,
+      "excerpt": "ChatGPTやClaudeに文章を作ってもらったけれど、「このまま仕事で使っていいのかな」と迷ったことはありませんか。 読みやすい文章でも、事実が違っていたり、伝えたいことが抜けていたりすることがあります。 この記事では、AIが作った文章や画像を仕事で使う前に、何を確認し、どう",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351403714/rectangle_large_type_2_fab936f3cd261ce27d57ee202d8b9b53.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/tasty_dunlin998/n/n6e1a551db021",
       "creatorId": "tasty_dunlin998",
@@ -1772,39 +1794,6 @@
       "timestamp": 1794897413000,
       "excerpt": "AIに作業を頼んだのに、結局すべて自分で見直している。 AIを2つ、3つと同時に動かしてみたら、確認する量が増えて余計に疲れた。 そんな経験はありませんか。 この悩みに、かなり具体的な答えを出しているエンジニアがいます。 React Compilerの開発に関わり、現在はGrok",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/337200496/rectangle_large_type_2_df8131c8d864d2943d97985de171e29b.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/ndc8a7da56e88",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】作りたいものから選べる、川合のAIプロンプト見本帳〜ロゴ、Web、動画、メールの返信まで79本〜",
-      "link": "https://note.com/kawaidesign/n/ndc8a7da56e88",
-      "pubDate": "2026-11-17T12:00:16+09:00",
-      "timestamp": 1794884416000,
-      "excerpt": "来週のセミナーに向けて、告知画像を1枚作りたい。 タイトルはもう決まっている。 こういう日に私が欲しいのは、画像生成の入門書よりも「この見た目で、講座名を入れ替えたらどうなる？」と試せる見本です。 これまで私がnoteに載せてきたプロンプトから、作りたいもの・片づけたい仕事別に7",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337101704/rectangle_large_type_2_436f6ea31f2c53d61bcebcd8b3737fa7.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n090e84fc99c9",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIへの依頼は、問いの順番で決まる",
-      "link": "https://note.com/tasty_dunlin998/n/n090e84fc99c9",
-      "pubDate": "2026-11-17T11:49:51+09:00",
-      "timestamp": 1794883791000,
-      "excerpt": "AIに聞けば、答えはすぐに返ってきます。 文章も、表も、計画の形も整っています。以前なら数日かかっていた下書きが、数分で手元に届きます。 それなのに、「使えなかった」という声は減りません。 私自身、AIへの依頼の組み立て方を、1,100件を超える記事で扱ってきました。その過程で、",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/336997523/rectangle_large_type_2_f02a9413650c38c1184706df07d544a0.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n441b07796adc",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "デザインハーネスとは？AIに毎回同じ修正を頼まないための仕組み",
-      "link": "https://note.com/kawaidesign/n/n441b07796adc",
-      "pubDate": "2026-11-17T09:51:14+09:00",
-      "timestamp": 1794876674000,
-      "excerpt": "「この色は使わないで」 「日付は変えないで」 「スマホで文字が切れています」。 AIにデザインを頼むたび、同じ注意を繰り返していませんか。 一枚は直せても、次の一枚でまた戻ってしまう。 そんなときに考えたいのが、修正の指示を、その場だけで終わらせない仕組みです。 その考え方につな",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337094404/rectangle_large_type_2_b5a3b66669a9cf5a2e8ea6113f7945e5.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
