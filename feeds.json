@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:29:01.146263+00:00",
+  "updatedAt": "2026-12-18T10:58:30.418283+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n01e1f7168b03",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "フェンダーを一つ足したら、どの「合格」を取り直すか",
+      "link": "https://note.com/tasty_dunlin998/n/n01e1f7168b03",
+      "pubDate": "2026-12-18T19:51:14+09:00",
+      "timestamp": 1797591074000,
+      "excerpt": "バイクの前輪まわりを設計していて、タイヤとフレームが触れないことを確認したとします。そこへ、泥よけのフェンダーを一つ足す。前の検査を全部回し直して、また全件合格でした。 これで、フェンダーを付けた状態でも大丈夫だと言えるでしょうか。 検査がタイヤとフレームの組み合わせしか見ていな",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351689673/rectangle_large_type_2_b82c43a5483067ee46636ec7d77b1396.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n13eae2811dba",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【公式事例】開発元はClaude Codeをどう使う？〜法務・広告・デザインまで全10部門〜",
+      "link": "https://note.com/kawaidesign/n/n13eae2811dba",
+      "pubDate": "2026-12-18T19:34:10+09:00",
+      "timestamp": 1797590050000,
+      "excerpt": "「Claude Codeって、エンジニアがプログラムを書くための道具でしょう？」 そう思って、まだ開いていない方も多いのではないでしょうか。 実は、開発元のAnthropicは、社内の10部門がClaude Codeをどう使っているかを公式資料にまとめています。 その10部門には",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351677708/rectangle_large_type_2_767190eb3ed8a943eb5fe7771cbef294.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/ncc2293f1f77e",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【12/25・メンバーシップ限定】川合と振り返る、2026年のAI〜AIに任せられる仕事は、どこまで増えた？〜",
+      "link": "https://note.com/kawaidesign/n/ncc2293f1f77e",
+      "pubDate": "2026-12-18T16:01:48+09:00",
+      "timestamp": 1797577308000,
+      "excerpt": "2026年、皆さんはAIにどんな仕事を任せましたか？ 1月にClaude Cowork、2月にNano Banana 2、9月にOpenAIのdots。 毎月のように新しい名前が登場して、追いかけるだけで一年が終わった方も多いと思います。 「ニュースは見ていたけれど、結局、自分の",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351574738/rectangle_large_type_2_cfd7dd4815be4616ebdad73103fb5554.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n042f42e1980a",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【実例公開】プロのデザイナーはUIのどこを見ている？AIにレビューさせてみた",
+      "link": "https://note.com/kawaidesign/n/n042f42e1980a",
+      "pubDate": "2026-12-18T15:10:31+09:00",
+      "timestamp": 1797574231000,
+      "excerpt": "突然ですが、友人と2人で体験レッスンに行くことになりました。 予約サイトで日時と人数を選ぶと、こんな画面が出てきます。 友人に「全部でいくら？」と聞かれたら、何と答えますか？ 3,000円でしょうか。6,000円でしょうか。 では、金額を確かめるために「次へ」を押せますか？ ここ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351538031/rectangle_large_type_2_caae43ea841e7a498e268a371eaafa2d.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nead87a56240d",
       "creatorId": "kawaidesign",
@@ -1772,28 +1816,6 @@
       "timestamp": 1794961395000,
       "excerpt": "「今回も、前回と同じ感じでお願いします。」 AIにもそう頼みたいのに、前回のファイルを探し、ルールを説明し、また同じ修正をしている。 この記事は、AIを日々使っていて、そろそろ一問一答から「仕事を任せる使い方」へ進みたい方に向けて書きました。 私が記事・研修資料・画像・請求書など",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/337469953/rectangle_large_type_2_f480c832aee30f63d028e90e6bee7d09.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n5ed3a787352f",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【🔰初学者向け】企画書の構成に迷ったら〜3行のメモからAIで構成案を作る方法〜",
-      "link": "https://note.com/kawaidesign/n/n5ed3a787352f",
-      "pubDate": "2026-11-17T18:11:01+09:00",
-      "timestamp": 1794906661000,
-      "excerpt": "やりたいことは決まっているのに、企画書の1行目で手が止まる「AIで仕事を少し楽にしたい。でも、最初に何を頼めばいいんだろう」。 そんなときに試せるのが、次に書く企画書の見出しを考えてもらうことです。 やりたいことを人には話せるのに、白紙を前にすると最初の一行で迷う。 そんな企画が",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337210679/rectangle_large_type_2_ed94b0285e6ff0f17ce228a4cf99486c.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/ncab2c4b2d46c",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】Lauren Tanに学ぶAI活用術〜月4,000件の変更を支える「信頼が先」の5つの習慣〜",
-      "link": "https://note.com/kawaidesign/n/ncab2c4b2d46c",
-      "pubDate": "2026-11-17T15:36:53+09:00",
-      "timestamp": 1794897413000,
-      "excerpt": "AIに作業を頼んだのに、結局すべて自分で見直している。 AIを2つ、3つと同時に動かしてみたら、確認する量が増えて余計に疲れた。 そんな経験はありませんか。 この悩みに、かなり具体的な答えを出しているエンジニアがいます。 React Compilerの開発に関わり、現在はGrok",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337200496/rectangle_large_type_2_df8131c8d864d2943d97985de171e29b.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
