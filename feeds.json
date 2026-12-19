@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:04:50.210137+00:00",
+  "updatedAt": "2026-12-19T23:45:52.812885+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/ne6c550a09415",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【大公開】私だけのAI仕事環境「KAWAI OS」を作ってみた",
+      "link": "https://note.com/kawaidesign/n/ne6c550a09415",
+      "pubDate": "2026-12-20T07:38:50+09:00",
+      "timestamp": 1797719930000,
+      "excerpt": "「最後の案内、あと2秒だけ長くしてください」 前の記事では、スライド3枚から10秒の紹介動画を作る方法を、noteで紹介しました。 その動画を見た方から、こんな修正を頼まれたとします。 動画を一緒に見ていた人なら、何を直すか、すぐ分かりますよね。 では、翌朝、パソコンを開いて、新",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352428479/rectangle_large_type_2_794f32a7dc684fa9d9ae622823dd20aa.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n929a59a13637",
       "creatorId": "kawaidesign",
