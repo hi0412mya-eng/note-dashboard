@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:16:46.802275+00:00",
+  "updatedAt": "2026-12-19T05:58:08.874375+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n81d605c1b298",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【最新】GPT-Live-1.2とは？〜ChatGPTにカメラで見せて話す方法〜",
+      "link": "https://note.com/kawaidesign/n/n81d605c1b298",
+      "pubDate": "2026-12-19T11:29:13+09:00",
+      "timestamp": 1797647353000,
+      "excerpt": "「このスマホの設定、どこを押せばいいの？」 そう聞きながら、ChatGPTに画面を見せて、その場で案内してもらえるようになりました。 2026年12月18日、OpenAIがChatGPTの新しい音声モデル「GPT-Live-1.2」を発表。 話す・聞くに加えて、カメラや共有した画",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351957816/rectangle_large_type_2_6e4625cdf8d556ea0f4af3510fee1d5f.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n0432237e634f",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "AIエージェントは、並列ではなく直列につなぐ",
+      "link": "https://note.com/tasty_dunlin998/n/n0432237e634f",
+      "pubDate": "2026-12-19T10:57:45+09:00",
+      "timestamp": 1797645465000,
+      "excerpt": "",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351681160/rectangle_large_type_2_488259a647213adc578289d43b19d1ee.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n72a08dd05cd5",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【コピペで使える】体験メモを記事・X投稿に変えるストーリーテリングのプロンプト",
+      "link": "https://note.com/kawaidesign/n/n72a08dd05cd5",
+      "pubDate": "2026-12-19T09:17:04+09:00",
+      "timestamp": 1797639424000,
+      "excerpt": "「AIに記事を書いてもらうと、間違ってはいないけれど、誰が書いても同じ文章になる」 そんなときは、伝えたい結論に、その考えに至った小さな出来事を添えてみてください。 たとえば「提案では、相手の話を聞くことが大切です」という説明に、「説明用の資料ばかり増やしていた」「打ち合わせの最",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/351937969/rectangle_large_type_2_6a6b07ae4ad3d66d3b901c0a5fb3819c.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/tasty_dunlin998/n/n01e1f7168b03",
       "creatorId": "tasty_dunlin998",
@@ -1772,50 +1805,6 @@
       "timestamp": 1794993075000,
       "excerpt": "AIで広告画像を作ったあと、「もっとシンプルに」と頼むべきか迷うことはありませんか。 私は、AIで作ったパンの告知画像で装飾を減らした案を試し、最終的に発売日のリボンを残しました。 残した理由は、発売日を見つける手掛かりと、お店の温かい印象をつくる役割があったからです。 飾りの少",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/337617966/rectangle_large_type_2_c700609061bd324c85f2ed585d1ce082.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n9ef121481578",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIは本当に図表を読めないのか？――「AIに聞いたら、そう言っていた」の落とし穴",
-      "link": "https://note.com/tasty_dunlin998/n/n9ef121481578",
-      "pubDate": "2026-11-18T14:03:28+09:00",
-      "timestamp": 1794978208000,
-      "excerpt": "「このAIは、PDFの図表を読めないみたいです」 生成AIの活用について話していると、そんな声を聞くことがあります。 実際に資料を添付して質問しても、グラフの内容が回答に反映されない。図表の配置を無視した説明になる。そこでAIに「図や表を認識できますか？」と尋ねると、「抽出したテ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337178144/rectangle_large_type_2_608ecefd0e6f5f182fc7cb3233632531.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n58f54745a4f5",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【速報】GPT-6.2 Astra・Solで何が変わった？資料づくりと仕事の任せ方をやさしく解説",
-      "link": "https://note.com/kawaidesign/n/n58f54745a4f5",
-      "pubDate": "2026-11-18T12:15:50+09:00",
-      "timestamp": 1794971750000,
-      "excerpt": "AIに資料を作ってもらったのに、文字を減らし、図を直し、会社の書式に合わせているうちに時間が過ぎていた。 新しいモデルを選ぶとき、知りたいのは「テストで何点取ったか」以上に、この手直しがどこまで減るかではないでしょうか。 OpenAIが発表したGPT-6.2 AstraとSolの",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337529761/rectangle_large_type_2_980eb2f588c05ce2a1c8ecfe9bc5d80b.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/nc54e92b034d7",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIの訂正は、プロンプトに書くな",
-      "link": "https://note.com/tasty_dunlin998/n/nc54e92b034d7",
-      "pubDate": "2026-11-18T11:20:33+09:00",
-      "timestamp": 1794968433000,
-      "excerpt": "Lauren Tan氏のGrok Bot実践から読む、信頼ピラミッドと訂正の置き場所 エージェントが同じ失敗をするたびに、やることが決まってきました。 チャットで指摘する。次に、プロンプトへ1行足す。それでも繰り返すなら、ルールファイルへ書き足す。ファイルは少しずつ育ち、指示は少",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337319398/rectangle_large_type_2_a0fd4dad66b368a8a684f98f656a809f.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n1aa432a0a569",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【大公開】KAWAIのAI設計術〜12の仕事で、Codexにどこまで任せるか〜",
-      "link": "https://note.com/kawaidesign/n/n1aa432a0a569",
-      "pubDate": "2026-11-18T09:23:15+09:00",
-      "timestamp": 1794961395000,
-      "excerpt": "「今回も、前回と同じ感じでお願いします。」 AIにもそう頼みたいのに、前回のファイルを探し、ルールを説明し、また同じ修正をしている。 この記事は、AIを日々使っていて、そろそろ一問一答から「仕事を任せる使い方」へ進みたい方に向けて書きました。 私が記事・研修資料・画像・請求書など",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337469953/rectangle_large_type_2_f480c832aee30f63d028e90e6bee7d09.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
