@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:58:08.874375+00:00",
+  "updatedAt": "2026-12-19T11:50:57.245060+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nb923a2a5620a",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【スターターキット付】AIの分身があなたの代わりに解説！〜動画編集もYouTube投稿もAIに任せる方法〜",
+      "link": "https://note.com/kawaidesign/n/nb923a2a5620a",
+      "pubDate": "2026-12-19T15:16:10+09:00",
+      "timestamp": 1797660970000,
+      "excerpt": "この動画の最初の11秒だけ、音を出して見てみてください。 「Claude Codeを、法務の人が使って、何を作ったと思いますか？」 画面に映っているのは私の顔です。 聞こえてくるのも、私の声です。 でも、このセリフをカメラの前でしゃべったことは、一度もありません。 写真をもとに作",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352079276/rectangle_large_type_2_ae51e3ee0e4664ac208d5b504cd82f1c.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n81d605c1b298",
       "creatorId": "kawaidesign",
@@ -1783,28 +1794,6 @@
       "timestamp": 1795008560000,
       "excerpt": "「タスク管理アプリを作って」とAIに頼むと、一覧も、追加ボタンも、グラフもある画面ができた。 でも同僚に渡したら、「今日やる仕事は、どこを見ればいいの？」と聞かれる。 こんな場面で、次にAIへ何を頼めばよいでしょうか。 色を変えるか、機能を足すか、その前に確かめたいのが、使う人が",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/337760714/rectangle_large_type_2_7bd292bc5524e870aa467b9f845ce4ff.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n228a977db5f5",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【これ1本でOK】Gemini 4 Hydrogen 完全解説",
-      "link": "https://note.com/kawaidesign/n/n228a977db5f5",
-      "pubDate": "2026-11-18T19:17:42+09:00",
-      "timestamp": 1794997062000,
-      "excerpt": "「新しいGeminiが出た。でも、自分はどれを使えばいいの？」 Hydrogen、Argon、Carbon。 （追記: Neonというのも出ました） 名前だけを見ると、AIのニュースを読んでいたはずが、化学の授業に迷い込んだ気分になります。 今回のGemini 4 Hydroge",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337680996/rectangle_large_type_2_a24dafe8c9e82e7cb86d2da164a2d051.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n272f7ad8bd6e",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【実録】AIで作った広告画像、シンプルにすればいい？私がリボンを残した理由",
-      "link": "https://note.com/kawaidesign/n/n272f7ad8bd6e",
-      "pubDate": "2026-11-18T18:11:15+09:00",
-      "timestamp": 1794993075000,
-      "excerpt": "AIで広告画像を作ったあと、「もっとシンプルに」と頼むべきか迷うことはありませんか。 私は、AIで作ったパンの告知画像で装飾を減らした案を試し、最終的に発売日のリボンを残しました。 残した理由は、発売日を見つける手掛かりと、お店の温かい印象をつくる役割があったからです。 飾りの少",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337617966/rectangle_large_type_2_c700609061bd324c85f2ed585d1ce082.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
