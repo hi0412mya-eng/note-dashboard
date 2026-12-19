@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:50:57.245060+00:00",
+  "updatedAt": "2026-12-19T16:41:12.778494+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n929a59a13637",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【練習素材付き】スライド3枚で紹介動画を作る方法〜Codexで10秒動画に挑戦〜",
+      "link": "https://note.com/kawaidesign/n/n929a59a13637",
+      "pubDate": "2026-12-19T22:47:23+09:00",
+      "timestamp": 1797688043000,
+      "excerpt": "セミナーの告知に、表紙を1枚。これで講座の名前は伝わります。 では、参加すると何ができるようになるかまで、伝わるでしょうか？ たとえば、スライドの作り方を教える講座なら、私はこの3場面を見せます。 左から、動画の1秒、5秒、9秒の画面です。真ん中の1枚に注目してください。 「お申",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352307988/rectangle_large_type_2_ef8a81d8364deac038e9f3eef270155a.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nb923a2a5620a",
       "creatorId": "kawaidesign",
@@ -1783,17 +1794,6 @@
       "timestamp": 1795056061000,
       "excerpt": "「明日の朝までに、週報をまとめておいてください」 AIにこう頼んで、画面を閉じられるようになったとします。翌朝、文章はきれいに整っています。けれど、障害対応の欄には「解消済み」とあり、元のチケットには「暫定復旧、再発の有無を監視中」と書いてある。さらに、先週の宛先を使って顧客に送",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/337932773/rectangle_large_type_2_c498c16b17ecb553c8f075a1678d3e64.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nadb21a2cbf3c",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIで作ったアプリを「使える」に変える、人間中心設計（HCD）入門",
-      "link": "https://note.com/kawaidesign/n/nadb21a2cbf3c",
-      "pubDate": "2026-11-18T22:29:20+09:00",
-      "timestamp": 1795008560000,
-      "excerpt": "「タスク管理アプリを作って」とAIに頼むと、一覧も、追加ボタンも、グラフもある画面ができた。 でも同僚に渡したら、「今日やる仕事は、どこを見ればいいの？」と聞かれる。 こんな場面で、次にAIへ何を頼めばよいでしょうか。 色を変えるか、機能を足すか、その前に確かめたいのが、使う人が",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337760714/rectangle_large_type_2_7bd292bc5524e870aa467b9f845ce4ff.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
