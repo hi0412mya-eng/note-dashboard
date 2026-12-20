@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:45:52.812885+00:00",
+  "updatedAt": "2026-12-20T04:03:54.990139+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -1772,39 +1772,6 @@
       "timestamp": 1795092685000,
       "excerpt": "「青いストールの、おしゃれな広告を作ってください」 この指示で、朝の光が差す部屋に、きれいに畳んだストールが置かれた画像ができたとします。色はよくわかる。 でも、この商品のよさが「広げると肩まですっぽり包めること」だったら、畳んだ瞬間に、いちばん見せたい特徴が消えています。 私な",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/338138484/rectangle_large_type_2_09c08614e5b558ec51d8c151847f1d0a.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nf4c63e2e0ba5",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【Gemini 4 Neon】HydrogenとCarbonの間に登場。いつ選ぶ？性能・料金・使える場所を解説",
-      "link": "https://note.com/kawaidesign/n/nf4c63e2e0ba5",
-      "pubDate": "2026-11-19T12:31:05+09:00",
-      "timestamp": 1795059065000,
-      "excerpt": "「また新しいGeminiが出た。今度はNeon？」 Hydrogen、Argon、Carbon、そしてNeon。 周期表の暗記テストのようですが、仕事で知りたいことはシンプルです。 どの仕事なら、Neonを選ぶ価値があるのか。 Googleは2026年11月18日、Gemini ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337947547/rectangle_large_type_2_0e6b3aa7244ec4cba39d90b9ec3d59f2.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nec043db2b81b",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【完全保存版】noteを書こう！ AIと進める全手順〜企画・本文・レビュー・画像・下書きまで、実践講座を画面で追体験〜",
-      "link": "https://note.com/kawaidesign/n/nec043db2b81b",
-      "pubDate": "2026-11-19T12:00:53+09:00",
-      "timestamp": 1795057253000,
-      "excerpt": "「記事を書いて」とAIに頼めば、文章は出てくる。 でも、自分の名前で公開できる1本に仕上げるところで、手が止まっていませんか。 何をテーマにすればいいのか。 出てきた文章は、この内容で読者に伝わるのか。 サムネイルや図解は、どう頼めば記事に合うものになるのか。 一つずつ調べている",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337918936/rectangle_large_type_2_e21c1dd12a7b4706074737aa9e9ea4f9.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n1b8084016163",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "Geminiエージェントに仕事を渡した後、人間には何の設計が残るのか",
-      "link": "https://note.com/tasty_dunlin998/n/n1b8084016163",
-      "pubDate": "2026-11-19T11:41:01+09:00",
-      "timestamp": 1795056061000,
-      "excerpt": "「明日の朝までに、週報をまとめておいてください」 AIにこう頼んで、画面を閉じられるようになったとします。翌朝、文章はきれいに整っています。けれど、障害対応の欄には「解消済み」とあり、元のチケットには「暫定復旧、再発の有無を監視中」と書いてある。さらに、先週の宛先を使って顧客に送",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/337932773/rectangle_large_type_2_c498c16b17ecb553c8f075a1678d3e64.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
