@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:38:01.345244+00:00",
+  "updatedAt": "2026-12-20T15:58:47.796087+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nd9e10d0d01a4",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】AIに伝えるデザインの指示〜コピペで使える168項目〜",
+      "link": "https://note.com/kawaidesign/n/nd9e10d0d01a4",
+      "pubDate": "2026-12-20T21:28:47+09:00",
+      "timestamp": 1797769727000,
+      "excerpt": "「168」のうち、動かしたかったのは「1」だけでした。 先日、私がAIに伝えているデザインのルールを、1枚の図解にまとめました。最後まで気になったのが、右上にある「168項目」の数字です。 最初は「6」と「8」がくっついて見えました。そこを直すと、今度は「1」と「6」の間が少し広",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352757128/rectangle_large_type_2_b54e1d5e8a7a019ab8b2dcd220de9dc7.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n25c1d23c2b31",
       "creatorId": "kawaidesign",
@@ -1783,17 +1794,6 @@
       "timestamp": 1795132661000,
       "excerpt": "AIで動画を作ってみて、こう思ったことはありませんか。 「映像はきれい。でも、何も感じない」 2026年11月13日に開催したウェビナーの予告CMを、AIで作りました。 1本目は、光も質感も申し分ない仕上がりでした。 それなのに、見終わったときに心が動かなかったのです。 そこで物",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/332852791/rectangle_large_type_2_44118a3983b0ff171e15b0569b7c78c2.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nc8adc3fdeea3",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIで商品広告を作るなら、まず「どこを見れば特徴がわかるか」を書く【コピペ用プロンプト付き】",
-      "link": "https://note.com/kawaidesign/n/nc8adc3fdeea3",
-      "pubDate": "2026-11-19T21:51:25+09:00",
-      "timestamp": 1795092685000,
-      "excerpt": "「青いストールの、おしゃれな広告を作ってください」 この指示で、朝の光が差す部屋に、きれいに畳んだストールが置かれた画像ができたとします。色はよくわかる。 でも、この商品のよさが「広げると肩まですっぽり包めること」だったら、畳んだ瞬間に、いちばん見せたい特徴が消えています。 私な",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/338138484/rectangle_large_type_2_09c08614e5b558ec51d8c151847f1d0a.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
