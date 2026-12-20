@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:03:54.990139+00:00",
+  "updatedAt": "2026-12-20T10:38:01.345244+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n25c1d23c2b31",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【作例付き】自分だけのAIキャラクターを作る方法",
+      "link": "https://note.com/kawaidesign/n/n25c1d23c2b31",
+      "pubDate": "2026-12-20T18:55:26+09:00",
+      "timestamp": 1797760526000,
+      "excerpt": "前回のnoteの表紙です。真ん中の私を描くために、AIにどんな写真を見せたと思いますか？ 真ん中に、黒いジャケットを着た私が一人。周りには、赤、青、緑、黄色のチャットボットがいます。 この絵を作るとき、私はAIに5枚の画像を渡しました。 私の顔写真は、一枚も添えていません。代わり",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352753225/rectangle_large_type_2_467cb0c59701ba6ba4bf61638d16304c.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n35c55c9df1fe",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "99%と1%のあいだ",
+      "link": "https://note.com/tasty_dunlin998/n/n35c55c9df1fe",
+      "pubDate": "2026-12-20T17:05:41+09:00",
+      "timestamp": 1797753941000,
+      "excerpt": "投資家のElad Gilさんが、12月18日の朝にXへ長い文章を投稿しました。題名は「AI 10X acceleration in 2027」。2027年にAIがさらに加速するという見立てを並べたもので、本人は冒頭で、予測の多くはたぶん間違っていると断っています。 その中で、私が",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352636738/rectangle_large_type_2_530af736c23d34aa7ea4b6fb46e68484.jpeg?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/ne6c550a09415",
       "creatorId": "kawaidesign",
@@ -65,7 +87,7 @@
       "link": "https://note.com/tasty_dunlin998/n/n0432237e634f",
       "pubDate": "2026-12-19T10:57:45+09:00",
       "timestamp": 1797645465000,
-      "excerpt": "",
+      "excerpt": "AIエージェントを2つ使うとき、置き方には2通りあります。 1つは、依頼する人の下に2つのチームを横に並べる置き方です。もう1つは、エージェント同士を縦につなぎ、上のエージェントが下のエージェントに仕事を渡す置き方です。 この記事で示したいのは、後者の置き方です。常時動いている側",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/351681160/rectangle_large_type_2_488259a647213adc578289d43b19d1ee.jpeg?fit=bounds&quality=85&width=1280"
     },
     {
