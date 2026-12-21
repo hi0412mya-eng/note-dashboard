@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:12:21.510296+00:00",
+  "updatedAt": "2026-12-21T04:37:13.969904+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n2a76e8684806",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】AIデザイン添削プロンプト〜コピペで使える120項目〜",
+      "link": "https://note.com/kawaidesign/n/n2a76e8684806",
+      "pubDate": "2026-12-21T11:33:19+09:00",
+      "timestamp": 1797820399000,
+      "excerpt": "「予約する」ボタンを、もっと目立たせたい。 みなさんなら、AIにどう頼みますか？ たとえば、画面の下に「戻る」と「予約する」が並んでいて、どちらも青地に白文字。大きさも同じです。 ここで私が変えるのは、「戻る」のほうです。 「予約する」は青いまま。「戻る」を白地に青い枠と青文字に",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353095075/rectangle_large_type_2_f32342f30b8ebacb28e54c644ca27f5b.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nc0bc7021d719",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "2027年のデザイントレンド〜コピペで試せる画像生成プロンプト10選〜",
+      "link": "https://note.com/kawaidesign/n/nc0bc7021d719",
+      "pubDate": "2026-12-21T09:47:09+09:00",
+      "timestamp": 1797814029000,
+      "excerpt": "クリームソーダの上に、赤いさくらんぼが1粒。 このさくらんぼに小さな浮き輪をつけて、アイスが溶けたところに浮かべたら、ちょっとかわいくないですか？ では、少し引いて、窓から光が差し込むテーブルと、グラスの隣の空いた席まで写したらどうでしょう。 今度は、静かな午後の喫茶店が浮かんで",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353058270/rectangle_large_type_2_5a24ec298e690451c7468927445ef40a.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nd9e10d0d01a4",
       "creatorId": "kawaidesign",
@@ -1772,28 +1794,6 @@
       "timestamp": 1795168701000,
       "excerpt": "セミナーのテーマは決まったのに、「何から話して、どこに何分使えばいいか」で手が止まる。 そんな登壇者・研修担当者に向けて、目的と聞き手から選べる28の構成テンプレートをまとめました。 60分の実演セミナー、90分の研修、30分の説明会など、時間配分つきで使えます。 この記事で分か",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/338467028/rectangle_large_type_2_098209800bf9ca545e2466ca09203a39.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nf52c34f197e7",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "デザイン指示書テンプレート｜人にもAIにも伝わる記入例と6つの作例",
-      "link": "https://note.com/kawaidesign/n/nf52c34f197e7",
-      "pubDate": "2026-11-20T12:02:30+09:00",
-      "timestamp": 1795143750000,
-      "excerpt": "「おしゃれにしてください」と頼んだら、確かにきれいな画像はできた。 でも、何の広告か分かりにくいし、申し込みたくなる感じもしない。 そこで「もっと高級に」「もっと目立たせて」と指示すると、今度は飾りばかりが増えていく。 こうしたすれ違いを減らすために、案件ごとに変える「記入欄」と",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/338308152/rectangle_large_type_2_e3bfd8c230fcf263ce4b8e1fd507f3e0.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/na91f8b4dfbfc",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【全手順】AI動画の「きれいなのに心が動かない」を抜け出す〜30秒CMを作り直した7工程〜",
-      "link": "https://note.com/kawaidesign/n/na91f8b4dfbfc",
-      "pubDate": "2026-11-20T08:57:41+09:00",
-      "timestamp": 1795132661000,
-      "excerpt": "AIで動画を作ってみて、こう思ったことはありませんか。 「映像はきれい。でも、何も感じない」 2026年11月13日に開催したウェビナーの予告CMを、AIで作りました。 1本目は、光も質感も申し分ない仕上がりでした。 それなのに、見終わったときに心が動かなかったのです。 そこで物",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/332852791/rectangle_large_type_2_44118a3983b0ff171e15b0569b7c78c2.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
