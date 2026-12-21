@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:37:13.969904+00:00",
+  "updatedAt": "2026-12-21T12:43:32.004355+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n6a85f1d9c5e2",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "デザインは小売業より稼ぐ？〜英国の数字で見る、デザインへの投資価値〜",
+      "link": "https://note.com/kawaidesign/n/n6a85f1d9c5e2",
+      "pubDate": "2026-12-21T21:26:09+09:00",
+      "timestamp": 1797855969000,
+      "excerpt": "「デザインにお金をかけて、本当に売上は変わるの？」 予算を決める場で、こう聞かれて答えに詰まった経験はありませんか？ 答えるヒントになるのが、英国のデザイン振興機関Design Councilが2026年9月に公表した「Design Economy 2026」です。 3年ごとに出",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353329553/rectangle_large_type_2_5633319daa33cceefe68219d61db31ea.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n06202a2a88a4",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "整った案を前に、自分の目を残す",
+      "link": "https://note.com/tasty_dunlin998/n/n06202a2a88a4",
+      "pubDate": "2026-12-21T19:06:38+09:00",
+      "timestamp": 1797847598000,
+      "excerpt": "AIに頼んだ案が返ってきて、直すところが見つからない。そんな場面が増えました。文章は整っています。構成にも無理がありません。 資料なら、見出しも図も揃っています。以前なら半日かかったものが、数分で目の前にあります。ありがたいことです。ただ、その整い方に、ときどき引っかかります。 ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352689457/rectangle_large_type_2_ec93e31fadcbaf7ff7357a0020710f18.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/ne3237cd047a6",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "シンガポール、全国民をデザイナーへ？〜国家計画と、東大・ホワイトハウスの動き〜",
+      "link": "https://note.com/kawaidesign/n/ne3237cd047a6",
+      "pubDate": "2026-12-21T18:26:09+09:00",
+      "timestamp": 1797845169000,
+      "excerpt": "2026年5月、シンガポールが国のデザイン計画「Design 2035」を発表しました。 掲げた目標は、2035年までに、すべての国民が仕事や暮らしでデザインを使うこと。 「全国民をデザイナーにするの？」と思った方もいるかもしれません。 公式の言葉は「デザイナーになる」ではなく、",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353182507/rectangle_large_type_2_29ec0deeafa0a8b49eacbc126d27391f.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n4d403596d0cd",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【2027年1月最新】動画生成モデル徹底比較〜人物・OP・動くデザインは何を選ぶ？〜",
+      "link": "https://note.com/kawaidesign/n/n4d403596d0cd",
+      "pubDate": "2026-12-21T13:45:25+09:00",
+      "timestamp": 1797828325000,
+      "excerpt": "「Soraが終わったけど、次はどの動画生成AIを使えばいいの？」 2026年4月にSoraのアプリが終了してから、Kling、Seedance、Gemini Omni、Muse Videoと、新しいモデルが次々に出てきました。 名前を追いかけるだけで疲れてしまいますよね。 Goo",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353163801/rectangle_large_type_2_f6f5611a0687f20da4fc634f02b012b5.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n2a76e8684806",
       "creatorId": "kawaidesign",
@@ -1772,28 +1816,6 @@
       "timestamp": 1795236126000,
       "excerpt": "「APIを使えないと、まだ初心者だよね」 AIの話をしていると、こんな言葉を聞くことがあります。 SNSでも「APIでつなげば◯◯が使える」といった投稿がよく流れてきます。 最近見かけたのは、こんな投稿でした。 「Fable超えとも言われるGemini 4 NeonをMuseから",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/338766039/rectangle_large_type_2_06580f64945b2543ed85c0f992e56a33.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n8da55afeabd6",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIの成功率だけでは、任せてよいかは決まらない",
-      "link": "https://note.com/tasty_dunlin998/n/n8da55afeabd6",
-      "pubDate": "2026-11-20T19:02:35+09:00",
-      "timestamp": 1795168955000,
-      "excerpt": "「10件中8件は、そのまま使えました」 AIを試したあと、この数字が出たら、次はどこまで仕事を任せるでしょうか。8割なら、人が目を通せば使える。そう考えたとき、一つだけ確認したいことがあります。 残りの2件は、何を見れば見つかるのでしょうか。 2件が同じ理由で失敗し、保存前に見つ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/338477847/rectangle_large_type_2_897f70baa1821b85b45aeac3202628d5.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n7a7011a598b6",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】セミナーの構成テンプレート28選〜目的別の選び方と時間配分〜",
-      "link": "https://note.com/kawaidesign/n/n7a7011a598b6",
-      "pubDate": "2026-11-20T18:58:21+09:00",
-      "timestamp": 1795168701000,
-      "excerpt": "セミナーのテーマは決まったのに、「何から話して、どこに何分使えばいいか」で手が止まる。 そんな登壇者・研修担当者に向けて、目的と聞き手から選べる28の構成テンプレートをまとめました。 60分の実演セミナー、90分の研修、30分の説明会など、時間配分つきで使えます。 この記事で分か",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/338467028/rectangle_large_type_2_098209800bf9ca545e2466ca09203a39.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
