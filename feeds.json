@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:07:10.713072+00:00",
+  "updatedAt": "2026-12-22T18:54:34.566681+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/tasty_dunlin998/n/nd0dae9f74561",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "要約で選んで、原文で読む",
+      "link": "https://note.com/tasty_dunlin998/n/nd0dae9f74561",
+      "pubDate": "2026-12-22T23:59:30+09:00",
+      "timestamp": 1797951570000,
+      "excerpt": "朝から晩まで、何かしら読んでいます。移動中も、休憩中も、画面を開けば新しい話が流れてきます。 それなのに、自分の判断が増えた気がしない。そんな日が、増えているように思います。 読んでいないわけではありません。むしろ、読む量は昔よりずっと増えています。増えたのに残らないとすれば、問",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352710036/rectangle_large_type_2_0979a9a568540065d55ec96eb636a52e.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n8a03a95c76d8",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AIで「ロゴ」と「コンセプトムービー」を作る方法〜KAWAI WORLDの52秒を解説〜",
+      "link": "https://note.com/kawaidesign/n/n8a03a95c76d8",
+      "pubDate": "2026-12-22T21:33:58+09:00",
+      "timestamp": 1797942838000,
+      "excerpt": "この球体の中に「川」の字が見えますか？ 今日、KAWAI WORLDのロゴを作りました。 川合の「川」です。 と、ここまでは名前を知っている方なら、想像がつくかもしれません。 では、左端のひとつだけに注目してみてください。 何かに見えてきませんか？ その答えも含めて、ロゴに込めた",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353920965/rectangle_large_type_2_e0cbf24c2eb8aad4de7948c1852eb090.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n76f16726644e",
       "creatorId": "kawaidesign",
