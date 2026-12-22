@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:30:30.259885+00:00",
+  "updatedAt": "2026-12-22T03:06:26.315567+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nae18b7643cf7",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】数字のあしらいデザイン全集〜画像生成プロンプト48選〜",
+      "link": "https://note.com/kawaidesign/n/nae18b7643cf7",
+      "pubDate": "2026-12-22T11:21:06+09:00",
+      "timestamp": 1797906066000,
+      "excerpt": "「3つのポイント」と書いたスライドに、01、02、03と番号を振る。気づけば、またいつもの丸に白抜きの数字を入れている。そんなこと、ありませんか？ たとえば「01」の左肩に黄色い丸を少し重ねると、見出しの横に小さな目印ができます。同じ黄色でも、数字をすっぽり包んで、右下に小さなし",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353639421/rectangle_large_type_2_b72be10a573697bc011c13dc18d20e7b.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n44ea62a61374",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【最新】GPT-Adaとは？〜なぜ、選ばれた企業しか使えないのか〜",
+      "link": "https://note.com/kawaidesign/n/n44ea62a61374",
+      "pubDate": "2026-12-22T09:30:46+09:00",
+      "timestamp": 1797899446000,
+      "excerpt": "OpenAIが、新しいAIモデル「GPT-Ada（エイダ）」を発表しました。 ところが、使えるのは招待された一部の企業だけです。 「すごいAIが出たらしい。でも、私には関係ない話？」 そう感じた方もいると思います。 公開された安全性の報告書を読むと、私たちの仕事にも関わる数字が載",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353593130/rectangle_large_type_2_33c3b61bdecfc8165b78da83f3e8b954.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n398f0138a18c",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【最新】Opus 5.6とSonnet 5.6〜公式画像でわかる進化と使い分け〜",
+      "link": "https://note.com/kawaidesign/n/n398f0138a18c",
+      "pubDate": "2026-12-22T08:39:50+09:00",
+      "timestamp": 1797896390000,
+      "excerpt": "「また新しいClaudeが出た。で、私はどっちを使えばいいの？」 2026年12月21日、AnthropicがClaude Opus 5.6とClaude Sonnet 5.6を発表しました。 発表ページの冒頭。2つのモデルが並んで紹介されています。 出典：Anthropic（2",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/353581045/rectangle_large_type_2_af3d07bb9c11d17cbd39a17d29cfee89.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n6a85f1d9c5e2",
       "creatorId": "kawaidesign",
