@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:14:23.896119+00:00",
+  "updatedAt": "2026-12-23T13:18:48.448889+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/na044cbcf0e26",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AI画像で「こんな感じ」と頼まれたら〜OACの生成AI活用ガイドラインを読む〜",
+      "link": "https://note.com/kawaidesign/n/na044cbcf0e26",
+      "pubDate": "2026-12-23T19:34:24+09:00",
+      "timestamp": 1798022064000,
+      "excerpt": "「AIで作ってみたんですけど、こんな感じでお願いできますか？」 たとえば、料理教室の体験レッスンの広告を依頼されたとします。 送られてきた画像には、明るいキッチンで、楽しそうに笑いながら料理をする4人が写っています。 この画像を見て、私なら真っ先に気になるのが、この4人、友達同士",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354403008/rectangle_large_type_2_67a956de641a4ab9b83ce22585f4dfe7.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n143306a5d5fe",
       "creatorId": "kawaidesign",
@@ -1805,61 +1816,6 @@
       "timestamp": 1795397172000,
       "excerpt": "「文字を少し下げてほしい」。 頼んだのはそれだけなのに、写真の大きさや背景まで変わっていたら、直す前のほうがよかったと思ってしまいます。 AIへのデザイン修正で伝えたいのは、気になる場所だけではありません。 どこを変えて、どこを残し、何を見て完了とするか。 この境界を先に決めると",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/339557111/rectangle_large_type_2_a14212cd4342ec0f54c9ee631a6caaaf.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n18390a1fc3e9",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "LPの修正に使える用語図鑑〜「ここを直したい」の名前と、色・幅・動きの伝え方〜",
-      "link": "https://note.com/kawaidesign/n/n18390a1fc3e9",
-      "pubDate": "2026-11-22T22:14:53+09:00",
-      "timestamp": 1795353293000,
-      "excerpt": "「このボタン、もう少し余白がほしい」。 コーヒー教室のLPを見ながら、こんな修正を頼んだとしましょう。 広げたかったのは、ボタンの文字と縁のあいだなのに、戻ってきた案ではボタンの下がぽっかり空いている。 同じ「余白」という言葉でも、思い浮かべる場所が違えば、仕上がりは変わってしま",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/339383096/rectangle_large_type_2_4dc2319861e5bcb6a6369d67038fd538.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n8ebdabe1b85c",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "Claudeへの説明を毎回くり返さない〜自分の仕事を伝える5項目テンプレート〜",
-      "link": "https://note.com/kawaidesign/n/n8ebdabe1b85c",
-      "pubDate": "2026-11-22T20:28:18+09:00",
-      "timestamp": 1795346898000,
-      "excerpt": "「もう少し短くしてください」 「それは提案で、まだ決まったことではありません」 「上司が知りたいのは、何を判断すればいいかです」 Claudeへ、前にも伝えたはずのことを説明していませんか。 同じ修正が続くなら、その内容を「自分の仕事の説明書」にまとめてみてください。 書くのは、",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/339316210/rectangle_large_type_2_5a23826c7d8836b73584826d67e9e871.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nbc63ece95ad8",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "Claudeに最初に任せる仕事7選〜そのまま試せる依頼文と完成見本〜",
-      "link": "https://note.com/kawaidesign/n/nbc63ece95ad8",
-      "pubDate": "2026-11-22T18:37:21+09:00",
-      "timestamp": 1795340241000,
-      "excerpt": "Claudeを開いたものの、「今日は何を頼もう」で手が止まる。 そんなときは、毎週くり返している仕事の中から、材料が手元にあり、自分で正解を確かめられるものを選んでみてください。 報告メモ、会議後の整理、返信の下書き。 この記事では、7つの仕事について「渡す材料」「依頼文」「完成",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/339246578/rectangle_large_type_2_697d9f72b451254e4dc0179e6016997e.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n24d0c7d9bd82",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "分かりやすい説明に、判断の条件を残す",
-      "link": "https://note.com/tasty_dunlin998/n/n24d0c7d9bd82",
-      "pubDate": "2026-11-22T17:09:39+09:00",
-      "timestamp": 1795334979000,
-      "excerpt": "「通常の入力は、10件とも合格しました」 新しい集計ツールの試験結果を、会議でこう報告したとします。数字は明快です。ところが、会議が終わったあとで「じゃあ、来週から全チームで使えますね」と言われたら、どうでしょう。 10件とも合格したのは事実です。ただし、この10件は同じチームの",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/339266763/rectangle_large_type_2_614344167975a80c8e3f2969c8ee6840.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nca5c12b88a6b",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIで作ったアプリのデータはどこに保存される？〜画面・サーバー・データベースの基本〜",
-      "link": "https://note.com/kawaidesign/n/nca5c12b88a6b",
-      "pubDate": "2026-11-22T15:24:04+09:00",
-      "timestamp": 1795328644000,
-      "excerpt": "AIにお願いしたら、メモアプリができた。 文字を入力して「保存」を押すと、一覧にメモが追加される。 でも、ここで一つ質問です。 そのメモは、どこに保存されていますか？ 自分のパソコンの中でしょうか。 スマホから同じアプリを開いても、そのメモは見えるでしょうか。 画面からは見えない",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/332562512/rectangle_large_type_2_f0c6eeb441cd9a91b2889e0e07f3fc56.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
