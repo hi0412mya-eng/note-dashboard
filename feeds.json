@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:43:36.116379+00:00",
+  "updatedAt": "2026-12-23T05:14:23.896119+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n143306a5d5fe",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AIでロゴデザインガイドラインを作る方法",
+      "link": "https://note.com/kawaidesign/n/n143306a5d5fe",
+      "pubDate": "2026-12-23T13:54:58+09:00",
+      "timestamp": 1798001698000,
+      "excerpt": "資料やSNSの投稿画像にロゴを入れるたびに、「この大きさでいいかな？」「もう少し端に寄せたほうがいいかな？」と迷うことはありませんか。 制作を人に頼むたびに、「ロゴをもう少し小さくしてください」「ここは白いロゴに変えてください」と、同じような修正をお願いしている方もいると思います",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354250559/rectangle_large_type_2_c7c3fb34a595d3efb30edc67a251c797.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nfcca6ae453dc",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AIで写真を美しく配置する方法〜黄金比で決める、顔の位置と大きさ〜",
+      "link": "https://note.com/kawaidesign/n/nfcca6ae453dc",
+      "pubDate": "2026-12-23T13:21:49+09:00",
+      "timestamp": 1797999709000,
+      "excerpt": "「顔、もう少し右かな？ いや、ちょっと大きすぎる？」 プロフィールや資料に人物写真を入れるとき、こうして何度も動かしたことはありませんか？ 少し動かしては離れて見て、また戻す。 私も、写真の置き場所にはよく迷います。 そこで今回は、自分の写真を使って、顔の位置と大きさを黄金比で計",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354183289/rectangle_large_type_2_1b796da2e2a561d8cba1e779c72a07aa.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n12745a1df070",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "ChatGPTが画面を作ると、デザイナーの仕事はどう変わる？〜Intelligent UIを公式図20点で読む〜",
+      "link": "https://note.com/kawaidesign/n/n12745a1df070",
+      "pubDate": "2026-12-23T09:27:13+09:00",
+      "timestamp": 1797985633000,
+      "excerpt": "「このままAIが進化したら、私にデザインを頼む人は減っていくんじゃないか」 ChatGPTに「こんな予約画面を作って」と頼むと、ボタンも料金表も入った画面が出てくる。 自分が何年もかけて身につけてきた仕事を、デザインを学んだことのない人が、ほんの数分でやっているように見える。 そ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354109785/rectangle_large_type_2_79395b695c15b832c0ac827c2c2572ef.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/tasty_dunlin998/n/nd0dae9f74561",
       "creatorId": "tasty_dunlin998",
@@ -1827,17 +1860,6 @@
       "timestamp": 1795328644000,
       "excerpt": "AIにお願いしたら、メモアプリができた。 文字を入力して「保存」を押すと、一覧にメモが追加される。 でも、ここで一つ質問です。 そのメモは、どこに保存されていますか？ 自分のパソコンの中でしょうか。 スマホから同じアプリを開いても、そのメモは見えるでしょうか。 画面からは見えない",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/332562512/rectangle_large_type_2_f0c6eeb441cd9a91b2889e0e07f3fc56.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n91bc94a7fa01",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【作例9点】AIでセミナー告知バナーを作る〜情報整理・生成・修正のプロンプト〜（24,000文字）",
-      "link": "https://note.com/kawaidesign/n/n91bc94a7fa01",
-      "pubDate": "2026-11-22T12:36:49+09:00",
-      "timestamp": 1795318609000,
-      "excerpt": "「プロっぽく」「もっと目立たせて」と頼むだけでは、セミナー告知バナーの品質は安定しません。 今回の制作でも、参考に似すぎる、構図が単調、文字が弱い、修正を重ねると肌や服が荒れる、といった問題がありました。 改善できたのは、どの色を使い、何を大きくし、どこに奥行きをつけ、何を描き直",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/339175749/rectangle_large_type_2_849491b2728109eed6d29a4b9c5601a0.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
