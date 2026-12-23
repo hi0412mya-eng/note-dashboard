@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:18:48.448889+00:00",
+  "updatedAt": "2026-12-23T19:49:54.342398+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/tasty_dunlin998/n/ndbec523b4996",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "止める側が、推薦者になる",
+      "link": "https://note.com/tasty_dunlin998/n/ndbec523b4996",
+      "pubDate": "2026-12-23T23:58:57+09:00",
+      "timestamp": 1798037937000,
+      "excerpt": "先日、こんな話を聞きました。 ある研究者が、新しいAIモデルに論文を幅広く探させていたそうです。候補が集まったら、一本ずつ内容を掘り下げて読ませる。ところが、ある論文のところでだけ、モデルが一段下のものに切り替わってしまう。 そして、その切り替わった論文が、読む価値のあるものばか",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354536119/rectangle_large_type_2_92f6e6082de84f37aa8030090bccb1af.jpeg?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/na044cbcf0e26",
       "creatorId": "kawaidesign",
