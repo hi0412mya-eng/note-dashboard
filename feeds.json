@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T19:51:05.603107+00:00",
+  "updatedAt": "2026-12-24T23:58:21.789201+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/ne3855d0e6b7c",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【無料ツール】ChatGPTやClaudeが作った表と文章を、読みやすい資料に変える方法",
+      "link": "https://note.com/kawaidesign/n/ne3855d0e6b7c",
+      "pubDate": "2026-12-25T08:11:59+09:00",
+      "timestamp": 1798153919000,
+      "excerpt": "「私が告知文を書くのは、いつまででしたっけ？」 「録画の配信って、もう決まりました？」 会議のあと、こんな質問が届いたとします。ChatGPTやClaudeに議事録を作ってもらい、全員に送ったばかりです。 田中さんが探しているのは、自分の締め切り。会議を休んだ人が知りたいのは、ど",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355076087/rectangle_large_type_2_103bddf1982444ee4ea9f359292b07d7.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/tasty_dunlin998/n/nd045663326b0",
       "creatorId": "tasty_dunlin998",
