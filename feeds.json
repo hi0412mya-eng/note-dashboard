@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:28:05.096973+00:00",
+  "updatedAt": "2026-12-24T19:51:05.603107+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/tasty_dunlin998/n/nd045663326b0",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "完成品ではなく、直せる世界を渡す",
+      "link": "https://note.com/tasty_dunlin998/n/nd045663326b0",
+      "pubDate": "2026-12-24T23:41:47+09:00",
+      "timestamp": 1798123307000,
+      "excerpt": "生成AIで映像を作るとき、一番困るのは出来が悪いことではありません。 気に入った構図がある。動きもいい。ただ、照明の向きだけ変えたい。そう思って作り直すと、良かったところまで一緒に変わってしまいます。 直したい場所と、残したい場所が、一枚の映像の中に溶け合っているからです。 Op",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355012363/rectangle_large_type_2_04fb3d8aa9e095b034e0528ea6216898.jpeg?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/na257b70b25c2",
       "creatorId": "kawaidesign",
@@ -1816,17 +1827,6 @@
       "timestamp": 1795486463000,
       "excerpt": "帽子が欲しいだけなら、お店で買うこともできます。 それでも、道具と毛糸を買い、時間をかけて自分で編む人がいる。 若い世代の編み物ブームを伝えるニュースを見て、AI時代に価値が増していくものについて考えました。 結果を手に入れることが簡単になるほど、自分で経験する過程が、選ぶ理由に",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/339996992/rectangle_large_type_2_3386e84e53857f779e3dad47b69cc0b6.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n364c667dc5e7",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【完全解説・全文無料】Claudeを仕事で使いこなす教科書〜PCへの導入から、AI秘書・API・常時稼働・スマホ操作まで〜（45,000文字超）",
-      "link": "https://note.com/kawaidesign/n/n364c667dc5e7",
-      "pubDate": "2026-11-23T22:34:21+09:00",
-      "timestamp": 1795440861000,
-      "excerpt": "この記事は期間限定で全文無料でお読みいただけます。 Claudeを使い始めると、次々に知らない言葉が出てきます。 Claude Code、Skills、MCP、ハーネス、API……。 一つずつ調べているうちに、何を設定したかったのか分からなくなることもあるでしょう。 そこで今回は",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/339847119/rectangle_large_type_2_77c736c97e57aee06a8c2fb800f7e985.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
