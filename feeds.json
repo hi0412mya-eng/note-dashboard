@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T00:00:08.641336+00:00",
+  "updatedAt": "2026-12-24T05:53:46.041362+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n78d4fe4734b2",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【🔰初心者向け】MetaのMuseって何？〜できること・使い方・料金をゼロから解説〜",
+      "link": "https://note.com/kawaidesign/n/n78d4fe4734b2",
+      "pubDate": "2026-12-24T13:11:51+09:00",
+      "timestamp": 1798085511000,
+      "excerpt": "六本木ヒルズに、AIを体験するための行列ができました。 Metaが12月23日に始めた、「Muse（ミューズ）」の無料体験イベントです。 六本木ヒルズアリーナの会場（出典：Meta公式発表（12月23日）） ITmedia PC USERの取材によると、初日は一般公開の約45分前",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354763783/rectangle_large_type_2_677cab52f530195954793349b39f89ff.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nf1bddc2b7c9a",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【実務テンプレート】AI駆動型デザインフローのつくり方〜5工程の担当と完成条件を決める〜",
+      "link": "https://note.com/kawaidesign/n/nf1bddc2b7c9a",
+      "pubDate": "2026-12-24T12:30:36+09:00",
+      "timestamp": 1798083036000,
+      "excerpt": "「A案でお願いします！」 セミナーの告知画像を2案作って、依頼した人からこんな返事が来たとします。 さて、A案の画像をそのままSNSに投稿してもいいでしょうか？ 私なら、まだ投稿しません。 たとえば、A案とB案で見出しを変えていたら、相手は「A案の見出しがいい」と答えたのかもしれ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354697728/rectangle_large_type_2_6cca7702c90ff27320f3560e1cd45343.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n19b360545d16",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "デザイナーの年収は540万円〜「デザイン白書2026」で読む、働き方の現在地〜",
+      "link": "https://note.com/kawaidesign/n/n19b360545d16",
+      "pubDate": "2026-12-24T10:31:21+09:00",
+      "timestamp": 1798075881000,
+      "excerpt": "「デザイナーの給料って、ふつうはどれくらい？」 転職や採用、見積もりの場面で、こう聞かれて答えに困ったことはありませんか？ 答えにくいのは、身のまわりの数人や、求人票の金額しか比べる材料がないからです。 2026年12月23日、その材料になる資料が公開されました。 日本デザイン振",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354695707/rectangle_large_type_2_610abcc5e839e4fc7ad7e9b5429bfec7.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n82e365e1354f",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "GPT-Adaのアニメはどこまで直せる？〜恐竜の角から指先の音まで〜",
+      "link": "https://note.com/kawaidesign/n/n82e365e1354f",
+      "pubDate": "2026-12-24T09:11:39+09:00",
+      "timestamp": 1798071099000,
+      "excerpt": "OpenAIが、AIモデル「GPT-Ada」を使って人がアニメーションを作り、細部を直していく様子を公開しました。 「この動き、すごくいいですね！ 夕方のシーンにしたらどうなりますか？」 動画を作っているときに、こんなリクエストが来たらどうしますか？ 同じ指示に「夕方」と書き足し",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354662183/rectangle_large_type_2_6318958c2d2263f6448eb0799d92528c.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/tasty_dunlin998/n/ndbec523b4996",
       "creatorId": "tasty_dunlin998",
@@ -1805,28 +1849,6 @@
       "timestamp": 1795418268000,
       "excerpt": "AIハーネス設計 実装編｜接続の検証ノート最初の実行は止まりました。入力を直した後の実行は通りました。では、「承認された条件でやり直した」と言えるでしょうか。 成功した結果だけ見ても、そこまでは分かりません。最初に止まった仕事と再実行した仕事が、同じ案件の続きなのか。承認の対象は",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/339688095/rectangle_large_type_2_e432fcc41507fc0e48dded5a7062b957.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n99ff66f19d63",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "中学生でもわかるシンギュラリティ〜AIが人間より賢くなったら、世界はどうなる？〜",
-      "link": "https://note.com/kawaidesign/n/n99ff66f19d63",
-      "pubDate": "2026-11-23T12:35:30+09:00",
-      "timestamp": 1795404930000,
-      "excerpt": "「先生、AIが人間より賢くなったら、もう勉強しなくていいんですか？」 そんな質問をしたくなるニュースが流れてきました。 2026年11月22日、イーロン・マスク氏がXで「疑いようのない超知能が到来した。シンギュラリティへようこそ」と述べたと報じられています。 英語では “Uneq",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/339585105/rectangle_large_type_2_babf93b2e5874f4f34a0837cbefa0492.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n5bc6e472e04e",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIに修正を頼むと、別の場所まで変わる〜変える・残す・確かめるを伝えるテンプレート〜",
-      "link": "https://note.com/kawaidesign/n/n5bc6e472e04e",
-      "pubDate": "2026-11-23T10:26:12+09:00",
-      "timestamp": 1795397172000,
-      "excerpt": "「文字を少し下げてほしい」。 頼んだのはそれだけなのに、写真の大きさや背景まで変わっていたら、直す前のほうがよかったと思ってしまいます。 AIへのデザイン修正で伝えたいのは、気になる場所だけではありません。 どこを変えて、どこを残し、何を見て完了とするか。 この境界を先に決めると",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/339557111/rectangle_large_type_2_a14212cd4342ec0f54c9ee631a6caaaf.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
