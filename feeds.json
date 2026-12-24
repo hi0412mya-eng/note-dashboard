@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:53:46.041362+00:00",
+  "updatedAt": "2026-12-24T13:28:05.096973+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/na257b70b25c2",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【特報】動くクリスマスカードの作り方〜手描きの絵とCodexで贈る1分36秒〜",
+      "link": "https://note.com/kawaidesign/n/na257b70b25c2",
+      "pubDate": "2026-12-24T19:13:04+09:00",
+      "timestamp": 1798107184000,
+      "excerpt": "「おや、ひとつでいいのかい？」 クリスマスイブの夜、すやすや眠るふたりの夢に、お抹茶のカップがひとつ浮かんでいます。 それを見たサンタが、こう続けます。 「ふたりで飲むなら、ふたつじゃな。」 翌朝、赤い封筒を開くと、そこにはふたりがおそろいのカップでお抹茶を飲んでいる絵と、サンタ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/354905136/rectangle_large_type_2_33d8a24ad8501c3f340e6ba4c1140b77.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n78d4fe4734b2",
       "creatorId": "kawaidesign",
@@ -1816,39 +1827,6 @@
       "timestamp": 1795440861000,
       "excerpt": "この記事は期間限定で全文無料でお読みいただけます。 Claudeを使い始めると、次々に知らない言葉が出てきます。 Claude Code、Skills、MCP、ハーネス、API……。 一つずつ調べているうちに、何を設定したかったのか分からなくなることもあるでしょう。 そこで今回は",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/339847119/rectangle_large_type_2_77c736c97e57aee06a8c2fb800f7e985.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n9344ef8d6051",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【経営者・フリーランス必見】会社のデザイン、何から作る？〜ロゴ・名刺・Web・広告を整える13項目〜",
-      "link": "https://note.com/kawaidesign/n/n9344ef8d6051",
-      "pubDate": "2026-11-23T20:20:35+09:00",
-      "timestamp": 1795432835000,
-      "excerpt": "名刺はある。でも、商談のあとに送る会社紹介の資料がない。 ホームページは作ったのに、サービスを申し込む場所が分かりにくい。 会社のデザインを整えるときは、今あるものが、次の仕事に役立つかどうかも大切です。見た目は整っていても、商談や申し込みにつながる情報が足りず、困ることがありま",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/339765153/rectangle_large_type_2_25558258783528ce417b942e9068716d.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/nf415bfef03f7",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIで設計が速くなると、設計者はどこで育つのか",
-      "link": "https://note.com/tasty_dunlin998/n/nf415bfef03f7",
-      "pubDate": "2026-11-23T16:35:19+09:00",
-      "timestamp": 1795419319000,
-      "excerpt": "AIで設計案の比較資料を作ると、担当者の作業は35分短くなる。けれど、設計の決め手を若手に教えられる熟練者には、今より10分多く空けてもらわなければならない。 架空の試算ですが、この二つは同時に起こります。チーム全体では25分の短縮です。それでも、熟練者の予定が埋まっていれば、そ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/339695209/rectangle_large_type_2_8939397134590f3f8d0e12700ab13bd3.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n03da1f50d83a",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIが再実行に成功した。その承認は、どの版のものか",
-      "link": "https://note.com/tasty_dunlin998/n/n03da1f50d83a",
-      "pubDate": "2026-11-23T16:17:48+09:00",
-      "timestamp": 1795418268000,
-      "excerpt": "AIハーネス設計 実装編｜接続の検証ノート最初の実行は止まりました。入力を直した後の実行は通りました。では、「承認された条件でやり直した」と言えるでしょうか。 成功した結果だけ見ても、そこまでは分かりません。最初に止まった仕事と再実行した仕事が、同じ案件の続きなのか。承認の対象は",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/339688095/rectangle_large_type_2_e432fcc41507fc0e48dded5a7062b957.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
