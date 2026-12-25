@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:38:06.598704+00:00",
+  "updatedAt": "2026-12-25T23:45:54.573028+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nb80e7e75f8a3",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AIが何でも作れる時代に、人が作る意味はあるのか？",
+      "link": "https://note.com/kawaidesign/n/nb80e7e75f8a3",
+      "pubDate": "2026-12-26T08:30:40+09:00",
+      "timestamp": 1798241440000,
+      "excerpt": "AIは、何でも作れるようになりました。 文章も、画像も、動画も。Webサイトも、アプリも。 そんな中で、人が作る意味はあるんでしょうか？ 今日は、この問いに答えを出します。 「AIが何でも作れるなら、もう、自分は作らなくていいのかもしれない」 皆さんも、そう思ったことはありません",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355662116/rectangle_large_type_2_a878c83a07c7a2c201f6a8118bdd6e4e.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n9d367a152a0f",
       "creatorId": "kawaidesign",
@@ -1882,17 +1893,6 @@
       "timestamp": 1795579726000,
       "excerpt": "はじめに ― どこから読むかこのマガジンは、AIエージェントを「賢く使う」話ではなく、壊さずに回し続ける仕組み（ハーネス）をどう設計するかの記録です。記事は時系列に並んでいますが、古い順に読む必要はありません。全体像を先に掴んでから、必要な層へ降りていく読み方を勧めます。 0. ",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/340175854/rectangle_large_type_2_e46519387e05637ba0167ad72b7f80d5.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/ned0005915742",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【最新】Claude Shipとは？〜コードを書けない人にも関係する、PRの「レビュー・修正・承認」自動化〜",
-      "link": "https://note.com/kawaidesign/n/ned0005915742",
-      "pubDate": "2026-11-25T07:23:23+09:00",
-      "timestamp": 1795559003000,
-      "excerpt": "ある日、Claude Codeチームのプロダクトマネージャーが、顧客の声からドキュメントの分かりにくい記述に気づきました。 その人はコードを直すのではなく、ClaudeにPRを作らせ、あとのレビューと承認を任せました。 修正は、その日の夕方には反映されたそうです。 これは、202",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/340194156/rectangle_large_type_2_d0be2f85fb8b1996ac81c34c229b809c.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
