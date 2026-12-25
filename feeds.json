@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:58:21.789201+00:00",
+  "updatedAt": "2026-12-25T05:42:30.929034+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n18e7ea13ebd6",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "解説動画に、顔はいつ出す？〜画面録画アプリ「Frame」で試す3つの構図〜",
+      "link": "https://note.com/kawaidesign/n/n18e7ea13ebd6",
+      "pubDate": "2026-12-25T11:43:20+09:00",
+      "timestamp": 1798166600000,
+      "excerpt": "「この3枚、何が違うと思いますか？」 左の画面で、Cのおにぎりに何と書いてあるか、読めますか？ 私の顔で、ほとんど隠れていますよね。 右の画面なら、Aの「大きい」、Bの「鶏ごぼう」、Cの「国産米」が一度に目に入ります。 最近、YouTubeで解説動画を作る機会が増えました。 自分",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355288248/rectangle_large_type_2_12eb1e0cd595262997cf4ef9fc3a44e9.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n811a5736ed59",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【第5弾】 noteサムネイルプロンプト事例集",
+      "link": "https://note.com/kawaidesign/n/n811a5736ed59",
+      "pubDate": "2026-12-25T10:19:19+09:00",
+      "timestamp": 1798161559000,
+      "excerpt": "メンバーシップの方はこの記事を全文無料で閲覧できます。単品購入の場合、事例が増えていくごとに値上がりします。 この記事のサムネイル生成プロンプトはこちら 1280×670px、比率128:67の横長のnote見出し画像を、文字入りの完成画像として生成してください。日本の雑誌広告の",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355295616/rectangle_large_type_2_24e05f73d9d0bff15d0d2de4913dd71c.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nce7bdee066dd",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "YouTubeのテロップ、いつ出して、いつ消す？〜85種類の見本と15秒の編集台本3本〜",
+      "link": "https://note.com/kawaidesign/n/nce7bdee066dd",
+      "pubDate": "2026-12-25T10:08:13+09:00",
+      "timestamp": 1798160893000,
+      "excerpt": "「この写真、撮り直しますか？」 そう聞かれた瞬間、画面の下に「表情はそのままに、明るさを調整します」と出ていたら、どうでしょう。私なら、写真を見る前に答えを読んでしまいます。 最近、YouTubeで解説動画を投稿する機会が増えました。編集していて悩むのが、話していることを、どこま",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355251991/rectangle_large_type_2_70a1b3236159728208127c5b00a53ebc.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n94b66f095edd",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【テンプレ付き】「もっと信頼感を出して」をどう直す？〜曖昧なデザイン修正をAIで具体化する方法〜",
+      "link": "https://note.com/kawaidesign/n/n94b66f095edd",
+      "pubDate": "2026-12-25T09:03:19+09:00",
+      "timestamp": 1798156999000,
+      "excerpt": "セミナーの告知バナーを見せたら、こんな修正が返ってきたとします。 紺色にして、明朝体に替えて、写真もスーツ姿に差し替える。 それでも「うーん、そこじゃないんだよね」と言われたら、次はどこを直しますか？ 私なら、色を選ぶ前に一つだけ聞きます。 「初めて見る人が、申し込むのをためらう",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355225328/rectangle_large_type_2_5302c7e77fc10abfa8772b5e67f8d179.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/ne3855d0e6b7c",
       "creatorId": "kawaidesign",
@@ -1827,17 +1871,6 @@
       "timestamp": 1795507225000,
       "excerpt": "AIを入れて、同じ仕事をする費用が月に8万円下がったとします。 会社がその8万円を残す。働く人に手当を出す。買う人に値下げで返す。いずれも、出発点は同じ費用削減です。けれど、手取りや支払額が変わる人は、同じではありません。 AIがどれだけ仕事を速くしたかを調べるのは大切です。その",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/340137654/rectangle_large_type_2_cc056d97ad58a4230701749371c5fad2.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n8ca2be233f15",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AI時代に、なぜわざわざ自分で編むのか〜「無駄な時間」の価値を考える〜",
-      "link": "https://note.com/kawaidesign/n/n8ca2be233f15",
-      "pubDate": "2026-11-24T11:14:23+09:00",
-      "timestamp": 1795486463000,
-      "excerpt": "帽子が欲しいだけなら、お店で買うこともできます。 それでも、道具と毛糸を買い、時間をかけて自分で編む人がいる。 若い世代の編み物ブームを伝えるニュースを見て、AI時代に価値が増していくものについて考えました。 結果を手に入れることが簡単になるほど、自分で経験する過程が、選ぶ理由に",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/339996992/rectangle_large_type_2_3386e84e53857f779e3dad47b69cc0b6.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
