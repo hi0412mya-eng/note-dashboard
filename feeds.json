@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:42:30.929034+00:00",
+  "updatedAt": "2026-12-25T13:16:57.139351+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nda0a8d7107b1",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【無料】タイトルとサムネを作るツール〜KAWAI COPYと言葉のスパイス辞典〜",
+      "link": "https://note.com/kawaidesign/n/nda0a8d7107b1",
+      "pubDate": "2026-12-25T21:50:54+09:00",
+      "timestamp": 1798203054000,
+      "excerpt": "YouTubeのタイトルを「AIでスライドの表紙を作る方法」にしたら、サムネにも「AIで作るスライドの表紙」と書きたくなります。 でも、せっかく文字を入れられる場所が2つあるのに、どちらも同じことを言っていますよね。 私がおにぎりの写真を3枚並べたサムネに、大きく入れたのはこのひ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355601883/rectangle_large_type_2_a3a0da937114a1bbbf02f26eadd5f91a.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/tasty_dunlin998/n/nb3a091b8b2c7",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "手引きは38行だった",
+      "link": "https://note.com/tasty_dunlin998/n/nb3a091b8b2c7",
+      "pubDate": "2026-12-25T21:40:41+09:00",
+      "timestamp": 1798202441000,
+      "excerpt": "AIに画面を作らせるとき、困るのは出来の悪さだけではありません。 自由に作らせると、画面ごとに余白も色も部品の名前もばらばらになります。かといって細かく指示すると、依頼の文章が長くなるばかりで、肝心の「何を作るか」が埋もれていきます。 Metaが、社内で8年育ててきたというデザイ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355240239/rectangle_large_type_2_ce90687d111ea7f8ab3d4f9ddca2ccd1.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n0fe58a6ac445",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "高級感のあるデザインを作る方法〜コピペで試せるAIプロンプト12選〜",
+      "link": "https://note.com/kawaidesign/n/n0fe58a6ac445",
+      "pubDate": "2026-12-25T19:24:29+09:00",
+      "timestamp": 1798194269000,
+      "excerpt": "「シャンパンの夕べ」とだけ書かれた、きれいな広告があります。 黒いドレスの女性がいて、グラスの中で金色の泡が光っている。 ところで、この広告を見た友人から「行こうよ！」と連絡が来たら、何を聞きますか？ 「何時から？」「食事もついてる？」「ひとりいくら？」 私が最初にAIで作った画",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355408961/rectangle_large_type_2_5026ba5e53f28cbe7abbb9c943fdd592.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n4d41f31602d4",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "YouTubeのサムネ作りがラクに！無料の編集ツール「Thumbnail Studio」を作りました",
+      "link": "https://note.com/kawaidesign/n/n4d41f31602d4",
+      "pubDate": "2026-12-25T16:01:24+09:00",
+      "timestamp": 1798182084000,
+      "excerpt": "YouTubeのサムネイルを作るとき、私が欲しかったのは、「ちょっと別の案も見てみたい」を、その場で試せる編集画面です。 そんな思いで作った無料のブラウザアプリ「Thumbnail Studio」を、今回大きくリニューアルしました。 無料でThumbnail Studioを開く ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355406490/rectangle_large_type_2_351713f5c6f275ba98a7fb32788083d3.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n18e7ea13ebd6",
       "creatorId": "kawaidesign",
@@ -1838,39 +1882,6 @@
       "timestamp": 1795559003000,
       "excerpt": "ある日、Claude Codeチームのプロダクトマネージャーが、顧客の声からドキュメントの分かりにくい記述に気づきました。 その人はコードを直すのではなく、ClaudeにPRを作らせ、あとのレビューと承認を任せました。 修正は、その日の夕方には反映されたそうです。 これは、202",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/340194156/rectangle_large_type_2_d0be2f85fb8b1996ac81c34c229b809c.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n3c528b932832",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【完全解説・全文無料】ChatGPTを仕事で使いこなす教科書〜PCへの導入からCodex・dots・API・常時稼働・スマホ操作まで〜（47,000文字超）",
-      "link": "https://note.com/kawaidesign/n/n3c528b932832",
-      "pubDate": "2026-11-24T19:14:10+09:00",
-      "timestamp": 1795515250000,
-      "excerpt": "ChatGPTに相談すると、よい答えが返ってくる。 でも、その答えを資料へ移し、ファイルを整理し、翌日も同じ仕事を頼むところは、自分の手作業のまま。 この境目を越えるために、何を使えばいいのでしょうか。 ChatGPTには、会話で考えを整理する使い方に加えて、成果物まで仕上げるW",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/340031011/rectangle_large_type_2_9b309952f5578ca6984011faa7f8908f.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nb9cc7f3da0e5",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【最新】Claudeのスキルとコネクターが「プラグイン」に〜1回入れれば、チャットでもClaude Codeでも使える〜",
-      "link": "https://note.com/kawaidesign/n/nb9cc7f3da0e5",
-      "pubDate": "2026-11-24T18:23:38+09:00",
-      "timestamp": 1795512218000,
-      "excerpt": "「スキルはこっちの画面、コネクターはあっちの画面……あれ、プラグインってどこだっけ？」 Claudeを使い込むほど、こんなふうに設定画面を行き来した経験はありませんか。 2026年11月、Claudeアプリのスキルとコネクターが「プラグイン」として1つのページにまとまりました。 ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/340138130/rectangle_large_type_2_5ed153fce0b0d39ab009a7b0ddf31cff.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n580f5032c966",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIで増えた生産力は、誰の所得になるのか",
-      "link": "https://note.com/tasty_dunlin998/n/n580f5032c966",
-      "pubDate": "2026-11-24T17:00:25+09:00",
-      "timestamp": 1795507225000,
-      "excerpt": "AIを入れて、同じ仕事をする費用が月に8万円下がったとします。 会社がその8万円を残す。働く人に手当を出す。買う人に値下げで返す。いずれも、出発点は同じ費用削減です。けれど、手取りや支払額が変わる人は、同じではありません。 AIがどれだけ仕事を速くしたかを調べるのは大切です。その",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/340137654/rectangle_large_type_2_cc056d97ad58a4230701749371c5fad2.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
