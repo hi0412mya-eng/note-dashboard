@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:16:57.139351+00:00",
+  "updatedAt": "2026-12-25T19:38:06.598704+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n9d367a152a0f",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】クリックしたくなるコピーをAIに丸投げ〜50の型から選んで仕上げるプロンプト〜",
+      "link": "https://note.com/kawaidesign/n/n9d367a152a0f",
+      "pubDate": "2026-12-25T23:06:14+09:00",
+      "timestamp": 1798207574000,
+      "excerpt": "「タイトルを10案出してください」 AIにそう頼むと、あっという間に10案が並びます。 で、ここからが長いんですよね。 「結局、どれを使えばいいんだろう？」 たとえば、来週の講座を告知したいとします。 私がAIに渡したいのは、このくらいのメモです。 欲しいのは、たとえばこんな投稿",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355645852/rectangle_large_type_2_1ce825244ad756c9e14d348c214ddc78.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nda0a8d7107b1",
       "creatorId": "kawaidesign",
