@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:45:54.573028+00:00",
+  "updatedAt": "2026-12-26T05:00:30.452920+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n8b0ee444d524",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "MuseとAdobeが連携、商品写真の明るさをそろえてInstagramへ〜日本での提供はいつ？〜",
+      "link": "https://note.com/kawaidesign/n/n8b0ee444d524",
+      "pubDate": "2026-12-26T12:55:42+09:00",
+      "timestamp": 1798257342000,
+      "excerpt": "ネットショップ用に、同じ白いマグカップを正面、横、真上から撮ったとします。 1枚ずつ見ると、どれもきれい。ところが、Instagramで横にスワイプすると、白、クリーム色、グレー。まるで3色展開です。 アドビが12月11日に日本語で紹介したMuseとの連携では、複数の商品写真の明",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355919574/rectangle_large_type_2_b019246ae1f717b78f7a95e94ac0d893.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nd5e44e950c38",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "MuseがTimeTreeや一休.comなど国内7社と連携へ〜家族のお出かけ、どこまで頼める？〜",
+      "link": "https://note.com/kawaidesign/n/nd5e44e950c38",
+      "pubDate": "2026-12-26T12:49:37+09:00",
+      "timestamp": 1798256977000,
+      "excerpt": "「日曜、みんな空いてるよ。どこか行こうか」 そう送った人が、そのまま家族全員の予定を見て、行き先を調べて、予約の空きまで確認する係になったりしませんか。 六本木でJollyのおうちが公開された12月23日、MetaがMuseの新しい連携先を発表しました。 私が気になったのは、Ti",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355917068/rectangle_large_type_2_2017add1d6bb54606d33e1bea58878b0.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/na0c92ca9881a",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "六本木のMuseイベント〜Jollyのグッズはどうすれば当たる？〜",
+      "link": "https://note.com/kawaidesign/n/na0c92ca9881a",
+      "pubDate": "2026-12-26T09:38:00+09:00",
+      "timestamp": 1798245480000,
+      "excerpt": "「六本木ヒルズにいる、あのモコモコの子。ぬいぐるみはどこでもらえるの？」 あの子の名前はJolly（ジョリー）。MetaのAIアプリ「Muse（ミューズ）」のキャラクターです。 12月27日（日）まで六本木ヒルズアリーナで開催中の「Meet your Muse」では、会場でMus",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355818441/rectangle_large_type_2_90481a4d896a79693deec72286485cfe.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nb80e7e75f8a3",
       "creatorId": "kawaidesign",
@@ -1882,17 +1915,6 @@
       "timestamp": 1795609782000,
       "excerpt": "写真はきれいなのに、見出しを置く場所がない。 同じ資料に並べると、写真ごとに明るさや色が違って見える。 そんなときに使えるよう、文字を置く場所まで考えた人物写真のプロンプトを30種類まとめました。 テーマは「伝えるための、余白のある人物写真」です。 表紙、課題提起、サービス紹介、",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/340641243/rectangle_large_type_2_6f75de3704595bfa046d6d29ba72c29a.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n9f2241646648",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIハーネス設計 実装編の歩き方",
-      "link": "https://note.com/tasty_dunlin998/n/n9f2241646648",
-      "pubDate": "2026-11-25T13:08:46+09:00",
-      "timestamp": 1795579726000,
-      "excerpt": "はじめに ― どこから読むかこのマガジンは、AIエージェントを「賢く使う」話ではなく、壊さずに回し続ける仕組み（ハーネス）をどう設計するかの記録です。記事は時系列に並んでいますが、古い順に読む必要はありません。全体像を先に掴んでから、必要な層へ降りていく読み方を勧めます。 0. ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/340175854/rectangle_large_type_2_e46519387e05637ba0167ad72b7f80d5.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
