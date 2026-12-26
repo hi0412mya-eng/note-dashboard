@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:00:30.452920+00:00",
+  "updatedAt": "2026-12-26T12:37:47.058825+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/tasty_dunlin998/n/nd49fd6ccfe35",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "AIが一晩で直した画面を、朝はどの版と比べるか",
+      "link": "https://note.com/tasty_dunlin998/n/nd49fd6ccfe35",
+      "pubDate": "2026-12-26T16:54:18+09:00",
+      "timestamp": 1798271658000,
+      "excerpt": "朝、AIから「昨夜は予定一覧の余白を整えました。直前の版と比べて、最初の画面に収まる予定が1件減っています」と報告が来ます。 1件減るまでは許容していたはずです。なら、このまま通してよいのでしょうか。 今朝の候補と並べて開くのは、直前の途中案ではなく、人が最後に承認した版です。直",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/352753560/rectangle_large_type_2_f5001831d5409ce3e9d2522833eddc4a.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/ndab8250bcbcc",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】ロゴの動かし方48選〜AIに渡せるプロンプト付き〜",
+      "link": "https://note.com/kawaidesign/n/ndab8250bcbcc",
+      "pubDate": "2026-12-26T16:51:48+09:00",
+      "timestamp": 1798271508000,
+      "excerpt": "「K」の次に出てくる文字は、何だと思いますか？ 私のロゴは、上の段に「KAWAI」、下の段に「WORLD」と書いてあります。 ですから、普通に読めば「A」ですよね。 ところが、下の動画の07番を見てください。 「K」の次に、下から「W」が入ってきます。 その真下の11番では、「K",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/356027614/rectangle_large_type_2_1ee31f5b699e007a5b076b170dab8d5f.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n8b0ee444d524",
       "creatorId": "kawaidesign",
@@ -1904,17 +1926,6 @@
       "timestamp": 1795649112000,
       "excerpt": "「見た目はきれい。でも、結局何を決めればいいの？」 AIで作った資料に、そんな感想を持ったことはありませんか。 ページを増やして説明を足しても、最後に判断してほしいことが曖昧なままだと、話はまとまりにくくなります。 そこで、デザインを頼む前に、1ページずつ「役割・結論・根拠・図」",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/340808631/rectangle_large_type_2_987bb7a34bbf13da15e21730a52d9b84.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n0a3ac62e20f1",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "文字を置けるAI人物写真の作り方〜スライド・Webに使えるプロンプト30選〜",
-      "link": "https://note.com/kawaidesign/n/n0a3ac62e20f1",
-      "pubDate": "2026-11-25T21:29:42+09:00",
-      "timestamp": 1795609782000,
-      "excerpt": "写真はきれいなのに、見出しを置く場所がない。 同じ資料に並べると、写真ごとに明るさや色が違って見える。 そんなときに使えるよう、文字を置く場所まで考えた人物写真のプロンプトを30種類まとめました。 テーマは「伝えるための、余白のある人物写真」です。 表紙、課題提起、サービス紹介、",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/340641243/rectangle_large_type_2_6f75de3704595bfa046d6d29ba72c29a.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
