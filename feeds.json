@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:37:47.058825+00:00",
+  "updatedAt": "2026-12-26T17:56:31.488245+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n9f1498dba1b6",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AI時代のデザイナーの仕事〜鳥の目と虫の目を往復する5つの工程〜",
+      "link": "https://note.com/kawaidesign/n/n9f1498dba1b6",
+      "pubDate": "2026-12-26T22:48:45+09:00",
+      "timestamp": 1798292925000,
+      "excerpt": "街の案内表示を新しくしたのに、目的地に着くまでの時間は、ほとんど変わりませんでした。 このデザイン、失敗でしょうか？ ロンドン交通局の調査には、もう一つ気になる数字があります。 歩行調査で「明らかに道に迷った」と感じた人の割合が、案内表示の導入前の26％から、導入後は9％に下がっ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/356212962/rectangle_large_type_2_cd778405ecaf35584b1581ae49a5dc33.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/tasty_dunlin998/n/nd49fd6ccfe35",
       "creatorId": "tasty_dunlin998",
