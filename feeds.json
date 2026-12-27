@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:25:22.214471+00:00",
+  "updatedAt": "2026-12-27T15:56:11.004336+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -1948,39 +1948,6 @@
       "timestamp": 1795736918000,
       "excerpt": "「日時だけ変えてください」と頼んだら、気に入っていた背景まで変わってしまった。 もう一度直してもらうと、今度はタイトルの雰囲気が違う。 AIで告知画像を作るとき、こんな修正の往復に困ることはありませんか。 そこで考えたいのが、背景・文字・写真を、最初から分けて作ることです。 文字",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/341240070/rectangle_large_type_2_584a3db74567bfedbad24e51f9e5f824.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n83ddcc2760b0",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIのデザイン案を、好みだけで選ばない〜採用理由が残る比較シート〜",
-      "link": "https://note.com/kawaidesign/n/n83ddcc2760b0",
-      "pubDate": "2026-11-26T21:53:44+09:00",
-      "timestamp": 1795697624000,
-      "excerpt": "「私はAが好き」「Bのほうが目立つ」「Cも捨てがたい」。 AIで3案を作れたのに、選ぶ会話がぐるぐる回る。 そこで「もう3案ください」と頼むと、迷う対象が6案になります。 足りないのは、案の数ではなく、今回何を優先して選ぶかかもしれません。 好みを話すこと自体は大切です。 ただ、",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341103320/rectangle_large_type_2_8d94f2e59d9d716a89160b2b88d49c98.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n7de2a17f0c38",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "再開する朝に規程が変わった。AIはその申請を送ってよいか",
-      "link": "https://note.com/tasty_dunlin998/n/n7de2a17f0c38",
-      "pubDate": "2026-11-26T17:33:06+09:00",
-      "timestamp": 1795681986000,
-      "excerpt": "8,000円の経費申請があります。領収書もあり、部門長の承認も済んでいる。夜間に止めていた処理を翌朝再開すると、AIは「前回の続き」を実行できます。 ただし、その朝から規程が変わり、5,000円以上の未提出案件には経理の承認も必要になっていました。 この申請を送ってよいでしょうか",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/340991148/rectangle_large_type_2_b26b95b50e2413bd58e2a29fb33e966c.jpeg?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/na7639dd03531",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIが落とした商品案に、顧客の「欲しい」は残っていないか",
-      "link": "https://note.com/tasty_dunlin998/n/na7639dd03531",
-      "pubDate": "2026-11-26T17:29:27+09:00",
-      "timestamp": 1795681767000,
-      "excerpt": "50件の商品案をAIに見せ、上位10件だけを顧客に聞く。10件の中から好評な案が見つかれば、企画会議では「絞り込みがうまくいった」と報告できそうです。 ただ、その会議には40件分の答えがありません。AIが落とした案の中にも、顧客に見せていれば残った案があったかもしれない。上位10",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/340990438/rectangle_large_type_2_375e603a0a3c27b57f68cc96b538a539.jpeg?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
