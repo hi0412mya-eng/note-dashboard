@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:16:15.440207+00:00",
+  "updatedAt": "2026-12-27T08:25:22.214471+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nf44f6d08aa61",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "Googleが公開したAI活用術70選から、年末の仕事の振り返りに使える3つを選びました",
+      "link": "https://note.com/kawaidesign/n/nf44f6d08aa61",
+      "pubDate": "2026-12-27T16:44:00+09:00",
+      "timestamp": 1798357440000,
+      "excerpt": "「今年、一番がんばった仕事は何ですか？」 12月の仕事なら、いくらでも書ける。ところが、4月に何をしていたかが、まったく出てこない。 年末の振り返りで、直近の仕事ばかり書いてしまう方に、試してほしいことがあります。 Googleが12月21日に公開した、今年のAI活用術70選から",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/356368755/rectangle_large_type_2_7fbd87de5b911653d1a5ad814aafcd09.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n4cbd5f2c1876",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "サムネの文字はHTMLで組む〜「なる」だけ8px下げた話〜",
+      "link": "https://note.com/kawaidesign/n/n4cbd5f2c1876",
+      "pubDate": "2026-12-27T15:36:27+09:00",
+      "timestamp": 1798353387000,
+      "excerpt": "左は、絵も文字も画像生成AIに任せたものです。 右は、同じ絵を使って、私がHTMLとCSSで文字を組み直したものです。 2段目の「の」の大きさや、3段目の「4」と「0」の間を見比べてみてください。 いちばん細かく調整したのは、最上段の「FDEになるには」です。 次の画像は、仕上げ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/356575593/rectangle_large_type_2_e3cd1bd2b412be0f647c9845ca98a676.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n2dd1c48e251e",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【読者の声・第2弾】川合のnote、いつ読んでる？〜通勤中に読む人、試してから読む人。5人の使い方〜",
+      "link": "https://note.com/kawaidesign/n/n2dd1c48e251e",
+      "pubDate": "2026-12-27T14:21:36+09:00",
+      "timestamp": 1798348896000,
+      "excerpt": "「記事を読んでから、何を試しましたか？」 そんなつもりでアンケートを作った私に、逆の順番で読んでいる方から感想が届きました。先に自分で試して、わかったと思ったところで私のnoteを開くそうです。 一方で、通勤の電車で記事を読んで、昼休みに試す方もいました。記事を公開したあと、皆さ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/356420794/rectangle_large_type_2_33f264b38df0a4f7644c85f2b2e2057f.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n0ec330734a83",
       "creatorId": "kawaidesign",
