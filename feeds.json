@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:35:28.476258+00:00",
+  "updatedAt": "2026-12-27T01:16:15.440207+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n0ec330734a83",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AIで導線ミスを見つける〜広告・LP・LINEをつなぐ5つの点検〜",
+      "link": "https://note.com/kawaidesign/n/n0ec330734a83",
+      "pubDate": "2026-12-27T09:56:33+09:00",
+      "timestamp": 1798332993000,
+      "excerpt": "広告はきれい。Webサイトもおしゃれ。LINEの案内も丁寧。 それなのに、お客様が「どこから申し込めばいいですか？」と聞いてくる。 このとき、もっときれいな広告を作るべきでしょうか？ 私は、まずお客様と同じ順番で画面を見ます。 広告で「無料で参加できる」と知る。Webサイトで内容",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/356379951/rectangle_large_type_2_eeabbe1bd75764a388c170cf713811e4.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n79a66221cbb4",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "ポップで目を引くデザインの作り方〜コピペで試せるAIプロンプト12選〜",
+      "link": "https://note.com/kawaidesign/n/n79a66221cbb4",
+      "pubDate": "2026-12-27T08:33:24+09:00",
+      "timestamp": 1798328004000,
+      "excerpt": "クリームソーダのさくらんぼ、どこに置きますか？ アイスの上にちょこんとのせる。 グラスの横に、もう一粒転がしてみる。 私なら、喫茶店のポスターを作るときは、ちょっと変わった場所にも置いてみます。 「クリームソーダ」の「ダ」の濁点です。 赤いさくらんぼを二粒並べて、細い軸を上に伸ば",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/355664763/rectangle_large_type_2_59ef1dab879844392db0632615eaced5.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n9f1498dba1b6",
       "creatorId": "kawaidesign",
@@ -1926,17 +1948,6 @@
       "timestamp": 1795681767000,
       "excerpt": "50件の商品案をAIに見せ、上位10件だけを顧客に聞く。10件の中から好評な案が見つかれば、企画会議では「絞り込みがうまくいった」と報告できそうです。 ただ、その会議には40件分の答えがありません。AIが落とした案の中にも、顧客に見せていれば残った案があったかもしれない。上位10",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/340990438/rectangle_large_type_2_375e603a0a3c27b57f68cc96b538a539.jpeg?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nb7c58b5baa0d",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIスライドは、ページの役割からつくる〜結論・根拠・図を決める構成シート〜",
-      "link": "https://note.com/kawaidesign/n/nb7c58b5baa0d",
-      "pubDate": "2026-11-26T08:25:12+09:00",
-      "timestamp": 1795649112000,
-      "excerpt": "「見た目はきれい。でも、結局何を決めればいいの？」 AIで作った資料に、そんな感想を持ったことはありませんか。 ページを増やして説明を足しても、最後に判断してほしいことが曖昧なままだと、話はまとまりにくくなります。 そこで、デザインを頼む前に、1ページずつ「役割・結論・根拠・図」",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/340808631/rectangle_large_type_2_987bb7a34bbf13da15e21730a52d9b84.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
