@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T00:44:13.575691+00:00",
+  "updatedAt": "2026-12-28T07:50:32.176914+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n0554fd6d9c70",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "何度も見たのに、なぜ買わなかった？〜Yahoo!ショッピングの履歴から商品ページを見直す〜",
+      "link": "https://note.com/kawaidesign/n/n0554fd6d9c70",
+      "pubDate": "2026-12-28T16:15:34+09:00",
+      "timestamp": 1798442134000,
+      "excerpt": "商品ページは何度も見られているのに、注文につながらない。写真を撮り直すにしても、今の写真に何が足りないのか分からない。 この記事では、お客さんがページを閉じたあとに取った行動から、購入前に何を確かめたかったのかを探ります。そこから、次に撮る一枚と、写真に添える一文をどう決めるか、",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357132720/rectangle_large_type_2_70b2088af46d143b70172cb5ccd38f03.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/tasty_dunlin998/n/na4ea9c398b10",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "黄金時代は、生きている人の側で測る",
+      "link": "https://note.com/tasty_dunlin998/n/na4ea9c398b10",
+      "pubDate": "2026-12-28T10:39:11+09:00",
+      "timestamp": 1798421951000,
+      "excerpt": "AIの進歩を語るとき、私たちはつい作る側の目線で語ってしまいます。 何が作れるようになったか。どれだけ速くなったか。歴史に何が残るか。 けれど、その時代を生きている人の暮らしは、どう変わったのでしょうか。選択肢は増えたのでしょうか。やめられる仕事は増えたのでしょうか。 年末に、M",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357001711/rectangle_large_type_2_9c5d2110a524bb6a2c423ef626a7e983.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n12cd01ab93c0",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "2027年のマーケティング〜やめる仕事と、時間をかける仕事〜",
+      "link": "https://note.com/kawaidesign/n/n12cd01ab93c0",
+      "pubDate": "2026-12-28T10:07:52+09:00",
+      "timestamp": 1798420072000,
+      "excerpt": "「料金をサイトに載せたら、問い合わせが減るんじゃないですか？」 たとえば、法人向けのAI研修を売っている会社で、こんな相談を受けたとします。 たしかに、料金を知りたくて問い合わせていた人は、わざわざフォームに入力しなくなるでしょう。 では、料金を載せずにいたら、その人は問い合わせ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/356368878/rectangle_large_type_2_368102ce94e2e9743bd625645637c1dc.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/tasty_dunlin998/n/n487c4b63fe0c",
       "creatorId": "tasty_dunlin998",
@@ -1926,28 +1959,6 @@
       "timestamp": 1795772074000,
       "excerpt": "「このバナー、AIでもつくれそうですね」 もし仕事相手にそう言われたら、あなたは何と答えるでしょうか。 余白の取り方、文字の読みやすさ、ブランドに合う表現。 説明できることは、きっとあります。 でも、AIでつくるスピードが上がるほど、「私に頼む理由」まで説明するのは難しくなると思",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/341386861/rectangle_large_type_2_819421067fc51b2ba57867d9d4c2f1ca.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n0c1ae3aebdc8",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIが「完成」と言っても、そのまま渡さない〜画像・スライド・Webの納品前チェック〜",
-      "link": "https://note.com/kawaidesign/n/n0c1ae3aebdc8",
-      "pubDate": "2026-11-27T15:30:41+09:00",
-      "timestamp": 1795761041000,
-      "excerpt": "画像はきれい。でも、開催時刻が違う。 スライドは開ける。でも、修正したい文字を選べない。 Webページは表示される。でも、申し込みボタンを押すと別のページへ進む。 どれも、「作れた」と「渡せる」の間にある問題です。 AIの「完成しました」を合図に送ってしまうと、受け取った人が続き",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341352984/rectangle_large_type_2_5678e987806fd00352fff0678068c5f9.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/nb608e4b0b112",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIが作る画面は、判断の枠組みも作る",
-      "link": "https://note.com/tasty_dunlin998/n/nb608e4b0b112",
-      "pubDate": "2026-11-27T10:29:59+09:00",
-      "timestamp": 1795742999000,
-      "excerpt": "金曜の朝に配る資料を、200部印刷したい。前日の木曜17時までに受け取る必要があり、予算は25,000円です。 AIに三社の見積もりを渡すと、きれいな比較画面が出てきます。一番上には「最安 18,000円」。その会社が選択済みで、すぐ下に「発注する」ボタンがあります。 金額は合っ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341278745/rectangle_large_type_2_4a63c8ce3eaf52032264628f5e17a22f.jpeg?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
