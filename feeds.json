@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:50:32.176914+00:00",
+  "updatedAt": "2026-12-28T18:43:26.543837+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n3c6ab607e3cf",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "セミナー告知画像、毎回ゼロから作っていませんか？〜Codexで翌週の修正までラクにするプロンプト5選〜",
+      "link": "https://note.com/kawaidesign/n/n3c6ab607e3cf",
+      "pubDate": "2026-12-28T20:04:37+09:00",
+      "timestamp": 1798455877000,
+      "excerpt": "「来週は対談なので、登壇者をもう一人追加してください」 毎週のセミナー告知で、日付を差し替えるだけのつもりが、結局レイアウトから作り直し。そんな経験はありませんか？ 同じ対談の告知画像を2枚作りました。スマホで見ている方は、拡大せずに何日の何時から始まるかを探してみてください。 ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/356562813/rectangle_large_type_2_ac224eee8c1149e69581f8fac3875f8b.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/ne24a1aadfccc",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AI時代に最も重要な力「クリエイティブディレクション」とは？〜知らないと損するAIを使いこなす問題発見力〜",
+      "link": "https://note.com/kawaidesign/n/ne24a1aadfccc",
+      "pubDate": "2026-12-28T18:30:47+09:00",
+      "timestamp": 1798450247000,
+      "excerpt": "AI時代に、どんな知識が必要だと思いますか？ 新しいAIツールの使い方や、プロンプトの書き方を思い浮かべた方も多いかもしれません。 でも、AIに10案出してもらっても、どれを選べばいいか分からないことはありませんか？ 1月8日（金）のKAWAI LABでは、AIに何を頼み、出てき",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357217670/rectangle_large_type_2_bb443642f61f21660121eaf6f2c350c2.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n0554fd6d9c70",
       "creatorId": "kawaidesign",
@@ -1937,28 +1959,6 @@
       "timestamp": 1795843800000,
       "excerpt": "「黒い帯の右端を、白い帯と揃えてほしい」 noteのサムネイル制作で、この修正をお願いしました。ところが、外側の端が揃っても、黒帯の中には文字の右側に大きな余白が残ります。 そこで、右端の整列に加えて、文字の左右の余白も均等にするように修正。その条件を制作ルールに書き、実際の画像",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/341811128/rectangle_large_type_2_50162a51ba94f2bb6583c9d92810d510.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n6602158f98d2",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【12/4・メンバーシップ限定】Claude Codeで、文字だらけの資料を「伝わる1枚」に変える方法",
-      "link": "https://note.com/kawaidesign/n/n6602158f98d2",
-      "pubDate": "2026-11-27T19:46:36+09:00",
-      "timestamp": 1795776396000,
-      "excerpt": "AIに資料を作ってもらったのに、文字がぎっしり。 「もっと見やすく」とお願いしても、何かが違う。 見出しだけを変えてほしかったのに、気に入っていたレイアウトまで変わってしまう。 資料を早く作りたかったはずなのに、気づけば修正のやり取りに時間を使っていませんか？ 12月4日（金）の",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341474698/rectangle_large_type_2_6e716a738e08a3b43b315e9d90ed9a73.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n81f970a43fc1",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【デザイナー生存戦略】AIでつくれる時代、デザイナーは何で選ばれる？〜明日から変えたい仕事の関わり方〜",
-      "link": "https://note.com/kawaidesign/n/n81f970a43fc1",
-      "pubDate": "2026-11-27T18:34:34+09:00",
-      "timestamp": 1795772074000,
-      "excerpt": "「このバナー、AIでもつくれそうですね」 もし仕事相手にそう言われたら、あなたは何と答えるでしょうか。 余白の取り方、文字の読みやすさ、ブランドに合う表現。 説明できることは、きっとあります。 でも、AIでつくるスピードが上がるほど、「私に頼む理由」まで説明するのは難しくなると思",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341386861/rectangle_large_type_2_819421067fc51b2ba57867d9d4c2f1ca.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
