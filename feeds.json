@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:28:51.040827+00:00",
+  "updatedAt": "2026-12-28T00:44:13.575691+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n487c4b63fe0c",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "覚えていないのに、身についている",
+      "link": "https://note.com/tasty_dunlin998/n/n487c4b63fe0c",
+      "pubDate": "2026-12-28T08:54:39+09:00",
+      "timestamp": 1798415679000,
+      "excerpt": "小学校のときの行事を、私はほとんど覚えていません。 運動会で何をしたか。遠足でどこへ行ったか。思い出そうとしても、その場の映像が出てきません。 昔から、出来事が記憶に残らない方でした。最近になって弱くなった、という話ではありません。 それでも、困っていないのです。必要なものは外に",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/356962450/rectangle_large_type_2_6ab776f9be535f4c8df4db80fd357348.jpeg?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nf44f6d08aa61",
       "creatorId": "kawaidesign",
@@ -1937,17 +1948,6 @@
       "timestamp": 1795742999000,
       "excerpt": "金曜の朝に配る資料を、200部印刷したい。前日の木曜17時までに受け取る必要があり、予算は25,000円です。 AIに三社の見積もりを渡すと、きれいな比較画面が出てきます。一番上には「最安 18,000円」。その会社が選択済みで、すぐ下に「発注する」ボタンがあります。 金額は合っ",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/341278745/rectangle_large_type_2_4a63c8ce3eaf52032264628f5e17a22f.jpeg?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nc2eb366662ff",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AI画像の「文字だけ直したい」を解決する考え方〜画像生成とHTMLの役割分担〜",
-      "link": "https://note.com/kawaidesign/n/nc2eb366662ff",
-      "pubDate": "2026-11-27T08:48:38+09:00",
-      "timestamp": 1795736918000,
-      "excerpt": "「日時だけ変えてください」と頼んだら、気に入っていた背景まで変わってしまった。 もう一度直してもらうと、今度はタイトルの雰囲気が違う。 AIで告知画像を作るとき、こんな修正の往復に困ることはありませんか。 そこで考えたいのが、背景・文字・写真を、最初から分けて作ることです。 文字",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341240070/rectangle_large_type_2_584a3db74567bfedbad24e51f9e5f824.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
