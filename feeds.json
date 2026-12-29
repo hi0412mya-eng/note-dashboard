@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:33:43.861331+00:00",
+  "updatedAt": "2026-12-29T18:37:21.027143+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/ncbe822c68069",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "レーシングゲームの作り方｜AIと作った「KAWAI KART」の舞台裏",
+      "link": "https://note.com/kawaidesign/n/ncbe822c68069",
+      "pubDate": "2026-12-29T21:09:46+09:00",
+      "timestamp": 1798546186000,
+      "excerpt": "「アクセルを踏まなくても走るようにしたい」 「でも、スタートダッシュは自分で決めたい」 この2つを、どうやったら両立できるでしょうか。 私が作ったブラウザゲーム「KAWAI KART」では、自動アクセルの設定でも、スタート直前の0.45秒だけは、自分でアクセルを押すと速く飛び出せ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357934406/rectangle_large_type_2_3591d48d03c7d4307176edaf991dfe12.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n6c0ed8ba875d",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AIでテニスゲームを作る方法〜KAWAI TENNISの打ち分けの仕組み〜",
+      "link": "https://note.com/kawaidesign/n/n6c0ed8ba875d",
+      "pubDate": "2026-12-29T20:58:03+09:00",
+      "timestamp": 1798545483000,
+      "excerpt": "どのタイミングで振っても、必ずボールが返ってくる。 そんなテニスゲームを作ったら、何球目で飽きるでしょうか。 私なら、最初に「空振り」を作ります。 早く振りすぎて、ボールがラケットの横を通り過ぎる。次はもう少し待ってみる。今度は、打ち返せた！ この「もう一球」を、AIにどう頼めば",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357912910/rectangle_large_type_2_c3dedd5ce412be169e17f18fda434d4b.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nc463677f0f6b",
       "creatorId": "kawaidesign",
@@ -1970,17 +1992,6 @@
       "timestamp": 1795913610000,
       "excerpt": "「Aはコピーが好き。でもBは写真がいい。Cは色が目立つ」 AIでバナーを3案つくったのに、打ち合わせが好みの話で止まってしまう。 そんなときは、選び方を考える前に、比べる条件がそろっているかを見直してみてください。 コピーも写真も色も違えば、どこが選ばれた理由なのかを切り分けにく",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/342152414/rectangle_large_type_2_1aebc3f7fa58613ab59dd0e2754fa1c0.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n6766bbc85b20",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【初心者向け】Orcaとは何か〜AIエージェントを3人同時に動かす「作業場」の始め方〜",
-      "link": "https://note.com/kawaidesign/n/n6766bbc85b20",
-      "pubDate": "2026-11-28T20:46:07+09:00",
-      "timestamp": 1795866367000,
-      "excerpt": "「Orca」という名前を、最近よく見かけるようになりました。 AIに仕事を頼むための新しい道具だ、という話は聞くものの、何ができるのかは分かりにくいと思います。 公式サイトを読んでみると、OrcaはAIエージェントの「作業場」でした。 Claude CodeやCodexといった、",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341908367/rectangle_large_type_2_a50a7815744ac10a3f5cc8e17f420272.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
