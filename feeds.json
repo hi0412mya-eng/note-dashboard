@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:43:26.543837+00:00",
+  "updatedAt": "2026-12-29T02:14:16.694407+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n69e8fafd3ceb",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "Codex CloudでiPhoneアプリを試せるように〜Xcodeなしでどこまでできる？〜",
+      "link": "https://note.com/kawaidesign/n/n69e8fafd3ceb",
+      "pubDate": "2026-12-29T10:45:57+09:00",
+      "timestamp": 1798508757000,
+      "excerpt": "OpenAIの開発支援ツール「Codex Cloud」で、iPhoneやiPad向けのアプリをブラウザで操作できるようになりました。 「じゃあ、Macを持っていなくても、自分で作ったアプリをiPhoneで使えるの？」 OpenAIの公式ヘルプによると、画面を開いてボタンを押し、気",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357603928/rectangle_large_type_2_ebcdd110d3e44e6e259eb7b40de07edb.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n3c6ab607e3cf",
       "creatorId": "kawaidesign",
