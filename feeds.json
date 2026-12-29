@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:14:16.694407+00:00",
+  "updatedAt": "2026-12-29T10:33:43.861331+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,61 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nc463677f0f6b",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "Photoshopの生成AIをオフにする方法〜「被写体を選択」は使える？〜",
+      "link": "https://note.com/kawaidesign/n/nc463677f0f6b",
+      "pubDate": "2026-12-29T19:25:10+09:00",
+      "timestamp": 1798539910000,
+      "excerpt": "「支給した写真を横長のバナーにしてください。生成AIの使用はNGです」 届いた写真は縦長。左右に背景を足せば、ちょうどよく収まりそうです。 いつもなら「生成拡張」が頭に浮かぶ場面です。うっかり使ってしまうのを防ぐには、どうしたらいいでしょうか。 アドビが12月17日に日本語の公式",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/356504021/rectangle_large_type_2_55c052846324cc1034553da2a9a39393.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n6500f5a89978",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "Google Antigravityのスマホ版が登場〜PCを閉じても動くのはどっち？〜",
+      "link": "https://note.com/kawaidesign/n/n6500f5a89978",
+      "pubDate": "2026-12-29T16:44:13+09:00",
+      "timestamp": 1798530253000,
+      "excerpt": "出発まであと5分。スマホで自分のサイトを開いたら、申込ボタンの最後の1文字だけが、下の行に落ちている。 AIに修正を頼んで、このままパソコンを閉じて出かけていいのか。 Googleが12月21日に発表したAntigravityのスマホ版には、よく似た名前の機能が2つあります。 「",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357793513/rectangle_large_type_2_a7a376677d79e41ab8e6c8535514a7a3.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n91bf50d1ed84",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】AIでLP全体を作るプロンプト40選〜無料セミナーから採用・協賛募集まで〜",
+      "link": "https://note.com/kawaidesign/n/n91bf50d1ed84",
+      "pubDate": "2026-12-29T16:10:22+09:00",
+      "timestamp": 1798528222000,
+      "excerpt": "LPの最初の画像はできたのに、その下に何を並べればよいか迷う。 商品の特徴を足していくと、今度は長すぎて、何を申し込むページなのか分かりにくくなる。 LPは、商品やサービスを説明し、申込・購入などの行動へ案内するページです。 今回は、冒頭から説明、判断材料、申込まで、LPをまるご",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357678521/rectangle_large_type_2_6e47d7fdaf9849eed4d7ebf443197fa2.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n4470463600b5",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "AIに文句が言える場所",
+      "link": "https://note.com/tasty_dunlin998/n/n4470463600b5",
+      "pubDate": "2026-12-29T14:39:45+09:00",
+      "timestamp": 1798522785000,
+      "excerpt": "AIに、あまり知らない領域の案を作らせてみます。 構成は整っていて、言葉も滑らかです。読んでいるうちに、なるほど、よくできているなと感心してしまいます。 その感心に、少し引っかかるようになりました。 よく知っている領域では、同じAIの出力に、すぐ文句が出てきます。前提がずれている",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357419099/rectangle_large_type_2_e95b0d47fe356ccc2d6462230c266352.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nc21a206c9a3d",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【公式事例付き】Claude 3D Buildsで何が作れる？〜動くおもちゃと壁掛けケースの公式作例〜",
+      "link": "https://note.com/kawaidesign/n/nc21a206c9a3d",
+      "pubDate": "2026-12-29T13:47:41+09:00",
+      "timestamp": 1798519661000,
+      "excerpt": "このユニコーン、背中の羽よりも、お腹のあたりを見てください。 画像出典：Anthropic「Claude 3D Builds を発表」（原寸で見る） 緑の歯車が見えますよね。 このおもちゃ、手で押して走らせると、脚がパカパカと動いて、羽まで上下するんです。 動くところまで、どんな",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357655082/rectangle_large_type_2_dbbb8fad76f14507f05268ee9be13d0c.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n69e8fafd3ceb",
       "creatorId": "kawaidesign",
@@ -1926,50 +1981,6 @@
       "timestamp": 1795866367000,
       "excerpt": "「Orca」という名前を、最近よく見かけるようになりました。 AIに仕事を頼むための新しい道具だ、という話は聞くものの、何ができるのかは分かりにくいと思います。 公式サイトを読んでみると、OrcaはAIエージェントの「作業場」でした。 Claude CodeやCodexといった、",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/341908367/rectangle_large_type_2_a50a7815744ac10a3f5cc8e17f420272.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/ne6f3d454db99",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【注意】AIの調査結果、そのまま使って大丈夫？〜出典・事実・解釈・反映を分ける4欄メモ〜",
-      "link": "https://note.com/kawaidesign/n/ne6f3d454db99",
-      "pubDate": "2026-11-28T18:40:45+09:00",
-      "timestamp": 1795858845000,
-      "excerpt": "「この見出しがよい根拠は？」と聞かれて、AIが作った調査メモを開く。 そこには「初心者のニーズが高い」「実践型の講座が好まれる」と書いてある。 でも、誰の発言で、どの資料の、どの部分なのかが分からない。 そんな状態では、説明を求められるたびに調べ直しになります。 出典・事実・解釈",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341899573/rectangle_large_type_2_824b210152bdc85354a450a0973cfde0.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n143cc6bb5207",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIでLPをつくる前に、読者の疑問を並べる〜情報の順番が決まる構成メモ〜",
-      "link": "https://note.com/kawaidesign/n/n143cc6bb5207",
-      "pubDate": "2026-11-28T15:49:49+09:00",
-      "timestamp": 1795848589000,
-      "excerpt": "「おしゃれなLPを作って」とAIに頼んだら、立派なページが出てきた。 でも、読み返すと「結局、誰が参加できるの？」「何を用意すればいいの？」が分からない。 そんなときは、色や写真を直す前に、読者が判断するための情報と、その順番を見直してみましょう。 必要な条件が後から見つかるたび",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341824361/rectangle_large_type_2_1637957e7457ea6142837193fbcb09af.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/ne2870432dc48",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIが申請を送ったか分からない。どこから再開するのか",
-      "link": "https://note.com/tasty_dunlin998/n/ne2870432dc48",
-      "pubDate": "2026-11-28T15:32:15+09:00",
-      "timestamp": 1795847535000,
-      "excerpt": "AIが8,000円の経費申請を送信しようとしたところで、応答が途切れたとします。AIには受付番号が残っていません。翌朝になって処理を再開すると、未提出の申請に適用される規程も変わっています。 このとき、担当者に「送れていないので、もう一度承認してください」と伝えてよいでしょうか。",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341831733/rectangle_large_type_2_31402c087da188fdd94f714c7f544386.jpeg?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n9baa9cee860d",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "完成画像だけで終わらせない〜AIデザインを次の仕事へ渡す4点セット〜",
-      "link": "https://note.com/kawaidesign/n/n9baa9cee860d",
-      "pubDate": "2026-11-28T14:30:00+09:00",
-      "timestamp": 1795843800000,
-      "excerpt": "「黒い帯の右端を、白い帯と揃えてほしい」 noteのサムネイル制作で、この修正をお願いしました。ところが、外側の端が揃っても、黒帯の中には文字の右側に大きな余白が残ります。 そこで、右端の整列に加えて、文字の左右の余白も均等にするように修正。その条件を制作ルールに書き、実際の画像",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/341811128/rectangle_large_type_2_50162a51ba94f2bb6583c9d92810d510.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
