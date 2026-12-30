@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:14:14.335683+00:00",
+  "updatedAt": "2026-12-30T07:42:10.387436+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nfd4b40f482f1",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】デザインガイドラインの作り方〜世界の実例と3行で始めるAI指示文〜",
+      "link": "https://note.com/kawaidesign/n/nfd4b40f482f1",
+      "pubDate": "2026-12-30T11:16:19+09:00",
+      "timestamp": 1798596979000,
+      "excerpt": "初めて作った作品集を、印刷会社に30冊注文するとします。 表紙の画像を送り、ページ数と部数を入力すると、画面の下に大きなボタンが出てきました。 「次へ」 ここ、ちょっと押すのが怖くないですか？ 仕上がりを確認できるのか、30冊の注文が確定するのか。 私が「初めてでも安心して頼める",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/358189601/rectangle_large_type_2_cec5149d391a866032f64fd41402483e.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/ncbe822c68069",
       "creatorId": "kawaidesign",
@@ -1937,61 +1948,6 @@
       "timestamp": 1795942129000,
       "excerpt": "「あの図解、あとで見ようと思っていたのに、どこへ行ったんだろう？」 タイムラインで気になった投稿ほど、仕事に戻ったあとで探すのに苦労することがあります。 今回は、11/20〜11/27のX投稿から、表示回数の多かった10本をまとめました。 資料の配置、画像の構図、フォント選び、A",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/342298303/rectangle_large_type_2_aa61f9284b297ee5607a18ad957c28f3.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n509685d83229",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "経費は承認済み。それでもAIは通知を止められるか",
-      "link": "https://note.com/tasty_dunlin998/n/n509685d83229",
-      "pubDate": "2026-11-29T16:41:00+09:00",
-      "timestamp": 1795938060000,
-      "excerpt": "8,000円の経費申請が承認された。領収書もあり、経理担当者が確認したのは今回の申請版です。業務の手順書には「承認後、社外の窓口に通知する」とあります。 一方、AIが動く環境には「外部へ送信しない」という共通ルールがある。 このとき、AIは何を止めればよいのでしょうか。同じ環境で",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342310351/rectangle_large_type_2_c54d2f55873679eebf6275a26647782a.jpeg?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n24b5fed953b5",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "問い合わせを減らしたい。その「問題」はどこからどこまでか",
-      "link": "https://note.com/tasty_dunlin998/n/n24b5fed953b5",
-      "pubDate": "2026-11-29T16:36:42+09:00",
-      "timestamp": 1795937802000,
-      "excerpt": "「総務への問い合わせが多すぎる。AIで減らせませんか」 そう相談されたとき、最初に考えるのは、何をAIに答えさせるかでしょうか。それとも、どの問い合わせが減れば仕事がうまく回るのかでしょうか。 制度が変わったのに案内が古ければ、質問が来るのは自然です。例外に当たる人が担当者へ確認",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342309368/rectangle_large_type_2_382001a88caab9b117a84b4b6b415722.jpeg?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n41fb35da9a0b",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "自社のデザインを任せられる「AI社員」の作り方",
-      "link": "https://note.com/kawaidesign/n/n41fb35da9a0b",
-      "pubDate": "2026-11-29T15:46:13+09:00",
-      "timestamp": 1795934773000,
-      "excerpt": "「これ、誰に来てほしい説明会だっけ？」 AIが作ったチラシを見て、そう聞きたくなったとします。 写真はきれい。 日付も合っている。 でも、いちばん大きな文字は「説明会のお知らせ」。 肝心の「町工場の経営者・工場長へ」は、紙のいちばん下にあります。 あなたは赤字をひとつ入れます。 ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342219887/rectangle_large_type_2_1fc16496df6462d86788a58cb7a7ccce.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n9699e6ee4005",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】AI画像の「なんか惜しい」を直す〜明るさ・色・文字の見やすさを整える〜",
-      "link": "https://note.com/kawaidesign/n/n9699e6ee4005",
-      "pubDate": "2026-11-29T12:08:23+09:00",
-      "timestamp": 1795921703000,
-      "excerpt": "「もう少し明るく」「もっと鮮やかに」。 AIで作った画像に、ついこう頼みたくなります。 でも、全体を明るくしたら白い服の質感が消え、彩度を上げたら顔までオレンジ色になった。 そんな調整では、別の惜しいところが増えるだけです。 大切なのは、操作する前にどこが、どう見えるから、何を直",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342179991/rectangle_large_type_2_b526f1611f833db5c264cef9c22bfd51.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/nce89af0febba",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【比較指示つき】AIで広告バナーをつくる手順〜変える条件を1つに絞る〜",
-      "link": "https://note.com/kawaidesign/n/nce89af0febba",
-      "pubDate": "2026-11-29T09:53:30+09:00",
-      "timestamp": 1795913610000,
-      "excerpt": "「Aはコピーが好き。でもBは写真がいい。Cは色が目立つ」 AIでバナーを3案つくったのに、打ち合わせが好みの話で止まってしまう。 そんなときは、選び方を考える前に、比べる条件がそろっているかを見直してみてください。 コピーも写真も色も違えば、どこが選ばれた理由なのかを切り分けにく",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342152414/rectangle_large_type_2_1aebc3f7fa58613ab59dd0e2754fa1c0.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
