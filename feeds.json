@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:16:43.817849+00:00",
+  "updatedAt": "2026-12-31T10:21:28.811648+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,50 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n6d0a2e2a79b0",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AIで音楽を作る方法〜歌なしのカフェジャズと歌ありのポップス〜",
+      "link": "https://note.com/kawaidesign/n/n6d0a2e2a79b0",
+      "pubDate": "2026-12-31T17:43:01+09:00",
+      "timestamp": 1798706581000,
+      "excerpt": "「カフェで流れているような曲を作って」とAIに頼むとき、皆さんなら、あと一言、何を付け加えますか？ 私が作ったジャズの曲では、ピアノが休んだところで、ウッドベースに返事をしてもらいました。 別の曲では、同じように途中からもうひとつの音を加えています。 今度は、人の声です。 私の音",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359133102/rectangle_large_type_2_a457bf41b5840684d1d2de0a350c08df.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nd16f8696a667",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "元日は自転車、大みそかはRPG。私がAIと作った2026年",
+      "link": "https://note.com/kawaidesign/n/nd16f8696a667",
+      "pubDate": "2026-12-31T14:26:00+09:00",
+      "timestamp": 1798694760000,
+      "excerpt": "今年、皆さんがAIで初めて作ったもの、覚えていますか？ 私が元日に書いたnoteを開いてみたら、こんな馬が出てきました。 本を100回読んでも、自転車には乗れるようにならない。AIも、まずは自分で使ってみよう。 そんな話から始まった私の2026年。大みそかの今日、パソコンの画面は",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359014304/rectangle_large_type_2_2465df12bdd6a96beaaf32d45a2fb817.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n44aa60736aee",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【保存版】FDEになるための全手順〜必要な力・年収・仕事の受け方を、今の経験から逆算する〜",
+      "link": "https://note.com/kawaidesign/n/n44aa60736aee",
+      "pubDate": "2026-12-31T13:36:27+09:00",
+      "timestamp": 1798691787000,
+      "excerpt": "AIを仕事で使えるようになったけれど、そこから先、どんなキャリアを築けばいいのか迷っていませんか？ 「AIで自分の仕事はずいぶんラクになった。この経験を、次の仕事にどう活かせばいいんだろう？」 そんな方に、今回紹介したいのが、FDE（Forward Deployed Engine",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/358991421/rectangle_large_type_2_68f24f0b4a9410c20e8f69e61e47a3d9.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n242a4a492375",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "窓辺の一枚に、暮らしの気配を描く",
+      "link": "https://note.com/tasty_dunlin998/n/n242a4a492375",
+      "pubDate": "2026-12-31T12:34:28+09:00",
+      "timestamp": 1798688068000,
+      "excerpt": "窓のそばに椅子があり、机にはカップが一つ。グレーの服を着た人が静かに座っています。 髪も、木目も、カーテンも、きれいに描かれています。でも、この絵の中にある時間まで想像できるとしたら、そこには画質とはまた別の魅力があるように思います。 今回は、同じ窓辺を描いた三枚を眺めながら、そ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/357843978/rectangle_large_type_2_c5c00591b0c5f7f89669572f3674cd91.jpeg?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n118a799b0036",
       "creatorId": "kawaidesign",
@@ -1904,61 +1948,6 @@
       "timestamp": 1796043393000,
       "excerpt": "AIを初めて使ったのは、いつでしょうか。 ChatGPTに初めて質問した日を思い浮かべた方もいると思います。 でも、その何年も前から、スマホでメールを開くたびにAIのお世話になっていたかもしれません。 Gmailは、受信トレイに並べる前に迷惑メールを見分けるため、以前から機械学習",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/342905863/rectangle_large_type_2_ce5ff235b25c9002dca2878726be38be.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n4e7f6e31f4e9",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIが画面を作る時代、デザイナーは何を学ぶ？〜今から鍛えたい5つの力〜",
-      "link": "https://note.com/kawaidesign/n/n4e7f6e31f4e9",
-      "pubDate": "2026-11-30T18:23:46+09:00",
-      "timestamp": 1796030626000,
-      "excerpt": "「AIで画面が作れるなら、デザイナーは次に何を勉強すればいいんだろう？」 新しいツールを覚えても、翌月には別のツールが登場する。 そのたびに学び直していると、勉強しているのに足元が落ち着かない感覚になるかもしれません。 私が今、優先して鍛えたいと考えるのは、課題を見つける力、情報",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342788488/rectangle_large_type_2_663fe32f1a07cc79dfa6df29cb7953fb.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n09dc0a378732",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "二つ目の業務で、AIは同じ約束を守れるか",
-      "link": "https://note.com/tasty_dunlin998/n/n09dc0a378732",
-      "pubDate": "2026-11-30T18:16:15+09:00",
-      "timestamp": 1796030175000,
-      "excerpt": "AIハーネス設計 実装編｜接続の設計ノート「オンライン会議用のヘッドセット、4,800円」。経費申請にそう書いてあったとします。架空の規程では、会社の備品として登録したことが確認できる場合に限り、審査へ回せます。ところが、申請には備品登録の証拠がありません。 ここでAIに必要なの",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/340139551/rectangle_large_type_2_c347316ded60158dea9f6f331f7bca84.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n015fc7d5d7c2",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIの恩恵と被害は、誰が引き受けるのか",
-      "link": "https://note.com/tasty_dunlin998/n/n015fc7d5d7c2",
-      "pubDate": "2026-11-30T18:14:03+09:00",
-      "timestamp": 1796030043000,
-      "excerpt": "日曜の23時50分。返品の期限まで、あと10分です。お客さんが通販のチャットで「この商品を返品したい」と伝えると、AIは「対象外です」と返しました。チャットは終了し、店の管理画面には「対応完了」が一件増えます。 翌朝、担当者が購入時の条件を調べると、返品の対象でした。ただし、画面",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342316411/rectangle_large_type_2_e99a0778661bb4d9f37886bacca57c5d.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n0ba896e08e2d",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【メタ認知が9割】自分を一歩引いて見る思考の技術",
-      "link": "https://note.com/kawaidesign/n/n0ba896e08e2d",
-      "pubDate": "2026-11-30T14:08:43+09:00",
-      "timestamp": 1796015323000,
-      "excerpt": "会議で提案をひと通り説明して、「どうでしょう？」と聞いたら、誰も口を開かない。 そんなとき、次に何をしますか。 「説明が足りなかったかな」と、さっきのスライドに戻りたくなるかもしれません。 でも、相手は二つの案のうち、どちらについて意見を求められているのか迷っているだけかもしれま",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342695158/rectangle_large_type_2_10bf3c1b9f10d4e0b1ba4d251cbe52e9.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n730b6af94810",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】セミナー台本を貼って、伝わるスライドを作る〜9スタイル×17レイアウトの画像生成プロンプト集〜",
-      "link": "https://note.com/kawaidesign/n/n730b6af94810",
-      "pubDate": "2026-11-30T11:52:36+09:00",
-      "timestamp": 1796007156000,
-      "excerpt": "「商談の当日中にお礼を送り、3営業日以内に提案書を共有します」。この一節をスライドにするとき、どんな画面が浮かびますか？ 新人研修の途中なら、行動を順に追える手順図が便利です。 研修の最後なら、「まず当日中に何を送るか」を大きく見せたほうが、席に戻ってから行動に移せます。 同じ台",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342647173/rectangle_large_type_2_193f33f7ae9fff8c591883394d4e5bee.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
