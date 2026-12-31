@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T10:21:28.811648+00:00",
+  "updatedAt": "2026-12-31T18:30:08.166874+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nd8d5dcd9a71e",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【新年】LIFE IS GAME〜AI時代は全員エンターテイナー〜",
+      "link": "https://note.com/kawaidesign/n/nd8d5dcd9a71e",
+      "pubDate": "2027-01-01T00:03:39+09:00",
+      "timestamp": 1798729419000,
+      "excerpt": "あけましておめでとうございます！ 皆さん、今年最初のゲームはもう遊びましたか？ 私は、皆さんとこのnoteで遊んでみようと思います。 何事も楽しく、ゲームのように。 これが、2027年の私のテーマです。 表紙には、私を真ん中に、KAWAI CHARACTERの仲間が全員集合してい",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359416881/rectangle_large_type_2_1a77cc921ae5412ebec3f66dd1c74e7b.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n6d0a2e2a79b0",
       "creatorId": "kawaidesign",
@@ -1937,17 +1948,6 @@
       "timestamp": 1796084554000,
       "excerpt": "英語に翻訳された案内から、実際に試せそうな教材を見つけます。リンクを開くと、次のページは日本語でした。教材の考え方は公開されていますが、演習ファイルはメンバー向けです。 これだけで、翻訳が失敗したとは言えません。英語の案内がなければ、その教材があることさえ伝わらなかったかもしれな",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343081922/rectangle_large_type_2_91249a2480d3f5bb68214cde44a757a3.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n5acc1fd23960",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "今からでもまだ間に合う〜AI時代を楽しむための超基礎知識〜",
-      "link": "https://note.com/kawaidesign/n/n5acc1fd23960",
-      "pubDate": "2026-11-30T21:56:33+09:00",
-      "timestamp": 1796043393000,
-      "excerpt": "AIを初めて使ったのは、いつでしょうか。 ChatGPTに初めて質問した日を思い浮かべた方もいると思います。 でも、その何年も前から、スマホでメールを開くたびにAIのお世話になっていたかもしれません。 Gmailは、受信トレイに並べる前に迷惑メールを見分けるため、以前から機械学習",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/342905863/rectangle_large_type_2_ce5ff235b25c9002dca2878726be38be.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
