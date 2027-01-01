@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:56:20.187956+00:00",
+  "updatedAt": "2027-01-01T16:29:45.745669+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,17 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/nd1a1f72813cb",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【初笑い】AIで福笑い〜言葉だけで私の顔を作れる？〜",
+      "link": "https://note.com/kawaidesign/n/nd1a1f72813cb",
+      "pubDate": "2027-01-01T18:23:31+09:00",
+      "timestamp": 1798795411000,
+      "excerpt": "新年早々ですが、皆さんにお願いがあります。 私の顔を作ってください（笑）。 お手本は、元日のnoteの真ん中にいた、黄色いコントローラーを持った私です。 ただし、この画像をAIに見せるのは禁止です。皆さんは何度見てもかまいません。 福笑いって、目隠しをした人に、周りから「もうちょ",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359450129/rectangle_large_type_2_ec75a5521b5bf64a000217b440d9df00.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/tasty_dunlin998/n/nc3a7ba2de35c",
       "creatorId": "tasty_dunlin998",
@@ -1904,28 +1915,6 @@
       "timestamp": 1796171536000,
       "excerpt": "「来週の研修、会場が変わりました」 この一報が届いたとき、あなたならGrokに何を頼みますか。 参加者への案内を一緒に書くなら、Grokのチャットを開きます。 古い会場名が残っている資料を洗い出し、修正案を一つのフォルダーにそろえてもらうなら、Grok Bot。 受付サイトの検索",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343575334/rectangle_large_type_2_894f5845e7b84c9c0966cf934e83e63a.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n5322e37a190c",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "Microsoft Copilotの「Autopilot」とは？ 会議の準備から案件の進捗確認まで、5つの仕事で解説",
-      "link": "https://note.com/kawaidesign/n/n5322e37a190c",
-      "pubDate": "2026-12-01T21:13:55+09:00",
-      "timestamp": 1796127235000,
-      "excerpt": "金曜の朝、定例会議まであと10分。 前回の宿題はTeamsに、取引先からの返事はOutlookに、最新の工程表はSharePointにあります。 会議で本当に知りたいのは「資料がどこにあるか」よりも、「今日、誰が何を決めれば仕事が進むか」ですよね。 Autopilot（オートパイ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343361903/rectangle_large_type_2_f85befb4d53bb4c40402a348a4f77645.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n22bad69d708d",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【完全解説・全文無料】Geminiを仕事で使いこなす教科書〜PCへの導入からGemini 4・タスク・Antigravity・API・常時稼働・スマホ操作まで〜（61,000文字文字超）",
-      "link": "https://note.com/kawaidesign/n/n22bad69d708d",
-      "pubDate": "2026-12-01T21:07:35+09:00",
-      "timestamp": 1796126855000,
-      "excerpt": "会議が終わったあと、いちばん困るのは、議事録が長いことよりも「金曜までに、誰が何をするんだっけ？」という一言かもしれません。 Geminiにメモを渡せば、その場で答えが返ります。 では、金曜の朝にもう一度調べてほしいときは？ チームで開けるファイルに残したいときは？ 自分のPCを",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343340665/rectangle_large_type_2_bb8746c3d9ab7df38b49a5781dd14533.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
