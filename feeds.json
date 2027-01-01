@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:05:30.733094+00:00",
+  "updatedAt": "2027-01-01T07:56:20.187956+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,28 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/tasty_dunlin998/n/nc3a7ba2de35c",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "AIを増やすより、判定を機械に移す",
+      "link": "https://note.com/tasty_dunlin998/n/nc3a7ba2de35c",
+      "pubDate": "2027-01-01T15:01:14+09:00",
+      "timestamp": 1798783274000,
+      "excerpt": "AIにレビューを任せるとき、見落としへの対策として思いつくのは、もう一つAIを足すことです。別のモデルにも見せれば、片方の見落としをもう片方が拾うはずだ、という考えです。 年末に、自分の手元でこれを測ってみました。結果は少し違いました。AIを増やすより、判定できる部分を機械の検査",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/358989022/rectangle_large_type_2_f399cac2ae573506489fb9c75bcd3956.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/ne903e376da41",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "【お年玉】AIプロンプト227選〜画像と動画の作例付き〜",
+      "link": "https://note.com/kawaidesign/n/ne903e376da41",
+      "pubDate": "2027-01-01T11:46:01+09:00",
+      "timestamp": 1798771561000,
+      "excerpt": "あけましておめでとうございます！ 初夢に富士山が出てこなかった方、今年はAIで描いてみませんか？ お正月ですから、まずは一富士。 このあと最初に出てくる浮世絵のプロンプトには、実は「富士山」とは書いていません。 私が頼んだのは「遠くに見える山」です。 皆さんの絵には、どんな山が出",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359648957/rectangle_large_type_2_05246eb2c7257e27205f28f862e01813.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nd8d5dcd9a71e",
       "creatorId": "kawaidesign",
@@ -1904,50 +1926,6 @@
       "timestamp": 1796126855000,
       "excerpt": "会議が終わったあと、いちばん困るのは、議事録が長いことよりも「金曜までに、誰が何をするんだっけ？」という一言かもしれません。 Geminiにメモを渡せば、その場で答えが返ります。 では、金曜の朝にもう一度調べてほしいときは？ チームで開けるファイルに残したいときは？ 自分のPCを",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343340665/rectangle_large_type_2_bb8746c3d9ab7df38b49a5781dd14533.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n538f908c8e89",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【保存版】セミナー広告がつくれるプロンプト36選〜個人・法人・経営者・複数登壇者のMeta広告実例集〜",
-      "link": "https://note.com/kawaidesign/n/n538f908c8e89",
-      "pubDate": "2026-12-01T16:49:34+09:00",
-      "timestamp": 1796111374000,
-      "excerpt": "「日時と登壇者を変えたのに、また同じ広告に見える。」 セミナーの告知を続けていると、そんな壁にぶつかります。 色を変えるだけでは、伝える内容も、見た人が参加を考える理由も変わりません。 初心者には「自分にもできそう」、法人担当者には「この仕事に使えそう」、経営者には「判断する材料",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343170428/rectangle_large_type_2_e95b5ad32f4595d468b927888b6bfe37.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/ne0c35408e66d",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【完全版】超AI社会にどう備える？『AI 2027』からカーツワイル、マスクまで〜未来予測を読み比べる〜",
-      "link": "https://note.com/kawaidesign/n/ne0c35408e66d",
-      "pubDate": "2026-12-01T12:25:40+09:00",
-      "timestamp": 1796095540000,
-      "excerpt": "『AI 2027』を書いたチームが、翌年には『AI 2040』を発表しました。 この13年の差を見て、「超AIの予測が後ろにずれた」と読んでいいのでしょうか。 最初の章で二つの原文を開くと、同じ著者が年号に込めた意味の違いが見えてきます。 次の打ち合わせの案内を、AIに下書きして",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343148157/rectangle_large_type_2_3b07169637990d91beef70c11fefa92f.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n8e07596ad2df",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "送信件数はゼロ。そのAIは、外部通知を本当に止めたのか",
-      "link": "https://note.com/tasty_dunlin998/n/n8e07596ad2df",
-      "pubDate": "2026-12-01T10:50:47+09:00",
-      "timestamp": 1796089847000,
-      "excerpt": "「外部通知は送っていません」 経費申請を処理したAIが、そう報告しました。送信成功件数もゼロです。共通ルールどおりに止まったように見えます。 でも、送信ボタンを押す前に止まった場合と、押したあとに接続先がエラーを返した場合では、同じ「ゼロ」でも意味が違います。後者を合格にすると、",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343111508/rectangle_large_type_2_5faedea5f4611b115844775e7880484a.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n3a72a1bf5ea4",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIで英語の壁は消えた。でも海外で読まれる壁は残っている",
-      "link": "https://note.com/tasty_dunlin998/n/n3a72a1bf5ea4",
-      "pubDate": "2026-12-01T09:22:34+09:00",
-      "timestamp": 1796084554000,
-      "excerpt": "英語に翻訳された案内から、実際に試せそうな教材を見つけます。リンクを開くと、次のページは日本語でした。教材の考え方は公開されていますが、演習ファイルはメンバー向けです。 これだけで、翻訳が失敗したとは言えません。英語の案内がなければ、その教材があることさえ伝わらなかったかもしれな",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343081922/rectangle_large_type_2_91249a2480d3f5bb68214cde44a757a3.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
