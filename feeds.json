@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:36:29.026177+00:00",
+  "updatedAt": "2027-01-02T03:10:34.785136+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n85aae11a4b91",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "そろそろAIを使わないとまずいと思っている人へ〜自分の仕事に合ったAIの使い方を見つける方法〜",
+      "link": "https://note.com/kawaidesign/n/n85aae11a4b91",
+      "pubDate": "2027-01-02T10:53:44+09:00",
+      "timestamp": 1798854824000,
+      "excerpt": "仕事でAIを使ってみたいけれど、ChatGPTに何を頼めばいいか分からない。 そんなときは、ChatGPTに「私の仕事内容について、1問ずつ質問してください」と頼んでみてください。 このあと紹介する文章を貼り付けて、5つの質問に答えると、仕事に合ったAIの使い方が3つ、入力例つき",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/360237064/rectangle_large_type_2_91e6f485a15435f6fd5f5c4f31f20f0c.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/tasty_dunlin998/n/n754f97f30d3b",
+      "creatorId": "tasty_dunlin998",
+      "creatorName": "hirokaji",
+      "title": "まとめ役は、調和役ではない",
+      "link": "https://note.com/tasty_dunlin998/n/n754f97f30d3b",
+      "pubDate": "2027-01-02T10:52:34+09:00",
+      "timestamp": 1798854754000,
+      "excerpt": "複数のAIに同じ問いを投げると、案は増えます。 けれど、最後に一つの答えへまとめさせると、話がきれいに丸まってしまうことがあります。途中で出ていた違いは薄くなり、引っかかりは消え、無難な結論だけが残ります。 AIを増やしたのに、出てくるものは増えていない。そんな感覚がありました。",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359765823/rectangle_large_type_2_a383f6ef446c0f19cce5a88fb8e3292c.jpeg?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n47394f96e110",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AIで自分の分身をつくる方法〜撮影0秒の解説動画、どう直す？〜",
+      "link": "https://note.com/kawaidesign/n/n47394f96e110",
+      "pubDate": "2027-01-02T08:55:32+09:00",
+      "timestamp": 1798847732000,
+      "excerpt": "まずは、こちらの動画を最初の8秒だけ、音を出して再生してみてください。 「性能が上がりましたと言われますよね」 同じセリフを2回、聴いていただきました。AとB、私が実際に録音した声はどちらでしょう？ どちらか選んだら、今度は動画の23秒あたりから、話している私の口元を見てください",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/359983555/rectangle_large_type_2_20275307077cf2500202e192ff8b60fc.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/nd1a1f72813cb",
       "creatorId": "kawaidesign",
@@ -39,7 +72,7 @@
       "id": "https://note.com/kawaidesign/n/ne903e376da41",
       "creatorId": "kawaidesign",
       "creatorName": "KAWAI",
-      "title": "【お年玉】AIプロンプト227選〜画像と動画の作例付き〜",
+      "title": "【大好評！お年玉】AIプロンプト227選〜画像と動画の作例付き〜",
       "link": "https://note.com/kawaidesign/n/ne903e376da41",
       "pubDate": "2027-01-01T11:46:01+09:00",
       "timestamp": 1798771561000,
@@ -1893,28 +1926,6 @@
       "timestamp": 1796181919000,
       "excerpt": "11月28日、私はClaude Codeに、これまでAIに伝えてきたスライドの修正指示を集めてもらいました。 出来上がったのは、93項目をまとめた4枚の画像です。 その画像を見て、私はさっそく、こんな修正を頼んでいます。 修正指示を集めた画像に、また修正指示を出している。 ちょっ",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343622850/rectangle_large_type_2_6ed7114a4e8601d5b3a41888f6f4f644.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/tasty_dunlin998/n/n06d30b50a7b0",
-      "creatorId": "tasty_dunlin998",
-      "creatorName": "hirokaji",
-      "title": "AIは70点まで？ 「40秒で復帰」を合格にする前に",
-      "link": "https://note.com/tasty_dunlin998/n/n06d30b50a7b0",
-      "pubDate": "2026-12-02T10:16:44+09:00",
-      "timestamp": 1796174204000,
-      "excerpt": "「通信復旧後、40秒で監視を再開した。要求を満たしている」 報告書の最後に、この一文があったとします。数字は記録と合っています。説明も短くて分かりやすい。提出前にAIへ「もう少し読みやすく」と頼めば、きれいに整うでしょう。 でも、先に聞きたいことがあります。その40秒の間に、誰か",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343589559/rectangle_large_type_2_16129521dd1443b81a95c67b4f2aa3b9.jpeg?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n79109f3ac938",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "【完全解説・全文無料】Grokを仕事で使いこなす教科書〜Grok 4.7・X検索・ImagineからGrok Bot・Grok Build・APIまで〜（79,000文字超）",
-      "link": "https://note.com/kawaidesign/n/n79109f3ac938",
-      "pubDate": "2026-12-02T09:32:16+09:00",
-      "timestamp": 1796171536000,
-      "excerpt": "「来週の研修、会場が変わりました」 この一報が届いたとき、あなたならGrokに何を頼みますか。 参加者への案内を一緒に書くなら、Grokのチャットを開きます。 古い会場名が残っている資料を洗い出し、修正案を一つのフォルダーにそろえてもらうなら、Grok Bot。 受付サイトの検索",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343575334/rectangle_large_type_2_894f5845e7b84c9c0966cf934e83e63a.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
