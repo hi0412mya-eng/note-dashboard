@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:10:34.785136+00:00",
+  "updatedAt": "2027-01-02T11:11:21.234459+00:00",
   "creators": [
     {
       "id": "kawaidesign",
@@ -13,6 +13,39 @@
     }
   ],
   "articles": [
+    {
+      "id": "https://note.com/kawaidesign/n/n91bfb19787f7",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "仕事始め、何から手をつける？〜ChatGPTと頭の中を整理する方法〜",
+      "link": "https://note.com/kawaidesign/n/n91bfb19787f7",
+      "pubDate": "2027-01-02T18:01:55+09:00",
+      "timestamp": 1798880515000,
+      "excerpt": "実際に、架空の仕事10件をChatGPTに渡してみました。 たった3つの質問で、今日やる仕事が7件、後日に回す仕事が3件に整理されました。 こんな方におすすめ この記事で分かること この記事をつくったメンバー 監修者紹介 見出し画像はAIで生成しました。 プロンプトは下記の記事に",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/360344132/rectangle_large_type_2_7a61e4c4f65903b24fcd81221efc90f9.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/n6877b9c0612d",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "AIと話すと、なぜちょっと疲れるのか？〜デザイナーが考える「会話の間」〜",
+      "link": "https://note.com/kawaidesign/n/n6877b9c0612d",
+      "pubDate": "2027-01-02T15:02:02+09:00",
+      "timestamp": 1798869722000,
+      "excerpt": "AIが話している途中で「うん」と言いかけて、口を閉じたことはありませんか？ 「ここで声を出したら、説明が止まっちゃうかな」 友だちと電話しているときなら、何も考えずに打てる相づちです。 逆に、こちらが話す番になると、今度は少し早口になる。 言葉を探して黙っていると、話が終わったと",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/360331781/rectangle_large_type_2_a000f53ebc65a4d1c98bf25d68186e25.png?fit=bounds&quality=85&width=1280"
+    },
+    {
+      "id": "https://note.com/kawaidesign/n/nbac8caaeab1f",
+      "creatorId": "kawaidesign",
+      "creatorName": "KAWAI",
+      "title": "ChatGPTの回答がイマイチなとき、何て返せばいい？〜覚えておきたい5つの追加指示〜",
+      "link": "https://note.com/kawaidesign/n/nbac8caaeab1f",
+      "pubDate": "2027-01-02T12:23:43+09:00",
+      "timestamp": 1798860223000,
+      "excerpt": "ChatGPTに文章を書いてもらったけれど、長すぎるし、ちょっと堅い。 最初から頼み直すのも面倒ですよね。 そんなときは、回答が届いたチャットに「半分の長さにしてください」と続けて送ってみてください。 実際に試すと、会議の案内文が117字から65字になりました。 ところが、会議の",
+      "thumbnail": "https://assets.st-note.com/production/uploads/images/360264687/rectangle_large_type_2_9658620e86f6f761f97169d6d128c019.png?fit=bounds&quality=85&width=1280"
+    },
     {
       "id": "https://note.com/kawaidesign/n/n85aae11a4b91",
       "creatorId": "kawaidesign",
@@ -1915,17 +1948,6 @@
       "timestamp": 1796211811000,
       "excerpt": "「今度、文学のイベントに行かない？」と誘われたら、「作家の話を聞くの？」と聞き返すかもしれません。 「文学フリマに行かない？」なら、どうでしょう。 「どんな本が買えるの？」と、少し先の話ができます。 「フリマ」の3文字で、机に並んだ本を手に取り、出店者と話しながら会場を歩く自分が",
       "thumbnail": "https://assets.st-note.com/production/uploads/images/343793858/rectangle_large_type_2_a7b97b9707c75d23851967bb914a3cc1.png?fit=bounds&quality=85&width=1280"
-    },
-    {
-      "id": "https://note.com/kawaidesign/n/n0cb7bffef3c1",
-      "creatorId": "kawaidesign",
-      "creatorName": "KAWAI",
-      "title": "AIに何度も伝えた「ここを直して」を、93項目の指示集にした〜川合のCodex・Claude Code活用記録【2026年11月】〜",
-      "link": "https://note.com/kawaidesign/n/n0cb7bffef3c1",
-      "pubDate": "2026-12-02T12:25:19+09:00",
-      "timestamp": 1796181919000,
-      "excerpt": "11月28日、私はClaude Codeに、これまでAIに伝えてきたスライドの修正指示を集めてもらいました。 出来上がったのは、93項目をまとめた4枚の画像です。 その画像を見て、私はさっそく、こんな修正を頼んでいます。 修正指示を集めた画像に、また修正指示を出している。 ちょっ",
-      "thumbnail": "https://assets.st-note.com/production/uploads/images/343622850/rectangle_large_type_2_6ed7114a4e8601d5b3a41888f6f4f644.png?fit=bounds&quality=85&width=1280"
     }
   ],
   "errors": []
